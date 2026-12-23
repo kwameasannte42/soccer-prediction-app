@@ -1,6 +1,8 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import '@fontsource/barlow-condensed/latin-600.css';
 import '@fontsource/barlow-condensed/latin-700.css';
+import { CalendarDays, Moon, Sun, Trophy } from 'lucide-react';
+import { ThemeContext } from './components/Crest';
 import DayView from './components/DayView';
 import LeagueView from './components/LeagueView';
 import { useStored } from './utils';
@@ -24,27 +26,32 @@ const App = () => {
     [setFavourites]
   );
 
-  const tab = (id, label) => (
+  const tab = (id, label, Icon) => (
     <button type="button" aria-current={view === id ? 'page' : undefined} onClick={() => setView(id)}>
+      <Icon size={17} aria-hidden="true" />
       {label}
     </button>
   );
 
   return (
-    <>
+    <ThemeContext.Provider value={shownTheme}>
       <header className="masthead">
         <div className="wrap">
-          <h1>Soccer Predictions</h1>
+          <h1>
+            <img src={`${process.env.PUBLIC_URL}/favicon.svg`} alt="" width="30" height="30" />
+            Soccer Predictions
+          </h1>
           <nav aria-label="Views">
-            {tab('day', 'By day')}
-            {tab('league', 'By league')}
+            {tab('day', 'By day', CalendarDays)}
+            {tab('league', 'By league', Trophy)}
           </nav>
           <button
             type="button"
             className="theme"
             onClick={() => setTheme(shownTheme === 'dark' ? 'light' : 'dark')}
           >
-            {shownTheme === 'dark' ? 'Light' : 'Dark'}<span className="sr-only"> theme</span>
+            {shownTheme === 'dark' ? <Sun size={20} aria-hidden="true" /> : <Moon size={20} aria-hidden="true" />}
+            <span className="sr-only">Switch to {shownTheme === 'dark' ? 'light' : 'dark'} theme</span>
           </button>
         </div>
       </header>
@@ -60,10 +67,11 @@ const App = () => {
         <p>
           Data from <a href="https://github.com/oladeeayo/open-matchday">open-matchday</a> and{' '}
           <a href="https://github.com/datasets/football-datasets">football-datasets</a> (football-data.co.uk),
-          updated daily.
+          updated daily. Icons by <a href="https://lucide.dev">Lucide</a>.
         </p>
+        <p>Club crests come from ESPN and belong to their clubs. This site is not affiliated with either.</p>
       </footer>
-    </>
+    </ThemeContext.Provider>
   );
 };
 

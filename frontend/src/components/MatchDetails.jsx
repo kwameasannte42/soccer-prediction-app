@@ -1,14 +1,16 @@
 import React, { useCallback } from 'react';
+import { Goal, History, Info, Landmark, Sparkles, Swords, Target, TrendingUp } from 'lucide-react';
 import { getMatchPrediction } from '../services/apiService';
-import { formatDate, percent, useLoad } from '../utils';
+import { formatDate, kickoffTime, localDate, percent, useLoad } from '../utils';
 import { Chances } from './ChanceBar';
+import Crest from './Crest';
 import { Failed } from './Status';
 
 const RESULTS = { W: 'Won', D: 'Drew', L: 'Lost' };
 
 const Form = ({ team }) => (
   <div className="form-row">
-    <span className="form-team">{team.name}</span>
+    <span className="form-team"><Crest team={team} size={20} />{team.name}</span>
     {team.form.length === 0 && <span className="muted">No matches yet</span>}
     <span className="form-list">
       {team.form.map((m) => {
@@ -24,8 +26,13 @@ const Form = ({ team }) => (
   </div>
 );
 
-const Stat = ({ value, label }) => (
+const Heading = ({ icon: Icon, children }) => (
+  <h4><Icon size={15} aria-hidden="true" />{children}</h4>
+);
+
+const Stat = ({ icon: Icon, value, label }) => (
   <div className="stat">
+    <Icon size={16} aria-hidden="true" />
     <span className="stat-value">{value}</span>
     <span className="stat-label">{label}</span>
   </div>
@@ -45,21 +52,34 @@ const MatchDetails = ({ leagueId, match }) => {
 
   return (
     <div className="details">
-      <p className="verdict">
-        <span className="eyebrow">Most likely</span>
-        <strong>{pick === 'draw' ? 'Draw' : `${data[pick].name} win`}</strong>
-        <span>{percent(probabilities[pick])}</span>
-      </p>
+      <div className="faceoff">
+        <div className={pick === 'home' ? 'side picked' : 'side'}>
+          <Crest team={home} size={72} />
+          <span>{home.name}</span>
+        </div>
+        <p className="verdict">
+          <span className="eyebrow">Most likely</span>
+          <strong>{pick === 'draw' ? 'Draw' : `${data[pick].name} win`}</strong>
+          <span className="verdict-chance">{percent(probabilities[pick])}</span>
+          <span className="eyebrow">
+            {formatDate(localDate(match), { weekday: 'short', month: 'short', day: 'numeric' })}, {kickoffTime(match)}
+          </span>
+        </p>
+        <div className={pick === 'away' ? 'side picked' : 'side'}>
+          <Crest team={away} size={72} />
+          <span>{away.name}</span>
+        </div>
+      </div>
       {data.lowConfidence && (
-        <p className="caution">Rough guess: at least one of these teams has very few matches on record.</p>
+        <p className="caution"><Info size={16} aria-hidden="true" />Rough guess: at least one of these teams has very few matches on record.</p>
       )}
 
       <div className="compare">
-        <h4>Our model</h4>
+        <Heading icon={Sparkles}>Our model</Heading>
         <Chances chances={probabilities} labels={labels} />
         {market && (
           <>
-            <h4>Bookmakers</h4>
+            <Heading icon={Landmark}>Bookmakers</Heading>
             <Chances chances={market} labels={labels} />
           </>
         )}
@@ -69,22 +89,23 @@ const MatchDetails = ({ leagueId, match }) => {
         {data.likelyScores.map((s, i) => (
           <Stat
             key={`${s.home}-${s.away}`}
+            icon={Target}
             value={`${s.home}–${s.away}`}
             label={`${i === 0 ? 'Top score' : 'Also likely'}, ${percent(s.probability)}`}
           />
         ))}
-        <Stat value={percent(data.over25)} label="3 or more goals" />
-        <Stat value={percent(data.bothScore)} label="Both teams score" />
+        <Stat icon={TrendingUp} value={percent(data.over25)} label="3 or more goals" />
+        <Stat icon={Goal} value={percent(data.bothScore)} label="Both teams score" />
       </div>
 
       <div className="columns">
         <section>
-          <h4>Last five, newest first</h4>
+          <Heading icon={History}>Last five, newest first</Heading>
           <Form team={home} />
           <Form team={away} />
         </section>
         <section>
-          <h4>Previous meetings</h4>
+          <Heading icon={Swords}>Previous meetings</Heading>
           {headToHead.length === 0 && <p className="muted">None on record.</p>}
           <ul className="meetings">
             {headToHead.slice(0, 6).map((m) => (

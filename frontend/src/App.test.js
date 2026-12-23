@@ -59,6 +59,17 @@ test('opens a prediction; finished matches show a score and do not open', async 
   expect(within(finished).queryByRole('button')).toBeNull();
 });
 
+test('shows a crest, and initials when a club has none or it fails to load', async () => {
+  day.leagues[1].matches[0].home.crest = 359;
+  render(<App />);
+  const row = (await screen.findByText('Arsenal')).closest('button');
+  const crest = row.querySelector('img.crest');
+  expect(crest.src).toContain('/500/359.png');
+  expect(within(row).getByText('LE')).toBeInTheDocument();
+  fireEvent.error(crest);
+  expect(within(row).getByText('AR')).toBeInTheDocument();
+});
+
 test('offers a retry when the backend is down', async () => {
   const working = global.fetch;
   global.fetch = jest.fn().mockRejectedValue(new Error('down'));

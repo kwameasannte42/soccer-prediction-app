@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
 import { formatDate, kickoffTime, localDate } from '../utils';
 import { Chances } from './ChanceBar';
+import Crest from './Crest';
 import MatchDetails from './MatchDetails';
 
-const Team = ({ name, goals, won }) => (
+const Team = ({ team, goals, won }) => (
   <span className={won ? 'team won' : 'team'}>
-    <span className="team-name">{name}</span>
+    <Crest team={team} />
+    <span className="team-name">{team.name}</span>
     {goals !== undefined && <span className="goals">{goals}</span>}
   </span>
 );
@@ -15,8 +18,8 @@ const MatchRow = ({ leagueId, match, showDate }) => {
   const { home, away, goals, probabilities } = match;
   const teams = (
     <span className="teams">
-      <Team name={home.name} goals={goals?.home} won={goals?.home > goals?.away} />
-      <Team name={away.name} goals={goals?.away} won={goals?.away > goals?.home} />
+      <Team team={home} goals={goals?.home} won={goals?.home > goals?.away} />
+      <Team team={away} goals={goals?.away} won={goals?.away > goals?.home} />
     </span>
   );
 
@@ -43,7 +46,7 @@ const MatchRow = ({ leagueId, match, showDate }) => {
             ? <span className="muted small">Too little data for a firm prediction</span>
             : <Chances chances={probabilities} />}
         </span>
-        <span className="chevron" aria-hidden="true" />
+        <ChevronDown className="chevron" size={18} aria-hidden="true" />
       </button>
       {open && <MatchDetails leagueId={leagueId} match={match} />}
     </li>

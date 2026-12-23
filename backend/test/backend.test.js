@@ -85,3 +85,14 @@ test('findDuplicateTeams: merges two names for one club, never two real clubs', 
   ]);
   assert.deepEqual([...found], [['acv', 'acv-assen']]);
 });
+
+test('logos: big clubs have the right crest and no competition repeats one', () => {
+  const logos = require('../src/logos.json');
+  assert.equal(logos['ENG_1_premier-league'][teamId('ENG_1_premier-league', 'Man Utd')], 360);
+  assert.equal(logos['ENG_1_premier-league'].arsenal, 359);
+  assert.equal(logos['UEFA_1_champions-league'].inter, 110);
+  for (const [league, crests] of Object.entries(logos)) {
+    const ids = Object.values(crests);
+    assert.equal(new Set(ids).size, ids.length, league);
+  }
+});

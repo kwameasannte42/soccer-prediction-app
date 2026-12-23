@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ChevronDown, Star, Trophy } from 'lucide-react';
 import MatchRow from './MatchRow';
 
 const LeagueCard = ({ league, matches, startOpen, favourite, onFavourite, showDate }) => {
@@ -12,9 +13,10 @@ const LeagueCard = ({ league, matches, startOpen, favourite, onFavourite, showDa
             <span className="league-name">
               <span className="country">{league.countryName}</span>
               {league.name}
+              {/_CUP_|^UEFA/.test(league.id) && <Trophy className="cup" size={14} aria-hidden="true" />}
             </span>
             <span className="count">{matches.length}<span className="sr-only"> matches</span></span>
-            <span className="chevron" aria-hidden="true" />
+            <ChevronDown className="chevron" size={18} aria-hidden="true" />
           </button>
         </h3>
         <button
@@ -25,9 +27,7 @@ const LeagueCard = ({ league, matches, startOpen, favourite, onFavourite, showDa
           title="Keep at the top"
           onClick={() => onFavourite(league.id)}
         >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.8l-5.3 2.9 1.1-5.9L3.5 9.7l5.9-.8z" />
-          </svg>
+          <Star size={20} strokeWidth={1.75} aria-hidden="true" />
         </button>
       </header>
       {open && (

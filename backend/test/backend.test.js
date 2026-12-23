@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { parseCsv, toNumber } = require('../src/csv');
 const { teamId } = require('../src/teams');
-const { dedupe, kickoffUtc } = require('../src/sources');
+const { dedupe, findDuplicateTeams, kickoffUtc } = require('../src/sources');
 const { createModel, outcomes, marketProbabilities } = require('../src/model');
 const { predictMatch } = require('../src/predictions');
 
@@ -73,4 +73,15 @@ test('predictMatch: names the right team, survives no meetings, rejects unknown 
   assert.equal(p.market, null);
   assert.equal(predictMatch(league, 'weak', 'nobody'), null);
   assert.equal(predictMatch(league, 'weak', 'weak'), null);
+});
+
+test('findDuplicateTeams: merges two names for one club, never two real clubs', () => {
+  const found = findDuplicateTeams([
+    game('hoogeveen', 'acv', 1, 2), game('hoogeveen', 'acv-assen', 1, 2),
+    game('acv-assen', 'x', 0, 0, { date: '2026-09-01' }),
+    game('bury', 'y', 1, 0), game('bury-town', 'z', 1, 0),        // different opponents
+    game('p', 'q', 1, 1), game('p', 'r', 2, 0),                   // different scores
+    game('s', 't', 1, 1), game('s', 'u', 1, 1), game('t', 'u', 0, 1, { date: '2026-09-01' }), // t and u have met
+  ]);
+  assert.deepEqual([...found], [['acv', 'acv-assen']]);
 });

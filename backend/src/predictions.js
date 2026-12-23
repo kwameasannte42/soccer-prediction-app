@@ -39,7 +39,7 @@ async function getLeague(id) {
       names.set(m.home, m.homeName);
       names.set(m.away, m.awayName);
     }
-    return { info, matches, fixtures: current.fixtures, model, names };
+    return { info, matches, current: current.results, fixtures: current.fixtures, model, names };
   });
 }
 
@@ -55,7 +55,53 @@ function upcoming(league, date, today) {
   return league.fixtures
     .filter((f) => (date ? f.date === date : f.date >= today))
     .slice(0, date ? undefined : 20)
-    .map((f) => ({ id: `${f.date}_${f.home}_${f.away}`, ...publicMatch(league, f) }));
+    .map((f) => fixtureWithChances(league, f));
+}
+
+const matchId = (m) => `${m.date}_${m.home}_${m.away}`;
+
+function fixtureWithChances(league, f) {
+  const { probabilities, matchesSeen } = league.model.predict(f.home, f.away);
+  return {
+    id: matchId(f),
+    ...publicMatch(league, f),
+    probabilities,
+    lowConfidence: matchesSeen < MIN_MATCHES,
+  };
+}
+
+// Every competition's matches on one calendar day in the given time zone.
+// Finished matches carry a score and no chances: the model has already learned from them.
+async function matchesOn(date, timeZone) {
+  const { leagues, updatedAt } = await getLeagues();
+  const localDay = new Intl.DateTimeFormat('en-CA', {
+    timeZone, year: 'numeric', month: '2-digit', day: '2-digit',
+  });
+  const around = [-1, 0, 1].map((d) =>
+    new Date(Date.parse(`${date}T00:00:00Z`) + d * 86400000).toISOString().slice(0, 10)
+  );
+  const onDay = (m) =>
+    around.includes(m.date) && (m.kickoff ? localDay.format(new Date(m.kickoff)) : m.date) === date;
+
+  let unavailable = 0;
+  const days = await Promise.all(
+    leagues.map(async (info) => {
+      try {
+        const league = await getLeague(info.id);
+        const { id, name, country, countryName, flag, hasHistory } = info;
+        const matches = [
+          ...league.current.filter(onDay).map((m) => ({ id: matchId(m), ...publicMatch(league, m) })),
+          ...league.fixtures.filter(onDay).map((f) => fixtureWithChances(league, f)),
+        ].sort((a, b) => (a.kickoff ?? '~').localeCompare(b.kickoff ?? '~'));
+        return { id, name, country, countryName, flag, hasHistory, matches };
+      } catch (error) {
+        console.error(`${info.id}: ${error.message}`);
+        unavailable += 1;
+        return null;
+      }
+    })
+  );
+  return { date, updatedAt, unavailable, leagues: days.filter((l) => l?.matches.length) };
 }
 
 function recentForm(league, team) {
@@ -90,4 +136,4 @@ function predictMatch(league, home, away) {
   };
 }
 
-module.exports = { getLeagues, getLeague, upcoming, predictMatch, SETTINGS };
+module.exports = { getLeagues, getLeague, upcoming, matchesOn, predictMatch, SETTINGS };

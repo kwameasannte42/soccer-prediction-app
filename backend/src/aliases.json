@@ -59,5 +59,77 @@
   },
   "USA_1_mls": {
     "Los Angeles Football Club": "LAFC", "New York City Football Club": "New York City FC"
+  },
+  "ENG_CUP_fa-cup": {
+    "Nottingham": "Nottingham Forest",
+    "Aldershot": "Aldershot Town",
+    "Carlisle": "Carlisle United",
+    "Dover": "Dover Athletic",
+    "FC Halifax": "FC Halifax Town",
+    "Forest Green": "Forest Green Rovers",
+    "Harborough": "Harborough Town",
+    "Harrogate": "Harrogate Town",
+    "Kidderminster": "Kidderminster Harriers",
+    "Scunthorpe": "Scunthorpe United",
+    "Stafford": "Stafford Rangers",
+    "Sutton": "Sutton United",
+    "Wimborne": "Wimborne Town",
+    "Worcester": "Worcester City",
+    "Yeovil": "Yeovil Town"
+  },
+  "ESP_CUP_copa-del-rey": {
+    "Ath Bilbao": "Athletic Club",
+    "Atl. Paso": "Atlético Paso",
+    "Auriense Cented Academy": "Auriense",
+    "Dep. A Coruna": "Deportivo",
+    "El Espinar Sant Rafel": "CF San Rafael",
+    "Pena": "Peña Sport",
+    "Prat": "AE Prat"
+  },
+  "GER_CUP_dfb-pokal": {
+    "Aue": "FC Erzgebirge Aue",
+    "Grossaspach": "SG Sonnenhof Großaspch",
+    "Hoffenheim": "TSG Hoffenheim"
+  },
+  "NED_CUP_knvb-beker": {
+    "ACV": "ACV Assen",
+    "Ajax Amsterdam": "Ajax",
+    "Almkerk": "VV Almkerk",
+    "DOVO": "VV DOVO",
+    "EVV Echt": "EVV",
+    "Feyenoord Rotterdam": "Feyenoord",
+    "G.A. Eagles": "Go Ahead Eagles",
+    "Groesbeek": "Germania",
+    "HFC": "Koninklijke HFC",
+    "Halsteren": "RKSV Halsteren",
+    "Katwijk": "VV Katwijk",
+    "Longa": "Longa '30",
+    "Mierlo-Hout": "RKSV Mierlo-Hout",
+    "NEC Nijmegen": "Nijmegen",
+    "PSV Eindhoven": "PSV",
+    "RKVV Zwalu VFC": "RKVV Zwaluw",
+    "Raalte": "ROHDA Raalte",
+    "Rkvv Spartaan": "RKSV Spartaan'20",
+    "Sittard": "Fortuna Sittard",
+    "Sport Vereniging Zwaluwen Wierden": "SVZW Wierden",
+    "TEC VV": "TEC",
+    "TOGB": "Tot Ons Genoegen Berkel",
+    "TOP Oss": "Oss",
+    "UDI'19": "UDI 19",
+    "Watergraafsmeer": "JOS Watergraafsmeer",
+    "Westlandia": "RKVV Westlandia",
+    "Zwolle": "PEC Zwolle"
+  },
+  "SCO_CUP_scottish-cup": {
+    "Dundee Utd": "Dundee United"
+  },
+  "SCO_CUP_league-cup": {
+    "Ayr": "Ayr United",
+    "Dundee Utd": "Dundee United",
+    "Dunfermline": "Dunfermline Athletic",
+    "Inverness": "Inverness Caledonian Thistle"
+  },
+  "UEFA_CUP_nations-league": {
+    "Türkiye": "Turkey"
   }
 }

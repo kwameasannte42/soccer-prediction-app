@@ -1,6 +1,6 @@
 const express = require('express');
 const cors = require('cors');
-const { getLeagues, getLeague, upcoming, predictMatch } = require('./src/predictions');
+const { getLeagues, getLeague, upcoming, matchesOn, predictMatch } = require('./src/predictions');
 
 const app = express();
 app.use(cors());
@@ -18,10 +18,29 @@ app.get('/leagues', route(async (req, res) => {
   res.json(await getLeagues());
 }));
 
+const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
+const isTimeZone = (timeZone) => {
+  try {
+    new Intl.DateTimeFormat('en', { timeZone });
+    return true;
+  } catch {
+    return false;
+  }
+};
+
+// Every league's matches on one day, in the visitor's time zone.
+app.get('/day', route(async (req, res) => {
+  const date = String(req.query.date ?? '');
+  const tz = String(req.query.tz || 'UTC');
+  if (!isDate(date)) return res.status(400).json({ error: 'date must be YYYY-MM-DD' });
+  if (!isTimeZone(tz)) return res.status(400).json({ error: 'Unknown time zone' });
+  res.json(await matchesOn(date, tz));
+}));
+
 // Upcoming matches: one date, or the next 20 when no date is given.
 app.get('/matches', route(async (req, res) => {
   const date = req.query.date || null;
-  if (date && !/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+  if (date && !isDate(String(date))) {
     return res.status(400).json({ error: 'date must be YYYY-MM-DD' });
   }
   const league = await findLeague(req, res);
@@ -43,7 +62,15 @@ app.use((error, req, res, next) => {
 
 if (require.main === module) {
   const port = process.env.PORT || 5001;
-  app.listen(port, () => console.log(`Prediction server running on port ${port}`));
+  app.listen(port, () => {
+    console.log(`Prediction server running on port ${port}`);
+    // Load every league now so the first visitor does not wait for all of them.
+    const started = Date.now();
+    matchesOn(new Date().toISOString().slice(0, 10), 'UTC')
+      .then(({ unavailable }) =>
+        console.log(`Leagues loaded in ${Date.now() - started} ms, ${unavailable} unavailable`))
+      .catch((error) => console.error('Could not preload leagues:', error.message));
+  });
 }
 
 module.exports = app;

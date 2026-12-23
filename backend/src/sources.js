@@ -2,6 +2,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { parseCsv, toNumber } = require('./csv');
 const { teamId } = require('./teams');
+const countries = require('./countries.json');
 
 const MATCHDAY = 'https://raw.githubusercontent.com/oladeeayo/open-matchday/master';
 const HISTORY = 'https://raw.githubusercontent.com/datasets/football-datasets/main/datasets';
@@ -21,6 +22,22 @@ const HISTORY_FOLDERS = {
   'FRA_1_ligue-1': 'ligue-1',
 };
 
+// Limits simultaneous downloads so loading every league stays polite and small in memory.
+const MAX_DOWNLOADS = 12;
+let active = 0;
+const waiting = [];
+async function limited(task) {
+  if (active >= MAX_DOWNLOADS) await new Promise((resolve) => waiting.push(resolve));
+  else active += 1;
+  try {
+    return await task();
+  } finally {
+    const next = waiting.shift();
+    if (next) next(); // hands this slot straight to the next task
+    else active -= 1;
+  }
+}
+
 // Returns the file's text, or null when the source has no such file.
 // Falls back to a stale cached copy if the network fails.
 async function fetchText(url, cacheName, maxAgeMs) {
@@ -29,10 +46,13 @@ async function fetchText(url, cacheName, maxAgeMs) {
   if (stat && Date.now() - stat.mtimeMs < maxAgeMs) return fs.readFile(file, 'utf8');
 
   try {
-    const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
-    if (res.status === 404) return null;
-    if (!res.ok) throw new Error(`${res.status} from ${url}`);
-    const text = await res.text();
+    const text = await limited(async () => {
+      const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error(`${res.status} from ${url}`);
+      return res.text();
+    });
+    if (text === null) return null;
     await fs.mkdir(path.dirname(file), { recursive: true });
     const tmp = `${file}.${process.pid}.${Math.random().toString(36).slice(2)}`;
     await fs.writeFile(tmp, text);
@@ -63,6 +83,8 @@ async function loadLeagues() {
         id,
         name: l.league,
         country: id.split('_')[0],
+        countryName: countries[id.split('_')[0]]?.name ?? id.split('_')[0],
+        flag: countries[id.split('_')[0]]?.flag ?? '',
         results: l.results,
         fixtures: l.fixtures,
         hasHistory: id in HISTORY_FOLDERS,
@@ -132,18 +154,70 @@ function dedupe(matches) {
   return [...byPair.values()].flat().sort((a, b) => a.date.localeCompare(b.date));
 }
 
+// Finds clubs listed under two names. A club cannot play the same opponent twice on one
+// day, so two rows that agree on date, one side and score must agree on the other side too.
+// Returns a map from the rarer id to the more common one.
+function findDuplicateTeams(matches) {
+  const merged = new Map();
+  const resolve = (id) => (merged.has(id) ? resolve(merged.get(id)) : id);
+  const count = new Map();
+  const met = new Set();
+  for (const m of matches) {
+    for (const t of [m.home, m.away]) count.set(t, (count.get(t) ?? 0) + 1);
+    met.add(`${m.home}|${m.away}`).add(`${m.away}|${m.home}`);
+  }
+
+  for (let changed = true; changed; ) {
+    changed = false;
+    const seen = new Map();
+    for (const m of matches) {
+      const home = resolve(m.home);
+      const away = resolve(m.away);
+      const score = `${m.date}|${m.homeGoals ?? ''}-${m.awayGoals ?? ''}`;
+      for (const [key, other] of [[`${score}|h|${home}`, away], [`${score}|a|${away}`, home]]) {
+        const before = seen.get(key);
+        if (before === undefined) seen.set(key, other);
+        else if (resolve(before) !== resolve(other)) {
+          const [x, y] = [resolve(before), resolve(other)];
+          if (met.has(`${x}|${y}`)) continue; // they have played each other
+          const [keep, drop] = count.get(x) >= count.get(y) ? [x, y] : [y, x];
+          merged.set(drop, keep);
+          changed = true;
+        }
+      }
+    }
+  }
+  return new Map([...merged.keys()].map((id) => [id, resolve(id)]));
+}
+
 async function loadCurrent(league) {
   const [resultRows, fixtureRows, oddsRows] = await Promise.all([
     matchdayCsv(league, 'results'),
     matchdayCsv(league, 'fixtures'),
     matchdayCsv(league, 'odds_fixtures'),
   ]);
+  // The top 5 are matched to their history by name, so their aliases are complete already.
+  const duplicates = league in HISTORY_FOLDERS
+    ? new Map()
+    : findDuplicateTeams(
+        [...resultRows, ...fixtureRows].map((r) => ({
+          date: r.date,
+          home: teamId(league, r.home),
+          away: teamId(league, r.away),
+          homeGoals: r.ft_home,
+          awayGoals: r.ft_away,
+        }))
+      );
+  const id = (name) => {
+    const t = teamId(league, name);
+    return duplicates.get(t) ?? t;
+  };
   const base = (r) => ({
     season: SEASON,
     date: r.date,
     kickoff: kickoffUtc(r.date, r.time),
-    home: teamId(league, r.home),
-    away: teamId(league, r.away),
+    home: id(r.home),
+    away: id(r.away),
     homeName: r.home,
     awayName: r.away,
   });
@@ -186,4 +260,4 @@ async function loadCurrent(league) {
   return { results, fixtures };
 }
 
-module.exports = { loadLeagues, loadHistory, loadCurrent, dedupe, kickoffUtc, SEASON, REFRESH_MS, HISTORY_FOLDERS };
+module.exports = { loadLeagues, loadHistory, loadCurrent, dedupe, findDuplicateTeams, kickoffUtc, SEASON, REFRESH_MS, HISTORY_FOLDERS };

@@ -1,5 +1,3 @@
-import axios from 'axios';
-
 // Local backend during development, hosted backend in production builds.
 const API_URL =
   process.env.REACT_APP_API_URL ||
@@ -7,12 +5,16 @@ const API_URL =
     ? 'https://soccer-prediction-app-backend.onrender.com'
     : 'http://localhost:5001');
 
-const get = async (path, params) => (await axios.get(`${API_URL}${path}`, { params })).data;
+async function get(path, params = {}) {
+  const query = new URLSearchParams(params).toString();
+  const res = await fetch(`${API_URL}${path}${query ? `?${query}` : ''}`);
+  if (!res.ok) throw new Error(`${path} failed with ${res.status}`);
+  return res.json();
+}
+
+const timeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
 
 export const getLeagues = async () => (await get('/leagues')).leagues;
-
-// Without a date, returns the next 20 fixtures.
-export const getUpcomingMatches = async (league, date) =>
-  (await get('/matches', { league, date: date || undefined })).matches;
-
+export const getDay = (date) => get('/day', { date, tz: timeZone() });
+export const getUpcomingMatches = async (league) => (await get('/matches', { league })).matches;
 export const getMatchPrediction = (league, home, away) => get('/prediction', { league, home, away });

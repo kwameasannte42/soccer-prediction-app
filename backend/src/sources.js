@@ -6,6 +6,8 @@ const countries = require('./countries.json');
 
 const MATCHDAY = 'https://raw.githubusercontent.com/oladeeayo/open-matchday/master';
 const HISTORY = 'https://raw.githubusercontent.com/datasets/football-datasets/main/datasets';
+// Written daily by .github/workflows/save-odds.yml.
+const SAVED_ODDS = 'https://raw.githubusercontent.com/kwameasannte42/soccer-prediction-app/odds-data/odds.csv';
 const CACHE_DIR = process.env.CACHE_DIR || path.join(__dirname, '..', '.cache');
 
 const SEASON = '2627';
@@ -91,6 +93,30 @@ async function loadLeagues() {
       };
     }),
   };
+}
+
+// Saved pre-match odds, grouped by league. Parsed once and shared, since every league needs
+// it. The site works without them, so a failure only costs the bookmaker comparison.
+let savedOdds = null;
+function loadSavedOdds() {
+  if (!savedOdds || Date.now() - savedOdds.at > REFRESH_MS) {
+    const value = fetchText(SAVED_ODDS, 'odds/odds.csv', REFRESH_MS)
+      .then((text) => {
+        const byLeague = new Map();
+        for (const r of parseCsv(text ?? '')) {
+          if (!byLeague.has(r.league)) byLeague.set(r.league, []);
+          byLeague.get(r.league).push(r);
+        }
+        return byLeague;
+      })
+      .catch((error) => {
+        console.error('Saved odds unavailable:', error.message);
+        savedOdds = null;
+        return new Map();
+      });
+    savedOdds = { at: Date.now(), value };
+  }
+  return savedOdds.value;
 }
 
 function seasonCodes() {
@@ -191,10 +217,11 @@ function findDuplicateTeams(matches) {
 }
 
 async function loadCurrent(league) {
-  const [resultRows, fixtureRows, oddsRows] = await Promise.all([
+  const [resultRows, fixtureRows, oddsRows, saved] = await Promise.all([
     matchdayCsv(league, 'results'),
     matchdayCsv(league, 'fixtures'),
     matchdayCsv(league, 'odds_fixtures'),
+    loadSavedOdds(),
   ]);
   // The top 5 are matched to their history by name, so their aliases are complete already.
   const duplicates = league in HISTORY_FOLDERS
@@ -237,7 +264,8 @@ async function loadCurrent(league) {
   const near = (a, b) =>
     a.home === b.home && a.away === b.away && Math.abs(dayNumber(a.date) - dayNumber(b.date)) <= 1;
 
-  const odds = oddsRows
+  // Today's prices first, so they win over saved ones for matches still to come.
+  const odds = [...oddsRows, ...(saved.get(league) ?? [])]
     .map((r) => ({
       ...base(r),
       homeOdds: toNumber(r.home_odds),
@@ -247,17 +275,17 @@ async function loadCurrent(league) {
     }))
     .filter((o) => o.homeOdds > 1 && o.drawOdds > 1 && o.awayOdds > 1);
 
+  const oddsFor = (m) => {
+    const o = odds.find((x) => near(x, m));
+    return o ? { home: o.homeOdds, draw: o.drawOdds, away: o.awayOdds, books: o.books } : null;
+  };
+  for (const r of results) r.odds = oddsFor(r);
+
   const fixtures = dedupe(fixtureRows.map(base).filter((f) => f.home !== f.away))
     .filter((f) => !results.some((r) => near(r, f)))
-    .map((f) => {
-      const o = odds.find((x) => near(x, f));
-      return {
-        ...f,
-        odds: o ? { home: o.homeOdds, draw: o.drawOdds, away: o.awayOdds, books: o.books } : null,
-      };
-    });
+    .map((f) => ({ ...f, odds: oddsFor(f) }));
 
   return { results, fixtures };
 }
 
-module.exports = { loadLeagues, loadHistory, loadCurrent, dedupe, findDuplicateTeams, kickoffUtc, SEASON, REFRESH_MS, HISTORY_FOLDERS };
+module.exports = { matchdayCsv, loadLeagues, loadHistory, loadCurrent, dedupe, findDuplicateTeams, kickoffUtc, SEASON, REFRESH_MS, HISTORY_FOLDERS };

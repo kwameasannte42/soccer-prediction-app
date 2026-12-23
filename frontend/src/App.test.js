@@ -27,6 +27,7 @@ const accuracy = {
   unavailable: 0,
   overall: { matches: 200, correct: 104, homeWins: 88 },
   top5: { matches: 0, correct: 0, homeWins: 0 },
+  market: { matches: 80, correct: 40, marketCorrect: 44, error: 0.612, marketError: 0.598 },
   confidence: [{ from: 60, matches: 50, correct: 33, said: 0.64 }],
   leagues: [
     { id: 'A', name: 'Big League', countryName: 'X', flag: '', matches: 40, correct: 20, homeWins: 18 },
@@ -89,6 +90,7 @@ test('accuracy page shows the record, handles an empty group and hides tiny leag
   expect(await screen.findByText('52%')).toBeInTheDocument();
   expect(screen.getByText('No finished matches in this period.')).toBeInTheDocument();
   expect(screen.getByText('Big League')).toBeInTheDocument();
+  expect(screen.getByRole('row', { name: 'Top pick right 50% 55%' })).toBeInTheDocument();
   expect(screen.queryByText('Tiny League')).toBeNull();
   fireEvent.click(screen.getByRole('button', { name: 'Last 7 days' }));
   await screen.findByText('52%');

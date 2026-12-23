@@ -293,6 +293,8 @@ button.match-row:hover { background: var(--raised); }
 .legend { margin-top: 10px; }
 .legend-line { display: inline-block; width: 3px; height: 12px; margin: 0 6px 0 16px; vertical-align: -2px; background: var(--ink); }
 .ranking tbody th { display: flex; align-items: center; gap: 12px; }
+.versus td { font: 700 1.5rem/1.2 var(--display); }
+.versus-note { margin-top: 10px; }
 .how { display: flex; gap: 10px; font-size: 0.875rem; }
 .how svg { flex: none; color: var(--accent); }
 

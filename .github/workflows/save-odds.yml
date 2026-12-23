@@ -1,0 +1,38 @@
+# Saves pre-match bookmaker odds every day to the odds-data branch. They are kept off main
+# so that saving them does not redeploy the site.
+name: Save odds
+
+on:
+  schedule:
+    - cron: '23 7 * * *' # after open-matchday's daily refresh, usually around 05:30 UTC
+    - cron: '23 13 * * *' # again, in case that refresh was late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: save-odds
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: odds-data
+          path: odds-data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node backend/scripts/save-odds.js odds-data/odds.csv
+      - name: Commit if anything changed
+        working-directory: odds-data
+        run: |
+          git add odds.csv
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Save odds $(date -u +%F)"
+          git push

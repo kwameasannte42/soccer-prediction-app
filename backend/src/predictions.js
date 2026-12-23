@@ -97,6 +97,30 @@ const finishedMatch = (league, m) => ({
   correct: m.forecast.lowConfidence ? null : topPick(m.forecast.probabilities) === outcome(m),
 });
 
+// Brier score: 0 is perfect, and saying a third for everything scores 0.67.
+const brier = (p, actual) =>
+  ['home', 'draw', 'away'].reduce((sum, k) => sum + (p[k] - (k === actual ? 1 : 0)) ** 2, 0);
+
+// Our forecasts and the bookmakers', over just the matches where we have both.
+function compareWithMarket(matches) {
+  const s = { matches: 0, correct: 0, marketCorrect: 0, error: 0, marketError: 0 };
+  for (const m of matches) {
+    const market = marketProbabilities(m.odds);
+    if (!market || !m.forecast || m.forecast.lowConfidence) continue;
+    const actual = outcome(m);
+    s.matches += 1;
+    s.correct += topPick(m.forecast.probabilities) === actual ? 1 : 0;
+    s.marketCorrect += topPick(market) === actual ? 1 : 0;
+    s.error += brier(m.forecast.probabilities, actual);
+    s.marketError += brier(market, actual);
+  }
+  if (s.matches) {
+    s.error /= s.matches;
+    s.marketError /= s.matches;
+  }
+  return s;
+}
+
 // Scores forecasts against results. Low-confidence forecasts are not counted, because the
 // app does not show them as predictions either.
 function scoreForecasts(matches) {
@@ -150,6 +174,7 @@ async function accuracy(since) {
     unavailable,
     overall,
     top5,
+    market: compareWithMarket(played.flatMap((p) => p.matches)),
     confidence,
     leagues: played
       .map(({ league, matches }) => {
@@ -227,4 +252,4 @@ function predictMatch(league, home, away) {
   };
 }
 
-module.exports = { getLeagues, getLeague, upcoming, matchesOn, accuracy, scoreForecasts, predictMatch, SETTINGS };
+module.exports = { getLeagues, getLeague, upcoming, matchesOn, accuracy, scoreForecasts, compareWithMarket, predictMatch, SETTINGS };

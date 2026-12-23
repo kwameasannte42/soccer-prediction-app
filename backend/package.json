@@ -8,6 +8,7 @@
     "test": "node --test",
     "backtest": "node scripts/backtest.js",
     "check-data": "node scripts/check-data.js",
+    "save-odds": "node scripts/save-odds.js",
     "build-logos": "node scripts/build-logos.js"
   },
   "dependencies": {

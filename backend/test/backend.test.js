@@ -4,7 +4,8 @@ const { parseCsv, toNumber } = require('../src/csv');
 const { teamId } = require('../src/teams');
 const { dedupe, findDuplicateTeams, kickoffUtc } = require('../src/sources');
 const { createModel, outcomes, marketProbabilities } = require('../src/model');
-const { predictMatch, scoreForecasts } = require('../src/predictions');
+const { parseArchive, addOdds, formatArchive } = require('../src/oddsArchive');
+const { predictMatch, scoreForecasts, compareWithMarket } = require('../src/predictions');
 
 const game = (home, away, homeGoals, awayGoals, extra = {}) => ({
   season: '2627', date: '2026-08-01', home, away, homeName: home, awayName: away,
@@ -110,4 +111,34 @@ test('scoreForecasts: counts hits, groups by confidence, skips low confidence', 
   assert.deepEqual([s.matches, s.correct, s.homeWins], [4, 3, 1]);
   assert.deepEqual(s.confidence.map((b) => [b.from, b.matches, b.correct]), [[30, 1, 1], [60, 2, 1], [80, 1, 1]]);
   close(s.confidence[1].said, 0.64);
+});
+
+test('odds archive: keeps the last price before kickoff and survives a round trip', () => {
+  const row = (home_odds, update_utc, extra = {}) => ({
+    match_id: 'm1', date: '2026-12-26', time: '16:00', home: 'A, B', away: 'C "D"',
+    kickoff_utc: '2026-12-26T15:00:00Z', home_odds, draw_odds: '3.5', away_odds: '4', n_books: '9', update_utc, ...extra,
+  });
+  let archive = parseArchive('');
+  addOdds(archive, 'L', [row('2.0', '2026-12-25T06:00:00Z'), row('1.9', '2026-12-26T06:00:00Z')]);
+  addOdds(archive, 'L', [
+    row('2.2', '2026-12-24T06:00:00Z'), // older than what we have
+    row('1.1', '2026-12-26T16:00:00Z'), // after kickoff
+    row('', '2026-12-26T07:00:00Z'),    // no price
+  ]);
+  archive = parseArchive(formatArchive(archive));
+  assert.equal(archive.size, 1);
+  const [saved] = archive.values();
+  assert.deepEqual([saved.home_odds, saved.home, saved.away], ['1.9', 'A, B', 'C "D"']);
+});
+
+test('compareWithMarket: only matches with both forecasts count', () => {
+  const forecast = { probabilities: { home: 0.6, draw: 0.2, away: 0.2 }, lowConfidence: false };
+  const s = compareWithMarket([
+    game('a', 'b', 1, 0, { forecast, odds: { home: 4, draw: 4, away: 2 } }),
+    game('a', 'b', 1, 0, { forecast, odds: null }),
+    game('a', 'b', 1, 0, { forecast: { ...forecast, lowConfidence: true }, odds: { home: 4, draw: 4, away: 2 } }),
+  ]);
+  assert.deepEqual([s.matches, s.correct, s.marketCorrect], [1, 1, 0]);
+  close(s.error, 0.24);
+  close(s.marketError, 0.875);
 });

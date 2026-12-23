@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CircleCheck, Gauge, ListOrdered } from 'lucide-react';
+import { CircleCheck, Gauge, Landmark, ListOrdered } from 'lucide-react';
 import { getAccuracy } from '../services/apiService';
 import { percent, useLoad } from '../utils';
 import { Failed, Loading } from './Status';
@@ -21,6 +21,33 @@ const Record = ({ title, score }) => (
       </>
     )}
   </div>
+);
+
+const Versus = ({ market }) => (
+  <section className="panel">
+    <h3><Landmark size={18} aria-hidden="true" />Against the bookmakers</h3>
+    <p className="muted small">
+      The {market.matches.toLocaleString()} matches where we have both our forecast and bookmaker odds from before kickoff.
+    </p>
+    <table className="versus">
+      <thead>
+        <tr><th scope="col"><span className="sr-only">Measure</span></th><th scope="col">Us</th><th scope="col">Bookmakers</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Top pick right</th>
+          <td>{percent(market.correct / market.matches)}</td>
+          <td>{percent(market.marketCorrect / market.matches)}</td>
+        </tr>
+        <tr>
+          <th scope="row">Error in the percentages<span className="country">Lower is better, 0 is perfect</span></th>
+          <td>{market.error.toFixed(3)}</td>
+          <td>{market.marketError.toFixed(3)}</td>
+        </tr>
+      </tbody>
+    </table>
+    <p className="muted small versus-note">Odds have been saved since November 20, 2026, so earlier matches are not included.</p>
+  </section>
 );
 
 const AccuracyView = () => {
@@ -92,6 +119,8 @@ const AccuracyView = () => {
               </p>
             </section>
           )}
+
+          {data.market?.matches > 0 && <Versus market={data.market} />}
 
           {listed.length > 0 && (
             <section className="panel">

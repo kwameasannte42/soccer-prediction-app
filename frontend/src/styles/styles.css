@@ -37,6 +37,7 @@ label {
 
 input[type="date"],
 select {
+    box-sizing: border-box;
     width: 100%;
     padding: 10px;
     margin-bottom: 20px;
@@ -109,41 +110,94 @@ ul li button:hover {
     background-color: #74b9ff;
 }
 
-/* Predicted Team Styles */
+/* Prediction details */
+.match-item {
+    text-align: left;
+}
+
+ul li p.kickoff {
+    font-size: 0.95rem;
+    color: #636e72;
+}
+
 .prediction-result {
-    margin-top: 10px;
-    padding: 10px;
+    flex-basis: 100%;
+    margin-top: 15px;
+    padding: 15px;
     background-color: #f9f9f9;
-    border-left: 6px solid #2ecc71;  /* Green bar indicating the winner */
-    font-size: 1.2rem;
-    color: #2d3436;
-    font-weight: 600;
+    border-left: 6px solid #0984e3;
     border-radius: 5px;
+    text-align: left;
+    color: #2d3436;
 }
 
-.prediction-result p {
-    margin: 0;
+ul li .prediction-result p {
+    font-size: 1rem;
+    margin: 6px 0;
 }
 
-.prediction-result span {
-    color: #2ecc71;
-    font-weight: bold;
+ul li .prediction-result p.pick {
+    font-size: 1.2rem;
 }
 
-.winner-home {
-    background-color: #2ecc71;
-    color: #fff;
-    padding: 8px;
+.prediction-result h3 {
+    margin: 16px 0 4px;
+    font-size: 1rem;
+}
+
+.chances {
+    margin: 12px 0;
+}
+
+.chances-label {
+    font-weight: 600;
+}
+
+.chances-bar {
+    display: flex;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.bar-home { background-color: #0984e3; }
+.bar-draw { background-color: #b2bec3; }
+.bar-away { background-color: #e17055; }
+
+.chances-values {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form {
+    display: inline-block;
+    width: 24px;
+    margin-right: 4px;
     border-radius: 4px;
+    color: #fff;
+    text-align: center;
     font-weight: 700;
 }
 
-.winner-away {
-    background-color: #e74c3c;
-    color: #fff;
-    padding: 8px;
-    border-radius: 4px;
-    font-weight: 700;
+.form-W { background-color: #00795f; }
+.form-D { background-color: #636e72; }
+.form-L { background-color: #c0392b; }
+
+.low-confidence,
+.error {
+    color: #c0392b;
+    font-weight: 600;
+}
+
+ul li .prediction-result p.trained-on,
+.credits {
+    font-size: 0.85rem;
+    color: #636e72;
+}
+
+.credits {
+    margin-top: 30px;
 }
 
 /* Media Queries */

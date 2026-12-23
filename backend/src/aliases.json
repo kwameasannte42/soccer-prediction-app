@@ -1,0 +1,63 @@
+{
+  "ENG_1_premier-league": { "Man Utd": "Man United", "Spurs": "Tottenham" },
+  "ESP_1_la-liga": {
+    "Athletic Club": "Ath Bilbao", "Atlético de Madrid": "Ath Madrid", "RC Deportivo": "La Coruna",
+    "RCD Espanyol de Barcelona": "Espanol", "R. Racing Club": "Santander", "Rayo Vallecano": "Vallecano",
+    "Real Betis": "Betis", "Real Sociedad": "Sociedad", "Deportivo Alavés": "Alaves",
+    "CA Osasuna": "Osasuna", "Levante UD": "Levante", "Villareal": "Villarreal"
+  },
+  "GER_1_bundesliga": {
+    "1. FC Köln": "FC Koln", "1. FC Union Berlin": "Union Berlin", "1. FSV Mainz 05": "Mainz",
+    "Bayer 04 Leverkusen": "Leverkusen", "Borussia Dortmund": "Dortmund",
+    "Borussia Mönchengladbach": "M'gladbach", "Eintracht Frankfurt": "Ein Frankfurt",
+    "FC Bayern München": "Bayern Munich", "Hamburger SV": "Hamburg", "SC Paderborn 07": "Paderborn",
+    "SV 07 Elversberg": "Elversberg", "SV Werder Bremen": "Werder Bremen", "TSG Hoffenheim": "Hoffenheim",
+    "VfB Stuttgart": "Stuttgart", "Fortuna Dusseldorf": "Dusseldorf"
+  },
+  "ITA_1_serie-a": { "Internazionale": "Inter" },
+  "FRA_1_ligue-1": {
+    "AJ Auxerre": "Auxerre", "AS Monaco": "Monaco", "Angers SCO": "Angers", "ESTAC Troyes": "Troyes",
+    "Havre Athletic Club": "Le Havre", "LOSC Lille": "Lille", "OGC Nice": "Nice",
+    "Olympique Lyonnais": "Lyon", "Olympique de Marseille": "Marseille", "Paris Saint-Germain": "Paris SG",
+    "RC Lens": "Lens", "RC Strasbourg Alsace": "Strasbourg", "Stade Brestois 29": "Brest",
+    "Stade Rennais": "Rennes", "Stade Rennais FC": "Rennes"
+  },
+  "AUT_1_bundesliga": { "LASK": "LASK Linz" },
+  "BOL_1_division-profesional": {
+    "Academia del Balompie": "ABB", "Independiente": "Independiente Petrolero", "SA Bulo Bulo": "San Antonio Bulo Bulo", "Tomayapo": "Real Tomayapo"
+  },
+  "DEN_1_superliga": {
+    "Aarhus": "AGF", "FC Copenhagen": "F.C. København", "Lyngby": "Lyngby Boldklub",
+    "Odense": "Odense Boldklub", "Sonderjyske": "Sønderjyske Fodbold"
+  },
+  "ECU_1_liga-pro": {
+    "Dep. Cuenca": "Deportivo Cuenca", "Ind. del Valle": "Independiente del Valle", "LDU Quito": "Liga de Quito",
+    "Leones": "Leones del Norte", "Libertad (Ecuador)": "Libertad", "Tecnico U.": "Técnico Universitario",
+    "U. Catolica": "Universidad Católica (Quito)"
+  },
+  "NOR_1_eliteserien": { "HamKam": "Hamarkameratene", "Sarpsborg FK": "Sarpsborg 08" },
+  "PER_1_liga-1": {
+    "AD Tarma": "ADT", "Alianza Atl.": "Alianza Atlético", "Cienciano": "Cienciano del Cusco",
+    "Cajamarca": "UTC", "U. de Deportes": "Universitario", "FBC Melgar": "Melgar", "Grau": "Atlético Grau", "Moquegua": "Deportivo Moquegua"
+  },
+  "RUS_1_premier-liga": {
+    "Akron Togliatti": "Akron Tolyatti", "Baltika": "FC Baltika Kaliningrad", "Dinamo Moscow": "Dynamo Moscow",
+    "Gazovik Orenburg": "Orenburg", "Krylia Sovetov": "Krylya Sovetov", "Zenit": "Zenit St Petersburg"
+  },
+  "SCO_3_league-one": { "Airdrie Utd": "Airdrieonians", "Queen of Sth": "Queen of South" },
+  "SCO_4_league-two": { "Annan": "Annan Athletic", "Elgin": "Elgin City", "Forfar": "Forfar Athletic" },
+  "SWE_1_allsvenskan": {
+    "IFK Göteborg": "Goteborg", "IK Sirius": "Sirius", "Mjällby AIF": "Mjallby", "Örgryte IS": "Orgryte"
+  },
+  "UEFA_1_champions-league": { "Bayern Munich": "Bayern München", "Slavia Prague": "Slavia Praha" },
+  "UEFA_1_europa-league": {
+    "RB Salzburg": "Salzburg", "Sparta Prague": "Sparta Praha", "Stade Rennais": "Rennes"
+  },
+  "UEFA_1_conference-league": {
+    "F.C. København": "Copenhagen", "Iberia Tbilisi": "Iberia 1999", "Mjällby AIF": "Mjällby",
+    "Red Star Belgrade": "Crvena Zvezda"
+  },
+  "USA_1_mls": {
+    "Los Angeles Football Club": "LAFC", "New York City Football Club": "New York City FC"
+  }
+}

@@ -1,129 +1,105 @@
-import React, { useState } from 'react';
-import { getUpcomingMatches, getMatchPrediction } from '../services/apiService';
-import '../styles/styles.css';  // Import the modern styles
+import React, { useEffect, useState } from 'react';
+import { getLeagues, getUpcomingMatches, getMatchPrediction } from '../services/apiService';
+import PredictionResult from './PredictionResult';
+import '../styles/styles.css';
 
-const leagues = [
-  { name: 'EPL', id: 39 },        // Premier League
-  { name: 'La Liga', id: 140 },   // La Liga
-  { name: 'Serie A', id: 135 },   // Serie A
-  { name: 'Bundesliga', id: 78 }, // Bundesliga
-  { name: 'Ligue 1', id: 61 },    // Ligue 1
-  { name: 'UEFA Champions League', id: 2 },    // Champions League
-  { name: 'UEFA Europa League', id: 3 },       // Europa League
-  { name: 'Carabao Cup', id: 48 },             // Carabao Cup
-  { name: 'FA Cup', id: 45 },                  // FA Cup
-  { name: 'UEFA Conference League', id: 848 }, // Conference League
-  { name: 'Portugal Primeira Liga', id: 94 },  // Portugal Primeira Liga
-  { name: 'MLS', id: 253 },                    // Major League Soccer (MLS)
-  { name: 'Coppa Italia', id: 137 },           // Coppa Italia
-  { name: 'English League 2', id: 41 },        // English League 2
-  { name: 'English Championship', id: 40 },    // Championship
-];
+const LeagueOptions = ({ leagues }) =>
+  leagues.map((l) => (
+    <option key={l.id} value={l.id}>
+      {l.hasHistory ? l.name : `${l.country} – ${l.name}`}
+    </option>
+  ));
+
+const kickoffText = (match) =>
+  match.kickoff
+    ? new Date(match.kickoff).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })
+    : `${match.date} (time to be confirmed)`;
 
 const PredictionForm = () => {
-  const [selectedDate, setSelectedDate] = useState('');
-  const [selectedLeague, setSelectedLeague] = useState('');
-  const [matches, setMatches] = useState([]);
-  const [loading, setLoading] = useState(false);
+  const [leagues, setLeagues] = useState([]);
+  const [league, setLeague] = useState('');
+  const [date, setDate] = useState('');
+  const [results, setResults] = useState(null); // { league, matches } from the last search
   const [predictions, setPredictions] = useState({});
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
-  const handleDateChange = (e) => {
-    setSelectedDate(e.target.value);
-  };
+  useEffect(() => {
+    getLeagues()
+      .then(setLeagues)
+      .catch(() => setError('Could not load the leagues. Is the backend running?'));
+  }, []);
 
-  const handleLeagueChange = (e) => {
-    setSelectedLeague(e.target.value);
-  };
-
-  const fetchMatches = async () => {
+  const handleSubmit = async (e) => {
+    e.preventDefault();
     setLoading(true);
+    setError('');
+    setPredictions({});
     try {
-      const result = await getUpcomingMatches(selectedDate, selectedLeague);
-      setMatches(result);
-    } catch (error) {
-      console.error('Error fetching matches:', error);
+      setResults({ league, matches: await getUpcomingMatches(league, date) });
+    } catch {
+      setResults(null);
+      setError('Could not load matches. Please try again.');
     } finally {
       setLoading(false);
     }
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    fetchMatches();
-  };
-
   const handlePredict = async (match) => {
+    setError('');
     try {
-      const prediction = await getMatchPrediction(match.teams.home.id, match.teams.away.id);
-      setPredictions((prev) => ({
-        ...prev,
-        [match.fixture.id]: prediction,
-      }));
-    } catch (error) {
-      console.error('Error fetching prediction:', error);
+      const prediction = await getMatchPrediction(results.league, match.home.id, match.away.id);
+      setPredictions((prev) => ({ ...prev, [match.id]: prediction }));
+    } catch {
+      setError('Could not get that prediction. Please try again.');
     }
   };
 
+  const available = leagues.filter((l) => l.fixtures > 0);
+
   return (
-    <div className="app-container">
-      <h1>Soccer Prediction App</h1>
+    <>
       <form onSubmit={handleSubmit} className="prediction-form">
-        <div>
-          <label>Date:</label>
-          <input type="date" value={selectedDate} onChange={handleDateChange} required />
-        </div>
+        <label htmlFor="league">League</label>
+        <select id="league" value={league} onChange={(e) => setLeague(e.target.value)} required>
+          <option value="">Select a league</option>
+          <optgroup label="Top 5 (history since 1993)">
+            <LeagueOptions leagues={available.filter((l) => l.hasHistory)} />
+          </optgroup>
+          <optgroup label="Other competitions (this season only)">
+            <LeagueOptions leagues={available.filter((l) => !l.hasHistory)} />
+          </optgroup>
+        </select>
 
-        <div>
-          <label>Leagues:</label>
-          <select value={selectedLeague} onChange={handleLeagueChange} required>
-            <option value="">Select a league</option>
-            {leagues.map((league) => (
-              <option key={league.id} value={league.id}>{league.name}</option>
-            ))}
-          </select>
-        </div>
+        <label htmlFor="date">Date (leave empty for the next fixtures)</label>
+        <input id="date" type="date" value={date} onChange={(e) => setDate(e.target.value)} />
 
-        <button type="submit" disabled={loading}>
-          {loading ? 'Loading...' : 'Fetch Matches'}
-        </button>
+        <button type="submit" disabled={loading}>{loading ? 'Loading...' : 'Show matches'}</button>
       </form>
 
-      {matches.length === 0 && !loading && (
-        <p>No matches found for the selected date and league.</p>
-      )}
-
-      {matches.length > 0 && (
-        <div>
-          <h2>Upcoming Matches</h2>
+      {error && <p className="error" role="alert">{error}</p>}
+      {results && results.matches.length === 0 && <p>No upcoming matches found.</p>}
+      {results && results.matches.length > 0 && (
+        <>
+          <h2>Upcoming matches</h2>
           <ul>
-            {matches.map(match => (
-              <li key={match.fixture.id} className="match-item">
+            {results.matches.map((match) => (
+              <li key={match.id} className="match-item">
                 <div>
-                  <p>{match.teams.home.name} vs {match.teams.away.name}</p>
-                  <p>{new Date(match.fixture.date).toLocaleString()}</p>
+                  <p>{match.home.name} vs {match.away.name}</p>
+                  <p className="kickoff">{kickoffText(match)}</p>
                 </div>
-                <div>
-                  <button onClick={() => handlePredict(match)}>
-                    {predictions[match.fixture.id] ? 'Predicted' : 'Predict Winner'}
-                  </button>
-
-                  {predictions[match.fixture.id] && (
-                    <div className="prediction-result">
-                      <p>
-                        Prediction: 
-                        <span className={predictions[match.fixture.id].prediction === match.teams.home.name ? 'winner-home' : 'winner-away'}>
-                          {predictions[match.fixture.id].prediction}
-                        </span>
-                      </p>
-                    </div>
-                  )}
-                </div>
+                {predictions[match.id] ? (
+                  <PredictionResult prediction={predictions[match.id]} />
+                ) : (
+                  <button type="button" onClick={() => handlePredict(match)}>Predict</button>
+                )}
               </li>
             ))}
           </ul>
-        </div>
+        </>
       )}
-    </div>
+    </>
   );
 };
 

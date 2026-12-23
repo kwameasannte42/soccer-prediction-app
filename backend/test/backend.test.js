@@ -5,7 +5,8 @@ const { teamId } = require('../src/teams');
 const { dedupe, findDuplicateTeams, kickoffUtc } = require('../src/sources');
 const { createModel, outcomes, marketProbabilities } = require('../src/model');
 const { parseArchive, addOdds, formatArchive } = require('../src/oddsArchive');
-const { predictMatch, scoreForecasts, compareWithMarket } = require('../src/predictions');
+const { goalsLeft, liveChances, parseEvent } = require('../src/live');
+const { predictMatch, scoreForecasts, compareWithMarket, linkLive, liveMatch } = require('../src/predictions');
 
 const game = (home, away, homeGoals, awayGoals, extra = {}) => ({
   season: '2627', date: '2026-08-01', home, away, homeName: home, awayName: away,
@@ -141,4 +142,65 @@ test('compareWithMarket: only matches with both forecasts count', () => {
   assert.deepEqual([s.matches, s.correct, s.marketCorrect], [1, 1, 0]);
   close(s.error, 0.24);
   close(s.marketError, 0.875);
+});
+
+const espnEvent = (name, displayClock, extra = {}) => ({
+  date: '2026-12-26T15:00Z',
+  status: { displayClock, period: 2, type: { name, state: 'in', completed: false }, ...extra.status },
+  competitions: [{
+    competitors: [
+      { homeAway: 'home', score: '1', team: { id: '359' } },
+      { homeAway: 'away', score: '0', team: { id: '357' } },
+    ],
+    details: extra.details ?? [],
+  }],
+});
+
+test('live: chances start at the forecast and move with score, time and red cards', () => {
+  const xg = { home: 1.5, away: 1.2 };
+  const none = { home: 0, away: 0 };
+  const at = (minute, goals = none, reds = none, stoppage = 0) =>
+    liveChances(xg, { goals, reds, clock: { minute, stoppage } }, -0.08).probabilities;
+  close(at(0).home, outcomes(1.5, 1.2, -0.08).probabilities.home);
+  const lead = { home: 1, away: 0 };
+  assert.ok(at(30, lead).home > at(0).home);
+  assert.ok(at(80, lead).home > at(30, lead).home);
+  assert.ok(at(90, lead, none, 9).home > 0.97);
+  assert.ok(at(30, none, { home: 1, away: 0 }).home < at(30).home);
+  const p = at(60, { home: 2, away: 2 });
+  close(p.home + p.draw + p.away, 1);
+  for (let m = 1; m <= 90; m++) {
+    assert.ok(goalsLeft({ minute: m, stoppage: 0 }) < goalsLeft({ minute: m - 1, stoppage: 0 }));
+  }
+});
+
+test('live: reads the clock, red cards and how a match ended', () => {
+  const live = parseEvent(espnEvent('STATUS_SECOND_HALF', "90'+3'", { details: [{ redCard: true, team: { id: '357' } }] }));
+  assert.deepEqual([live.phase, live.label, live.goals, live.reds, live.clock],
+    ['live', "90+3'", { home: 1, away: 0 }, { home: 0, away: 1 }, { minute: 90, stoppage: 3 }]);
+  assert.equal(parseEvent(espnEvent('STATUS_HALFTIME', "45'")).label, 'HT');
+  assert.equal(parseEvent(espnEvent('STATUS_OVERTIME', "100'", { status: { period: 3 } })).phase, 'extra');
+  const ended = (name) => parseEvent(espnEvent(name, "90'", { status: { type: { name, state: 'post', completed: true } } }));
+  assert.deepEqual([ended('STATUS_FULL_TIME').label, ended('STATUS_FINAL_PEN').label, ended('STATUS_FINAL_AET').label], ['FT', 'Pens', 'AET']);
+  assert.equal(ended('STATUS_POSTPONED').phase, 'off');
+  assert.equal(parseEvent(espnEvent('STATUS_SCHEDULED', "0'", { status: { type: { name: 'STATUS_SCHEDULED', state: 'pre' } } })), null);
+});
+
+test('live: links by club and kickoff, never when two fixtures fit', () => {
+  const model = createModel();
+  for (let i = 0; i < 6; i++) model.update(game('arsenal', 'leeds', 2, 0));
+  const league = (kickoff) => ({
+    info: { id: 'ENG_1_premier-league', hasHistory: true }, model,
+    fixtures: [{ date: '2026-12-26', kickoff, home: 'arsenal', away: 'leeds' }],
+  });
+  const event = parseEvent(espnEvent('STATUS_FIRST_HALF', "20'"));
+  const right = league('2026-12-26T15:00:00Z');
+  const [link] = linkLive([event], [right]);
+  const shown = liveMatch(link);
+  assert.equal(shown.id, '2026-12-26_arsenal_leeds');
+  assert.ok(shown.probabilities.home > 0.5);
+  assert.equal(liveMatch({ ...link, event: { ...event, phase: 'finished', label: 'FT' } }).correct, true);
+  assert.equal(liveMatch({ ...link, event: { ...event, phase: 'finished', label: 'Pens' } }).correct, null);
+  assert.equal(linkLive([event], [league('2026-12-27T15:00:00Z')]).length, 0);
+  assert.equal(linkLive([event], [right, right]).length, 0);
 });

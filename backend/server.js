@@ -1,6 +1,6 @@
 const express = require('express');
 const cors = require('cors');
-const { getLeagues, getLeague, upcoming, matchesOn, accuracy, predictMatch } = require('./src/predictions');
+const { getLeagues, getLeague, upcoming, matchesOn, accuracy, predictMatch, liveMatches } = require('./src/predictions');
 
 const app = express();
 app.use(cors());
@@ -35,6 +35,11 @@ app.get('/day', route(async (req, res) => {
   if (!isDate(date)) return res.status(400).json({ error: 'date must be YYYY-MM-DD' });
   if (!isTimeZone(tz)) return res.status(400).json({ error: 'Unknown time zone' });
   res.json(await matchesOn(date, tz));
+}));
+
+// Scores and updated chances for matches in progress or finished since the daily refresh.
+app.get('/live', route(async (req, res) => {
+  res.json(await liveMatches());
 }));
 
 // How this season's forecasts compared with results; ?days=30 limits it to recent matches.

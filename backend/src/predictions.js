@@ -1,5 +1,6 @@
 const { loadLeagues, loadHistory, loadCurrent, REFRESH_MS, SEASON } = require('./sources');
 const { createModel, marketProbabilities } = require('./model');
+const { liveChances, liveEvents } = require('./live');
 const logos = require('./logos.json'); // built by scripts/build-logos.js
 
 // Chosen by scripts/backtest.js --tune.
@@ -220,6 +221,53 @@ async function matchesOn(date, timeZone) {
   return { date, updatedAt, unavailable, leagues: days.filter((l) => l?.matches.length) };
 }
 
+// Pairs live events with our fixtures by ESPN club id and kickoff time. Two fixtures fitting
+// one event would mean a wrong score on one of them, so neither is used.
+function linkLive(events, leagues) {
+  const byClubs = new Map();
+  for (const league of leagues) {
+    const crests = logos[league.info.id] ?? {};
+    for (const fixture of league.fixtures) {
+      if (!crests[fixture.home] || !crests[fixture.away] || !fixture.kickoff) continue;
+      const key = `${crests[fixture.home]}-${crests[fixture.away]}`;
+      if (!byClubs.has(key)) byClubs.set(key, []);
+      byClubs.get(key).push({ league, fixture });
+    }
+  }
+  return events.flatMap((event) => {
+    const fits = (byClubs.get(`${event.home}-${event.away}`) ?? [])
+      .filter(({ fixture }) => Math.abs(Date.parse(fixture.kickoff) - event.kickoff) <= 3 * 3600000);
+    return fits.length === 1 ? [{ event, ...fits[0] }] : [];
+  });
+}
+
+function liveMatch({ event, league, fixture }) {
+  const { probabilities, expectedGoals, matchesSeen } = league.model.predict(fixture.home, fixture.away);
+  const { phase, label, goals, reds } = event;
+  const out = { id: matchId(fixture), league: league.info.id, phase, label, goals, reds };
+  const known = matchesSeen >= MIN_MATCHES;
+  if (phase === 'live' && known) {
+    const rho = (league.info.hasHistory ? SETTINGS.history : SETTINGS.single).rho;
+    const now = liveChances(expectedGoals, event, rho);
+    out.probabilities = now.probabilities;
+    out.likelyScore = now.likelyScores[0];
+  }
+  // Forecasts are for 90 minutes, so a match decided later is not judged here.
+  if (phase === 'finished') {
+    out.correct = known && label === 'FT'
+      ? topPick(probabilities) === outcome({ homeGoals: goals.home, awayGoals: goals.away })
+      : null;
+  }
+  return out;
+}
+
+// Matches that have started but are not in the daily results yet.
+async function liveMatches() {
+  const [{ source, events }, { leagues }] = await Promise.all([liveEvents(), getLeagues()]);
+  const loaded = await Promise.all(leagues.map((l) => getLeague(l.id).catch(() => null)));
+  return { source, matches: linkLive(events, loaded.filter(Boolean)).map(liveMatch) };
+}
+
 function recentForm(league, team) {
   return league.matches
     .filter((m) => m.home === team || m.away === team)
@@ -252,4 +300,4 @@ function predictMatch(league, home, away) {
   };
 }
 
-module.exports = { getLeagues, getLeague, upcoming, matchesOn, accuracy, scoreForecasts, compareWithMarket, predictMatch, SETTINGS };
+module.exports = { getLeagues, getLeague, upcoming, matchesOn, accuracy, scoreForecasts, compareWithMarket, predictMatch, linkLive, liveMatch, liveMatches, SETTINGS };

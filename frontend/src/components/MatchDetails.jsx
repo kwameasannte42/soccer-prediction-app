@@ -1,7 +1,7 @@
 import React, { useCallback } from 'react';
-import { Goal, History, Info, Landmark, Sparkles, Swords, Target, TrendingUp } from 'lucide-react';
+import { Goal, History, Info, Landmark, Radio, Sparkles, Swords, Target, TrendingUp } from 'lucide-react';
 import { getMatchPrediction } from '../services/apiService';
-import { formatDate, kickoffTime, localDate, percent, useLoad } from '../utils';
+import { formatDate, kickoffTime, localDate, percent, topPick, useLoad } from '../utils';
 import { Chances } from './ChanceBar';
 import Crest from './Crest';
 import { Failed } from './Status';
@@ -48,24 +48,29 @@ const MatchDetails = ({ leagueId, match }) => {
   if (!data) return <div className="details-loading skeleton" role="status"><span className="sr-only">Loading</span></div>;
 
   const { home, away, pick, probabilities, market, headToHead, trainedOn } = data;
+  const live = match.live?.phase === 'live' && match.live.probabilities ? match.live : null;
+  const shown = live?.probabilities ?? probabilities;
+  const leader = live ? topPick(shown) : pick;
   const labels = { home: home.name, draw: 'Draw', away: away.name };
 
   return (
     <div className="details">
       <div className="faceoff">
-        <div className={pick === 'home' ? 'side picked' : 'side'}>
+        <div className={leader === 'home' ? 'side picked' : 'side'}>
           <Crest team={home} size={72} />
           <span>{home.name}</span>
         </div>
         <p className="verdict">
-          <span className="eyebrow">Most likely</span>
-          <strong>{pick === 'draw' ? 'Draw' : `${data[pick].name} win`}</strong>
-          <span className="verdict-chance">{percent(probabilities[pick])}</span>
+          <span className="eyebrow">{live ? 'Most likely now' : 'Most likely'}</span>
+          <strong>{leader === 'draw' ? 'Draw' : `${data[leader].name} win`}</strong>
+          <span className="verdict-chance">{percent(shown[leader])}</span>
           <span className="eyebrow">
-            {formatDate(localDate(match), { weekday: 'short', month: 'short', day: 'numeric' })}, {kickoffTime(match)}
+            {live
+              ? `${live.goals.home}–${live.goals.away} (${live.label}), likely to end ${live.likelyScore.home}–${live.likelyScore.away}`
+              : `${formatDate(localDate(match), { weekday: 'short', month: 'short', day: 'numeric' })}, ${kickoffTime(match)}`}
           </span>
         </p>
-        <div className={pick === 'away' ? 'side picked' : 'side'}>
+        <div className={leader === 'away' ? 'side picked' : 'side'}>
           <Crest team={away} size={72} />
           <span>{away.name}</span>
         </div>
@@ -75,16 +80,23 @@ const MatchDetails = ({ leagueId, match }) => {
       )}
 
       <div className="compare">
-        <Heading icon={Sparkles}>Our model</Heading>
+        {live && (
+          <>
+            <Heading icon={Radio}>Right now</Heading>
+            <Chances chances={live.probabilities} labels={labels} />
+          </>
+        )}
+        <Heading icon={Sparkles}>{live ? 'Our model before kickoff' : 'Our model'}</Heading>
         <Chances chances={probabilities} labels={labels} />
         {market && (
           <>
-            <Heading icon={Landmark}>Bookmakers</Heading>
+            <Heading icon={Landmark}>{live ? 'Bookmakers before kickoff' : 'Bookmakers'}</Heading>
             <Chances chances={market} labels={labels} />
           </>
         )}
       </div>
 
+      {live && <p className="muted small before">Before kickoff, we expected:</p>}
       <div className="stats">
         {data.likelyScores.map((s, i) => (
           <Stat

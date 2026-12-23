@@ -50,6 +50,52 @@ export function useLoad(load, key) {
   return { data: fresh.data, failed: Boolean(fresh.failed), retry };
 }
 
+const LIVE_EVERY = 30 * 1000;
+const LIVE_EXPIRES = 3 * 60 * 1000; // an old score is worse than none
+const NO_LIVE = new Map();
+
+// Matches in progress by league and match id, refreshed while the page is being looked at.
+export function useLive(load, enabled) {
+  const [live, setLive] = useState(NO_LIVE);
+  useEffect(() => {
+    if (!enabled) {
+      setLive(NO_LIVE);
+      return undefined;
+    }
+    let current = true;
+    let updated = 0;
+    const refresh = async () => {
+      if (document.hidden) return;
+      try {
+        const matches = await load();
+        if (!current) return;
+        updated = Date.now();
+        setLive(new Map(matches.map((m) => [`${m.league}|${m.id}`, m])));
+      } catch {
+        if (current && Date.now() - updated > LIVE_EXPIRES) setLive(NO_LIVE);
+      }
+    };
+    refresh();
+    const timer = setInterval(refresh, LIVE_EVERY);
+    document.addEventListener('visibilitychange', refresh);
+    return () => {
+      current = false;
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', refresh);
+    };
+  }, [load, enabled]);
+  return live;
+}
+
+// Adds the live state to a fixture. One that has ended then looks like any other result.
+export function withLive(leagueId, match, live) {
+  const now = match.goals ? null : live.get(`${leagueId}|${match.id}`);
+  if (!now) return match;
+  return now.phase === 'finished'
+    ? { ...match, live: now, goals: now.goals, correct: now.correct }
+    : { ...match, live: now };
+}
+
 // Remembers a value between visits; still works when storage is blocked.
 export function useStored(name, initial) {
   const [value, setValue] = useState(() => {

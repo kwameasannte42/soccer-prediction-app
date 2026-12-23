@@ -69,7 +69,7 @@ const App = () => {
         <p>
           Data from <a href="https://github.com/oladeeayo/open-matchday">open-matchday</a> and{' '}
           <a href="https://github.com/datasets/football-datasets">football-datasets</a> (football-data.co.uk),
-          updated daily. Icons by <a href="https://lucide.dev">Lucide</a>.
+          updated daily. Live scores from ESPN, or <a href="https://worldcup26.ir">worldcup26.ir</a> when it is down. Icons by <a href="https://lucide.dev">Lucide</a>.
         </p>
         <p>Club crests come from ESPN and belong to their clubs. This site is not affiliated with either.</p>
       </footer>

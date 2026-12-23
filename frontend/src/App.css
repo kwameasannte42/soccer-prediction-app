@@ -179,6 +179,11 @@ a { color: var(--accent); }
 }
 button.match-row:hover { background: var(--raised); }
 .time { font-size: 0.8125rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.time.playing { color: var(--lost); font-weight: 700; }
+.live-badge { display: block; width: fit-content; margin-bottom: 3px; padding: 1px 6px; border-radius: 4px; background: #b3261e; color: #fff; font-size: 0.6875rem; line-height: 1.4; text-transform: uppercase; }
+.red-card { display: grid; place-items: center; min-width: 11px; height: 15px; border-radius: 2px; background: #d32f2f; color: #fff; font-size: 0.6875rem; line-height: 1; }
+.before { margin-top: 18px; }
+.before + .stats { margin-top: 6px; }
 .day { display: block; color: var(--ink); font-weight: 600; }
 .teams { display: grid; gap: 6px; }
 .team { display: flex; align-items: center; gap: 10px; }

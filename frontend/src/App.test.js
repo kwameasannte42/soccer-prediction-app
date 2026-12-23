@@ -35,11 +35,14 @@ const accuracy = {
   ],
 };
 
+let live;
+
 beforeEach(() => {
+  live = [];
   localStorage.clear();
   global.fetch = jest.fn(async (url) => ({
     ok: true,
-    json: async () => (url.includes('/day') ? day : url.includes('/prediction') ? prediction : url.includes('/accuracy') ? accuracy : { leagues: day.leagues, matches: [] }),
+    json: async () => (url.includes('/day') ? day : url.includes('/live') ? { matches: live } : url.includes('/prediction') ? prediction : url.includes('/accuracy') ? accuracy : { leagues: day.leagues, matches: [] }),
   }));
 });
 
@@ -71,6 +74,28 @@ test('opens a prediction; finished matches show a score and do not open', async 
   expect(within(finished).queryByRole('button')).toBeNull();
   expect(within(finished).getByText('Our top pick was right')).toBeInTheDocument();
   expect(screen.getByText(/right in 1 of 1 finished match\./)).toBeInTheDocument();
+});
+
+test('a match in progress shows its score, clock and new chances', async () => {
+  live = [{
+    league: 'ENG_1_premier-league', id: 'Arsenal-Leeds', phase: 'live', label: "63'", goals: { home: 0, away: 2 }, reds: { home: 1, away: 0 },
+    probabilities: { home: 0.02, draw: 0.08, away: 0.9 }, likelyScore: { home: 0, away: 2 },
+  }];
+  render(<App />);
+  const row = (await screen.findByText("63'")).closest('button');
+  expect(row).toHaveTextContent('Live');
+  expect(row).toHaveTextContent('90%');
+  expect(within(row).getByText('1 sent off')).toBeInTheDocument();
+  fireEvent.click(row);
+  expect(await screen.findByText('Leeds win')).toBeInTheDocument();
+  expect(screen.getByText('Our model before kickoff')).toBeInTheDocument();
+});
+
+test('a match that just ended becomes a result', async () => {
+  live = [{ league: 'ENG_1_premier-league', id: 'Arsenal-Leeds', phase: 'finished', label: 'FT', goals: { home: 3, away: 0 }, reds: { home: 0, away: 0 }, correct: true }];
+  render(<App />);
+  expect(await screen.findByText(/right in 2 of 2 finished matches/)).toBeInTheDocument();
+  expect(screen.getByText('Arsenal').closest('button')).toBeNull();
 });
 
 test('shows a crest, and initials when a club has none or it fails to load', async () => {

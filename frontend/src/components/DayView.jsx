@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { ChevronLeft, ChevronRight, CircleCheck, Search } from 'lucide-react';
-import { getDay } from '../services/apiService';
-import { addDays, formatDate, searchable, toDateKey, useLoad } from '../utils';
+import { getDay, getLive } from '../services/apiService';
+import { addDays, formatDate, searchable, toDateKey, useLive, useLoad, withLive } from '../utils';
 import LeagueCard from './LeagueCard';
 import { Failed, Loading } from './Status';
 
@@ -18,6 +18,7 @@ const DayView = ({ favourites, onFavourite }) => {
   const [date, setDate] = useState(today);
   const [search, setSearch] = useState('');
   const { data, failed, retry } = useLoad(getDay, date);
+  const live = useLive(getLive, date === today || date === addDays(today, -1));
 
   const { leagues, total } = useMemo(() => {
     const term = searchable(search.trim());
@@ -25,14 +26,14 @@ const DayView = ({ favourites, onFavourite }) => {
     const shown = (data?.leagues ?? [])
       .map((l) => ({
         ...l,
-        matches: !term || searchable(`${l.countryName} ${l.name}`).includes(term)
-          ? l.matches
-          : l.matches.filter((m) => searchable(`${m.home.name} ${m.away.name}`).includes(term)),
+        matches: l.matches
+          .filter((m) => !term || searchable(`${l.countryName} ${l.name} ${m.home.name} ${m.away.name}`).includes(term))
+          .map((m) => withLive(l.id, m, live)),
       }))
       .filter((l) => l.matches.length)
       .sort((a, b) => rank(a) - rank(b)); // stable, so the backend's order holds within a group
     return { leagues: shown, total: shown.reduce((n, l) => n + l.matches.length, 0) };
-  }, [data, search, favourites]);
+  }, [data, search, favourites, live]);
 
   const judged = leagues.flatMap((l) => l.matches).filter((m) => typeof m.correct === 'boolean');
   const right = judged.filter((m) => m.correct).length;

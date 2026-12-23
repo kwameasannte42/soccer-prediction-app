@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
-import { getLeagues, getUpcomingMatches } from '../services/apiService';
-import { useLoad, useStored } from '../utils';
+import { getLeagues, getLive, getUpcomingMatches } from '../services/apiService';
+import { useLive, useLoad, useStored, withLive } from '../utils';
 import LeagueCard from './LeagueCard';
 import { Failed, Loading } from './Status';
 
@@ -8,6 +8,7 @@ const loadLeagues = () => getLeagues();
 
 const Fixtures = ({ league, favourites, onFavourite }) => {
   const { data, failed, retry } = useLoad(getUpcomingMatches, league.id);
+  const live = useLive(getLive, true);
   if (failed) return <Failed what="fixtures" onRetry={retry} />;
   if (!data) return <Loading />;
   if (!data.length) return <p className="notice">No upcoming matches in this competition.</p>;
@@ -15,7 +16,7 @@ const Fixtures = ({ league, favourites, onFavourite }) => {
     <LeagueCard
       key={league.id}
       league={league}
-      matches={data}
+      matches={data.map((m) => withLive(league.id, m, live))}
       startOpen
       showDate
       favourite={favourites.includes(league.id)}

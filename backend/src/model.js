@@ -113,7 +113,8 @@ function poisson(mean) {
   return out;
 }
 
-function outcomes(homeMean, awayMean, rho) {
+// `from` is the score so far when only the rest of a match is being predicted.
+function outcomes(homeMean, awayMean, rho, from = { home: 0, away: 0 }) {
   const h = poisson(homeMean);
   const a = poisson(awayMean);
   let home = 0;
@@ -132,12 +133,14 @@ function outcomes(homeMean, awayMean, rho) {
       else if (i === 1 && j === 0) q *= Math.max(0, 1 + awayMean * rho);
       else if (i === 1 && j === 1) q *= 1 - rho;
       total += q;
-      if (i > j) home += q;
-      else if (i < j) away += q;
+      const hg = from.home + i;
+      const ag = from.away + j;
+      if (hg > ag) home += q;
+      else if (hg < ag) away += q;
       else draw += q;
-      if (i + j > 2) over25 += q;
-      if (i && j) bothScore += q;
-      scores.push({ home: i, away: j, probability: q });
+      if (hg + ag > 2) over25 += q;
+      if (hg && ag) bothScore += q;
+      scores.push({ home: hg, away: ag, probability: q });
     }
   }
   return {

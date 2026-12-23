@@ -13,7 +13,7 @@ const day = {
     league('BRA_1', 'Serie A', [fixture('São Paulo', 'Santos')]),
     league('ENG_1_premier-league', 'Premier League', [
       fixture('Arsenal', 'Leeds'),
-      fixture('Fulham', 'Everton', { goals: { home: 2, away: 1 }, probabilities: undefined }),
+      fixture('Fulham', 'Everton', { goals: { home: 2, away: 1 }, correct: true }),
     ]),
   ],
 };
@@ -23,11 +23,22 @@ const prediction = {
   likelyScores: [{ home: 1, away: 0, probability: 0.1 }], headToHead: [], trainedOn: { matches: 100, since: '1993-08-14' },
 };
 
+const accuracy = {
+  unavailable: 0,
+  overall: { matches: 200, correct: 104, homeWins: 88 },
+  top5: { matches: 0, correct: 0, homeWins: 0 },
+  confidence: [{ from: 60, matches: 50, correct: 33, said: 0.64 }],
+  leagues: [
+    { id: 'A', name: 'Big League', countryName: 'X', flag: '', matches: 40, correct: 20, homeWins: 18 },
+    { id: 'B', name: 'Tiny League', countryName: 'X', flag: '', matches: 3, correct: 3, homeWins: 1 },
+  ],
+};
+
 beforeEach(() => {
   localStorage.clear();
   global.fetch = jest.fn(async (url) => ({
     ok: true,
-    json: async () => (url.includes('/day') ? day : url.includes('/prediction') ? prediction : { leagues: day.leagues, matches: [] }),
+    json: async () => (url.includes('/day') ? day : url.includes('/prediction') ? prediction : url.includes('/accuracy') ? accuracy : { leagues: day.leagues, matches: [] }),
   }));
 });
 
@@ -57,6 +68,8 @@ test('opens a prediction; finished matches show a score and do not open', async 
   const finished = screen.getByText('Fulham').closest('li');
   expect(within(finished).getByText('FT')).toBeInTheDocument();
   expect(within(finished).queryByRole('button')).toBeNull();
+  expect(within(finished).getByText('Our top pick was right')).toBeInTheDocument();
+  expect(screen.getByText(/right in 1 of 1 finished match\./)).toBeInTheDocument();
 });
 
 test('shows a crest, and initials when a club has none or it fails to load', async () => {
@@ -68,6 +81,18 @@ test('shows a crest, and initials when a club has none or it fails to load', asy
   expect(within(row).getByText('LE')).toBeInTheDocument();
   fireEvent.error(crest);
   expect(within(row).getByText('AR')).toBeInTheDocument();
+});
+
+test('accuracy page shows the record, handles an empty group and hides tiny leagues', async () => {
+  render(<App />);
+  fireEvent.click(screen.getByRole('button', { name: 'Accuracy' }));
+  expect(await screen.findByText('52%')).toBeInTheDocument();
+  expect(screen.getByText('No finished matches in this period.')).toBeInTheDocument();
+  expect(screen.getByText('Big League')).toBeInTheDocument();
+  expect(screen.queryByText('Tiny League')).toBeNull();
+  fireEvent.click(screen.getByRole('button', { name: 'Last 7 days' }));
+  await screen.findByText('52%');
+  expect(global.fetch.mock.calls.some(([url]) => url.endsWith('/accuracy?days=7'))).toBe(true);
 });
 
 test('offers a retry when the backend is down', async () => {

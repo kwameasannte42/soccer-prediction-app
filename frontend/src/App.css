@@ -258,6 +258,44 @@ button.match-row:hover { background: var(--raised); }
 .form-L { background: var(--lost); }
 .meetings li { display: grid; grid-template-columns: 72px 1fr; gap: 8px; margin-bottom: 4px; font-size: 0.875rem; }
 
+/* Right or wrong */
+.hit { color: var(--accent); }
+.miss { color: var(--lost); }
+.hit, .miss { display: grid; }
+.day-score { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; }
+.day-score svg { flex: none; color: var(--accent); }
+
+/* Accuracy */
+.periods { display: flex; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.periods button { padding: 6px 12px; border-radius: 6px; font-size: 0.875rem; color: var(--muted); }
+.periods button[aria-pressed='true'] { background: var(--accent); color: var(--surface); font-weight: 600; }
+.records { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.record, .panel { padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.record h3 { font-size: 0.9375rem; color: var(--muted); font-weight: 600; }
+.record-value { font: 700 3.5rem/1.1 var(--display); }
+.panel { margin-bottom: 12px; }
+.panel h3 { display: flex; align-items: center; gap: 8px; font-size: 1.0625rem; }
+.panel h3 svg { color: var(--accent); }
+.panel table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.panel th, .panel td { padding: 8px 0 8px 14px; text-align: right; font-weight: 400; }
+.panel th:first-child { padding-left: 0; text-align: left; }
+.panel thead th { font-size: 0.8125rem; color: var(--muted); }
+.panel tbody tr { border-top: 1px solid var(--line); }
+.confidence th:first-child { width: 110px; white-space: nowrap; }
+.confidence th:nth-child(2) { text-align: left; }
+.confidence th:last-child, .confidence td:last-child { width: 76px; }
+.gauge { display: flex; align-items: center; gap: 12px; }
+.gauge b { width: 40px; }
+.gauge-track { position: relative; flex: 1; height: 12px; background: var(--raised); border-radius: 0 4px 4px 0; }
+.gauge-bar { background: var(--home); }
+.gauge-track .gauge-bar { display: block; height: 100%; border-radius: 0 4px 4px 0; }
+.gauge-line { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; background: var(--ink); box-shadow: 0 0 0 1.5px var(--surface); }
+.legend { margin-top: 10px; }
+.legend-line { display: inline-block; width: 3px; height: 12px; margin: 0 6px 0 16px; vertical-align: -2px; background: var(--ink); }
+.ranking tbody th { display: flex; align-items: center; gap: 12px; }
+.how { display: flex; gap: 10px; font-size: 0.875rem; }
+.how svg { flex: none; color: var(--accent); }
+
 /* States */
 .notice { margin: 16px 0; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 .button { margin-top: 10px; padding: 8px 16px; background: var(--accent); color: var(--surface); border-radius: 8px; font-weight: 600; }
@@ -271,7 +309,14 @@ button.match-row:hover { background: var(--raised); }
 @media (max-width: 640px) {
   .masthead .wrap { gap: 10px; }
   .masthead h1 { font-size: 0; gap: 0; } /* logo only, the name is still read out */
-  .masthead nav button { padding: 0 10px; }
+  .masthead nav button { padding: 0 9px; }
+  .masthead nav svg { display: none; }
+  .periods { width: 100%; }
+  .periods button { flex: 1; padding: 6px 4px; }
+  .record { padding: 14px; }
+  .record-value { font-size: 2.75rem; }
+  .confidence th:first-child { width: 88px; white-space: normal; }
+  .hit, .miss { grid-column: 3; grid-row: 1; }
   .step { display: none; }
   .filters { width: 100%; }
   .search, .filters select { flex: 1; min-width: 0; }

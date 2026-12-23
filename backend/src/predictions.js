@@ -31,7 +31,15 @@ async function getLeague(id) {
     const [history, current] = await Promise.all([loadHistory(id), loadCurrent(id)]);
     const matches = [...history, ...current.results];
     const model = createModel(info.hasHistory ? SETTINGS.history : SETTINGS.single);
-    for (const m of matches) model.update(m);
+    for (const m of matches) {
+      if (m.season === SEASON) {
+        // What the model said before this match, knowing only the matches before it.
+        model.startSeason(m.season);
+        const { probabilities, matchesSeen } = model.predict(m.home, m.away);
+        m.forecast = { probabilities, lowConfidence: matchesSeen < MIN_MATCHES };
+      }
+      model.update(m);
+    }
     model.startSeason(SEASON);
 
     // Show each team under its most recent spelling.
@@ -78,8 +86,83 @@ function fixtureWithChances(league, f) {
   };
 }
 
+const topPick = (p) => Object.keys(p).reduce((a, b) => (p[b] > p[a] ? b : a));
+const outcome = (m) =>
+  m.homeGoals > m.awayGoals ? 'home' : m.homeGoals < m.awayGoals ? 'away' : 'draw';
+
+const finishedMatch = (league, m) => ({
+  id: matchId(m),
+  ...publicMatch(league, m),
+  ...m.forecast,
+  correct: m.forecast.lowConfidence ? null : topPick(m.forecast.probabilities) === outcome(m),
+});
+
+// Scores forecasts against results. Low-confidence forecasts are not counted, because the
+// app does not show them as predictions either.
+function scoreForecasts(matches) {
+  const s = { matches: 0, correct: 0, homeWins: 0 };
+  const bins = new Map();
+  for (const m of matches) {
+    if (!m.forecast || m.forecast.lowConfidence) continue;
+    const pick = topPick(m.forecast.probabilities);
+    const chance = m.forecast.probabilities[pick];
+    const hit = pick === outcome(m) ? 1 : 0;
+    s.matches += 1;
+    s.correct += hit;
+    s.homeWins += outcome(m) === 'home' ? 1 : 0;
+    const from = Math.min(80, Math.floor(chance * 10) * 10); // 80% and up share a group
+    const bin = bins.get(from) ?? { from, matches: 0, correct: 0, said: 0 };
+    bin.matches += 1;
+    bin.correct += hit;
+    bin.said += chance;
+    bins.set(from, bin);
+  }
+  return {
+    ...s,
+    confidence: [...bins.values()]
+      .sort((a, b) => a.from - b.from)
+      .map((b) => ({ ...b, said: b.said / b.matches })),
+  };
+}
+
+// This season's record, optionally for matches on or after `since` (YYYY-MM-DD).
+async function accuracy(since) {
+  const { leagues, updatedAt } = await getLeagues();
+  let unavailable = 0;
+  const loaded = (await Promise.all(leagues.map((l) =>
+    getLeague(l.id).catch((error) => {
+      console.error(`${l.id}: ${error.message}`);
+      unavailable += 1;
+      return null;
+    })
+  ))).filter(Boolean);
+
+  const played = loaded.map((league) => ({
+    league,
+    matches: league.current.filter((m) => !since || m.date >= since),
+  }));
+  const { confidence, ...overall } = scoreForecasts(played.flatMap((p) => p.matches));
+  const { confidence: _, ...top5 } = scoreForecasts(
+    played.filter((p) => p.league.info.hasHistory).flatMap((p) => p.matches)
+  );
+  return {
+    updatedAt,
+    unavailable,
+    overall,
+    top5,
+    confidence,
+    leagues: played
+      .map(({ league, matches }) => {
+        const { id, name, countryName, flag } = league.info;
+        const { confidence: _bins, ...score } = scoreForecasts(matches);
+        return { id, name, countryName, flag, ...score };
+      })
+      .filter((l) => l.matches > 0),
+  };
+}
+
 // Every competition's matches on one calendar day in the given time zone.
-// Finished matches carry a score and no chances: the model has already learned from them.
+// Finished matches carry the score and the forecast made before kickoff.
 async function matchesOn(date, timeZone) {
   const { leagues, updatedAt } = await getLeagues();
   const localDay = new Intl.DateTimeFormat('en-CA', {
@@ -98,7 +181,7 @@ async function matchesOn(date, timeZone) {
         const league = await getLeague(info.id);
         const { id, name, country, countryName, flag, hasHistory } = info;
         const matches = [
-          ...league.current.filter(onDay).map((m) => ({ id: matchId(m), ...publicMatch(league, m) })),
+          ...league.current.filter(onDay).map((m) => finishedMatch(league, m)),
           ...league.fixtures.filter(onDay).map((f) => fixtureWithChances(league, f)),
         ].sort((a, b) => (a.kickoff ?? '~').localeCompare(b.kickoff ?? '~'));
         return { id, name, country, countryName, flag, hasHistory, matches };
@@ -127,7 +210,7 @@ function predictMatch(league, home, away) {
   if (home === away || !league.names.has(home) || !league.names.has(away)) return null;
   const { matchesSeen, ...prediction } = league.model.predict(home, away);
   const { probabilities } = prediction;
-  const pick = Object.keys(probabilities).reduce((a, b) => (probabilities[b] > probabilities[a] ? b : a));
+  const pick = topPick(probabilities);
   const fixture = league.fixtures.find((f) => f.home === home && f.away === away);
   const meetings = league.matches.filter(
     (m) => (m.home === home && m.away === away) || (m.home === away && m.away === home)
@@ -144,4 +227,4 @@ function predictMatch(league, home, away) {
   };
 }
 
-module.exports = { getLeagues, getLeague, upcoming, matchesOn, predictMatch, SETTINGS };
+module.exports = { getLeagues, getLeague, upcoming, matchesOn, accuracy, scoreForecasts, predictMatch, SETTINGS };

@@ -1,6 +1,6 @@
 const express = require('express');
 const cors = require('cors');
-const { getLeagues, getLeague, upcoming, matchesOn, predictMatch } = require('./src/predictions');
+const { getLeagues, getLeague, upcoming, matchesOn, accuracy, predictMatch } = require('./src/predictions');
 
 const app = express();
 app.use(cors());
@@ -35,6 +35,16 @@ app.get('/day', route(async (req, res) => {
   if (!isDate(date)) return res.status(400).json({ error: 'date must be YYYY-MM-DD' });
   if (!isTimeZone(tz)) return res.status(400).json({ error: 'Unknown time zone' });
   res.json(await matchesOn(date, tz));
+}));
+
+// How this season's forecasts compared with results; ?days=30 limits it to recent matches.
+app.get('/accuracy', route(async (req, res) => {
+  const { days } = req.query;
+  if (days !== undefined && !/^[1-9]\d{0,2}$/.test(days)) {
+    return res.status(400).json({ error: 'days must be a number from 1 to 999' });
+  }
+  const since = days && new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
+  res.json(await accuracy(since));
 }));
 
 // Upcoming matches: one date, or the next 20 when no date is given.

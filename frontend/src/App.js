@@ -1,8 +1,9 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import '@fontsource/barlow-condensed/latin-600.css';
 import '@fontsource/barlow-condensed/latin-700.css';
-import { CalendarDays, Moon, Sun, Trophy } from 'lucide-react';
+import { CalendarDays, CircleCheck, Moon, Sun, Trophy } from 'lucide-react';
 import { ThemeContext } from './components/Crest';
+import AccuracyView from './components/AccuracyView';
 import DayView from './components/DayView';
 import LeagueView from './components/LeagueView';
 import { useStored } from './utils';
@@ -44,6 +45,7 @@ const App = () => {
           <nav aria-label="Views">
             {tab('day', 'By day', CalendarDays)}
             {tab('league', 'By league', Trophy)}
+            {tab('accuracy', 'Accuracy', CircleCheck)}
           </nav>
           <button
             type="button"
@@ -57,9 +59,9 @@ const App = () => {
       </header>
 
       <main className="wrap">
-        {view === 'day'
-          ? <DayView favourites={favourites} onFavourite={toggleFavourite} />
-          : <LeagueView favourites={favourites} onFavourite={toggleFavourite} />}
+        {view === 'day' && <DayView favourites={favourites} onFavourite={toggleFavourite} />}
+        {view === 'league' && <LeagueView favourites={favourites} onFavourite={toggleFavourite} />}
+        {view === 'accuracy' && <AccuracyView />}
       </main>
 
       <footer className="wrap credits">

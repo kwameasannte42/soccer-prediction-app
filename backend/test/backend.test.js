@@ -4,7 +4,7 @@ const { parseCsv, toNumber } = require('../src/csv');
 const { teamId } = require('../src/teams');
 const { dedupe, findDuplicateTeams, kickoffUtc } = require('../src/sources');
 const { createModel, outcomes, marketProbabilities } = require('../src/model');
-const { predictMatch } = require('../src/predictions');
+const { predictMatch, scoreForecasts } = require('../src/predictions');
 
 const game = (home, away, homeGoals, awayGoals, extra = {}) => ({
   season: '2627', date: '2026-08-01', home, away, homeName: home, awayName: away,
@@ -95,4 +95,19 @@ test('logos: big clubs have the right crest and no competition repeats one', () 
     const ids = Object.values(crests);
     assert.equal(new Set(ids).size, ids.length, league);
   }
+});
+
+test('scoreForecasts: counts hits, groups by confidence, skips low confidence', () => {
+  const said = (home, draw, away, lowConfidence = false) =>
+    ({ forecast: { probabilities: { home, draw, away }, lowConfidence } });
+  const s = scoreForecasts([
+    game('a', 'b', 2, 0, said(0.62, 0.2, 0.18)),
+    game('a', 'b', 0, 1, said(0.66, 0.2, 0.14)),
+    game('a', 'b', 1, 1, said(0.3, 0.36, 0.34)),
+    game('a', 'b', 0, 3, said(0.02, 0.05, 0.93)),
+    game('a', 'b', 5, 0, said(0.9, 0.05, 0.05, true)),
+  ]);
+  assert.deepEqual([s.matches, s.correct, s.homeWins], [4, 3, 1]);
+  assert.deepEqual(s.confidence.map((b) => [b.from, b.matches, b.correct]), [[30, 1, 1], [60, 2, 1], [80, 1, 1]]);
+  close(s.confidence[1].said, 0.64);
 });

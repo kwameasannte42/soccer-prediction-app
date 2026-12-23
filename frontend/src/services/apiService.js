@@ -16,5 +16,6 @@ const timeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
 
 export const getLeagues = async () => (await get('/leagues')).leagues;
 export const getDay = (date) => get('/day', { date, tz: timeZone() });
+export const getAccuracy = (days) => get('/accuracy', days === 'season' ? {} : { days });
 export const getUpcomingMatches = async (league) => (await get('/matches', { league })).matches;
 export const getMatchPrediction = (league, home, away) => get('/prediction', { league, home, away });

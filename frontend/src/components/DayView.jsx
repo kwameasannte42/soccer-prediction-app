@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import { ChevronLeft, ChevronRight, CircleCheck, Search } from 'lucide-react';
 import { getDay } from '../services/apiService';
 import { addDays, formatDate, searchable, toDateKey, useLoad } from '../utils';
 import LeagueCard from './LeagueCard';
@@ -33,6 +33,9 @@ const DayView = ({ favourites, onFavourite }) => {
       .sort((a, b) => rank(a) - rank(b)); // stable, so the backend's order holds within a group
     return { leagues: shown, total: shown.reduce((n, l) => n + l.matches.length, 0) };
   }, [data, search, favourites]);
+
+  const judged = leagues.flatMap((l) => l.matches).filter((m) => typeof m.correct === 'boolean');
+  const right = judged.filter((m) => m.correct).length;
 
   const strip = Array.from({ length: 7 }, (_, i) => addDays(date, i - 3));
   const heading = { [addDays(today, -1)]: 'Yesterday', [today]: 'Today', [addDays(today, 1)]: 'Tomorrow' }[date];
@@ -87,6 +90,12 @@ const DayView = ({ favourites, onFavourite }) => {
         </div>
       </div>
 
+      {judged.length > 0 && (
+        <p className="day-score">
+          <CircleCheck size={18} aria-hidden="true" />
+          Our top pick was right in {right} of {judged.length} finished {judged.length === 1 ? 'match' : 'matches'}.
+        </p>
+      )}
       {failed && <Failed what="matches" onRetry={retry} />}
       {!failed && !data && <Loading />}
       {data?.unavailable > 0 && (

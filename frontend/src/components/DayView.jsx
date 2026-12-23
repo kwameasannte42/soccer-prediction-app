@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { getDay } from '../services/apiService';
 import { addDays, formatDate, searchable, toDateKey, useLoad } from '../utils';
 import LeagueCard from './LeagueCard';
@@ -39,7 +40,7 @@ const DayView = ({ favourites, onFavourite }) => {
   return (
     <>
       <nav className="days" aria-label="Choose a day">
-        <button type="button" className="step" aria-label="Previous day" onClick={() => setDate(addDays(date, -1))}>‹</button>
+        <button type="button" className="step" aria-label="Previous day" onClick={() => setDate(addDays(date, -1))}><ChevronLeft size={22} aria-hidden="true" /></button>
         <div className="strip">
           {strip.map((d) => (
             <button
@@ -55,7 +56,7 @@ const DayView = ({ favourites, onFavourite }) => {
             </button>
           ))}
         </div>
-        <button type="button" className="step" aria-label="Next day" onClick={() => setDate(addDays(date, 1))}>›</button>
+        <button type="button" className="step" aria-label="Next day" onClick={() => setDate(addDays(date, 1))}><ChevronRight size={22} aria-hidden="true" /></button>
       </nav>
 
       <div className="toolbar">
@@ -67,13 +68,16 @@ const DayView = ({ favourites, onFavourite }) => {
           </span>
         </h2>
         <div className="filters">
-          <input
-            type="search"
-            placeholder="Find a team or league"
-            aria-label="Find a team or league"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-          />
+          <span className="search">
+            <Search size={16} aria-hidden="true" />
+            <input
+              type="search"
+              placeholder="Find a team or league"
+              aria-label="Find a team or league"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+            />
+          </span>
           <input
             type="date"
             aria-label="Go to date"

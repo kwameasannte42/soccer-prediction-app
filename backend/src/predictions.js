@@ -1,5 +1,6 @@
 const { loadLeagues, loadHistory, loadCurrent, REFRESH_MS, SEASON } = require('./sources');
 const { createModel, marketProbabilities } = require('./model');
+const logos = require('./logos.json'); // built by scripts/build-logos.js
 
 // Chosen by scripts/backtest.js --tune.
 const SETTINGS = {
@@ -43,11 +44,18 @@ async function getLeague(id) {
   });
 }
 
+// `crest` is ESPN's id for the club badge, or null when there is none.
+const publicTeam = (league, id) => ({
+  id,
+  name: league.names.get(id),
+  crest: logos[league.info?.id]?.[id] ?? null,
+});
+
 const publicMatch = (league, m) => ({
   date: m.date,
   kickoff: m.kickoff ?? null,
-  home: { id: m.home, name: league.names.get(m.home) },
-  away: { id: m.away, name: league.names.get(m.away) },
+  home: publicTeam(league, m.home),
+  away: publicTeam(league, m.away),
   ...(m.homeGoals === undefined ? {} : { goals: { home: m.homeGoals, away: m.awayGoals } }),
 });
 
@@ -125,8 +133,8 @@ function predictMatch(league, home, away) {
     (m) => (m.home === home && m.away === away) || (m.home === away && m.away === home)
   );
   return {
-    home: { id: home, name: league.names.get(home), form: recentForm(league, home) },
-    away: { id: away, name: league.names.get(away), form: recentForm(league, away) },
+    home: { ...publicTeam(league, home), form: recentForm(league, home) },
+    away: { ...publicTeam(league, away), form: recentForm(league, away) },
     pick,
     ...prediction,
     lowConfidence: matchesSeen < MIN_MATCHES,

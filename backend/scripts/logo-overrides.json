@@ -1,0 +1,33 @@
+{
+  "ENG": { "nottingham": "Nottingham Forest", "nottingham-u21": "Nottingham Forest", "tottenham-u21": "Tottenham Hotspur", "tottenham": "Tottenham Hotspur", "southend": "Southend United" },
+  "ESP": { "espanol": "Espanyol", "celta": "Celta Vigo", "ath-madrid": "Atlético Madrid", "santander": "Racing Santander", "zaragoza": "Real Zaragoza" },
+  "GER": { "koln": "FC Cologne", "hertha-bsc": "Hertha Berlin", "1-saarbrucken": "Saarbrücken" },
+  "NED": { "az": "AZ Alkmaar" },
+  "FRA": { "stade-lavallois-mfc": "Stade Laval", "laval": "Stade Laval", "clermont": "Clermont Foot", "rodez": "Rodez Aveyron", "quevilly-rouen": "US Quevilly" },
+  "TUR": { "amedspor": "Amed SFK", "erzurumspor": "Erzurum BB" },
+  "SWE": { "falkenberg": "Falkenbergs FF" },
+  "ISR": { "h-beer-sheva": "Hapoel Be'er" },
+  "ROU": { "univ-craiova": "Universitatea Craiova" },
+  "WAL": { "tns": "The New Saints", "bala": "Bala Town" },
+  "POR": {
+    "afs": "AVS", "chaves": "GD Chaves", "estrela-calheta": null, "pacos-ferreira": "Paços de Ferreira",
+    "vitoria-guimaraes": "Vitória de Guimaraes", "academico-viseu": "Académico de Viseu", "academica": "Académica de Coimbra"
+  },
+  "AUT": {
+    "ried": "SV Josko Ried", "tirol": "WSG Swarovski Tirol", "altach": "SC Rheindorf Altach", "lask": "LASK Linz",
+    "a-lustenau": "Austria Lustenau", "salzburg": "RB Salzburg", "hartberg": "TSV Hartberg", "rapid": "Rapid Vienna"
+  },
+  "SUI": { "lausanne": "Lausanne Sports" },
+  "SCO": { "queen-of-south": "Queen of the South", "annan": "Annan Athletic" },
+  "UEFA_1_champions-league": {
+    "inter": "Internazionale", "atleti": "Atlético Madrid", "b-dortmund": "Borussia Dortmund",
+    "paris": "Paris Saint-Germain", "s-bratislava": "Slovan Bratislava"
+  },
+  "UEFA_1_europa-league": {
+    "h-beer-sheva": "Hapoel Be'er", "gnk-dinamo": "Dinamo Zagreb", "union-sg": "Union St.-Gilloise"
+  },
+  "UEFA_1_conference-league": {
+    "aarhus": "AGF", "inter-escaldes": "Inter D'Escaldes", "u-craiova": "Universitatea Craiova",
+    "l-red-imps": "Lincoln Red Imps"
+  }
+}

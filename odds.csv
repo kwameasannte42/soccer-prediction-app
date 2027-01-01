@@ -2853,271 +2853,296 @@ JAM_1_premier-league,JAM_20261231T2000_cavalier_vs_mount-pleasant,2026-12-31,21:
 JAM_1_premier-league,JAM_20261231T2000_portmore_vs_arnett-gardens,2026-12-31,21:00,Portmore,Arnett Gardens,2026-12-31T20:00:00Z,1.84,3.6,4.1,16,2026-12-31T12:01:50Z
 JAM_1_premier-league,JAM_20261231T2000_racing-united_vs_molynes-united,2026-12-31,21:00,Racing United,Molynes,2026-12-31T20:00:00Z,1.73,4.0,3.9,8,2026-12-31T12:01:50Z
 JAM_1_premier-league,JAM_20261231T2000_tivoli_vs_tru-juice-fc,2026-12-31,21:00,Tivoli,Tru-Juice,2026-12-31T20:00:00Z,4.0,3.6,1.84,17,2026-12-31T12:01:50Z
-HKG_1_premier-league,HKG_20270101T0700_north-district_vs_eastern-aa,2027-01-01,08:00,North District,Eastern AA,2027-01-01T07:00:00Z,1.7,4.33,4.0,18,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1230_millwall_vs_wolves,2027-01-01,13:30,Millwall,Wolverhampton Wanderers,2027-01-01T12:30:00Z,3.5,3.75,2.1,20,2026-12-31T12:01:50Z
-TAN_1_ligi-kuu-bara,TAN_20270101T1300_coastal-union_vs_mbeya-city,2027-01-01,14:00,Coastal Union,Mbeya City,2027-01-01T13:00:00Z,2.3,2.85,3.25,3,2026-12-31T12:01:50Z
-IRQ_1_stars-league,IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,2027-01-01,14:30,Ghaz Al Shamal,Diyala,2027-01-01T13:30:00Z,1.86,3.2,4.33,8,2026-12-31T12:01:50Z
-WAL_1_cymru-premier,WAL_20270101T1430_briton-ferry_vs_haverfordwest,2027-01-01,15:30,Briton Ferry,Haverfordwest,2027-01-01T14:30:00Z,2.4,3.25,2.9,12,2026-12-31T12:01:50Z
-WAL_1_cymru-premier,WAL_20270101T1430_flint-town_vs_llandudno-fc,2027-01-01,15:30,Flint,Llandudno,2027-01-01T14:30:00Z,2.05,3.5,3.5,12,2026-12-31T12:01:50Z
-WAL_1_cymru-premier,WAL_20270101T1430_penybont_vs_cambrian-united,2027-01-01,15:30,Penybont,Cambrian United,2027-01-01T14:30:00Z,1.3,5.25,8.5,12,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_birmingham_vs_portsmouth,2027-01-01,16:00,Birmingham City,Portsmouth,2027-01-01T15:00:00Z,1.8,3.75,4.85,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_bristol-city_vs_west-ham,2027-01-01,16:00,Bristol City,West Ham United,2027-01-01T15:00:00Z,5.25,4.2,1.66,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_derby_vs_blackburn,2027-01-01,16:00,Derby County,Blackburn Rovers,2027-01-01T15:00:00Z,2.37,3.5,3.1,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_middlesbrough_vs_preston,2027-01-01,16:00,Middlesbrough,Preston North End,2027-01-01T15:00:00Z,1.29,6.0,12.5,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_norwich_vs_lincoln-city,2027-01-01,16:00,Norwich City,Lincoln City,2027-01-01T15:00:00Z,1.67,4.2,5.25,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_southampton_vs_cardiff,2027-01-01,16:00,Southampton,Cardiff City,2027-01-01T15:00:00Z,2.0,4.33,3.4,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_swansea_vs_charlton,2027-01-01,16:00,Swansea City,Charlton Athletic,2027-01-01T15:00:00Z,1.57,4.4,6.0,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_watford_vs_qpr,2027-01-01,16:00,Watford,Queens Park Rangers,2027-01-01T15:00:00Z,2.92,3.7,2.38,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_west-brom_vs_stoke-city,2027-01-01,16:00,West Bromwich Albion,Stoke City,2027-01-01T15:00:00Z,2.3,3.4,3.3,20,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1500_wrexham_vs_bolton,2027-01-01,16:00,Wrexham,Bolton Wanderers,2027-01-01T15:00:00Z,1.95,3.6,4.0,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_afc-wimbledon_vs_peterborough,2027-01-01,16:00,AFC Wimbledon,Peterborough United,2027-01-01T15:00:00Z,3.0,3.7,2.3,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_barnsley_vs_notts-county,2027-01-01,16:00,Barnsley,Notts County,2027-01-01T15:00:00Z,2.7,3.65,2.55,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_blackpool_vs_doncaster,2027-01-01,16:00,Blackpool,Doncaster Rovers,2027-01-01T15:00:00Z,3.1,3.6,2.3,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_bromley_vs_stevenage,2027-01-01,16:00,Bromley,Stevenage,2027-01-01T15:00:00Z,3.2,3.4,2.33,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_leyton-orient_vs_oxford-utd,2027-01-01,16:00,Leyton Orient,Oxford United,2027-01-01T15:00:00Z,3.0,3.6,2.38,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_reading_vs_milton-keynes-dons,2027-01-01,16:00,Reading,MK Dons,2027-01-01T15:00:00Z,1.85,3.9,4.2,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_sheffield-wed_vs_huddersfield,2027-01-01,16:00,Sheffield Wednesday,Huddersfield Town,2027-01-01T15:00:00Z,3.35,3.75,2.15,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_wigan_vs_bradford-city,2027-01-01,16:00,Wigan Athletic,Bradford City,2027-01-01T15:00:00Z,3.35,3.4,2.25,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270101T1500_wycombe_vs_leicester,2027-01-01,16:00,Wycombe Wanderers,Leicester City,2027-01-01T15:00:00Z,3.1,3.7,2.3,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_accrington_vs_shrewsbury,2027-01-01,16:00,Accrington Stanley,Shrewsbury Town,2027-01-01T15:00:00Z,2.05,3.5,3.6,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_colchester_vs_rotherham,2027-01-01,16:00,Colchester United,Rotherham United,2027-01-01T15:00:00Z,2.4,3.4,3.0,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_crewe_vs_oldham,2027-01-01,16:00,Crewe Alexandra,Oldham Athletic,2027-01-01T15:00:00Z,2.7,3.5,2.55,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_grimsby_vs_tranmere,2027-01-01,16:00,Grimsby Town,Tranmere Rovers,2027-01-01T15:00:00Z,1.75,4.2,4.5,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_newport_vs_barnet,2027-01-01,16:00,Newport County,Barnet,2027-01-01T15:00:00Z,2.95,3.6,2.3,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_port-vale_vs_fleetwood-town,2027-01-01,16:00,Port Vale,Fleetwood Town,2027-01-01T15:00:00Z,2.05,3.5,3.7,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_rochdale_vs_chesterfield,2027-01-01,16:00,Rochdale,Chesterfield,2027-01-01T15:00:00Z,5.0,4.33,1.62,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_swindon_vs_crawley-town,2027-01-01,16:00,Swindon Town,Crawley Town,2027-01-01T15:00:00Z,2.0,3.6,3.75,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_walsall_vs_cheltenham,2027-01-01,16:00,Walsall,Cheltenham Town,2027-01-01T15:00:00Z,1.55,4.75,5.5,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270101T1500_york-city_vs_salford,2027-01-01,16:00,York City,Salford City,2027-01-01T15:00:00Z,2.16,3.8,3.1,20,2026-12-31T12:01:50Z
-WAL_1_cymru-premier,WAL_20270101T1715_colwyn-bay_vs_caernarfon,2027-01-01,18:15,Colwyn Bay,Caernarfon,2027-01-01T17:15:00Z,2.3,3.4,2.9,12,2026-12-31T12:01:50Z
-ENG_2_championship,ENG_20270101T1730_burnley_vs_sheffield-utd,2027-01-01,18:30,Burnley,Sheffield United,2027-01-01T17:30:00Z,3.25,3.5,2.3,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270101T2000_leeds_vs_everton,2027-01-01,21:00,Leeds,Everton,2027-01-01T20:00:00Z,1.84,3.6,4.75,20,2026-12-31T12:01:50Z
-HKG_1_premier-league,HKG_20270102T0700_eastern-district_vs_lee-man-warriors,2027-01-02,08:00,Eastern District,Lee Man Warriors,2027-01-02T07:00:00Z,3.8,3.9,1.84,10,2026-12-31T12:01:50Z
-HKG_1_premier-league,HKG_20270102T1000_kowloon-city_vs_shatin,2027-01-02,11:00,Kowloon City,Shatin,2027-01-02T10:00:00Z,2.3,3.8,2.65,10,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270102T1130_cagliari_vs_genoa,2027-01-02,12:30,Cagliari,Genoa,2027-01-02T11:30:00Z,2.75,3.05,2.9,20,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1200_guilsfield_vs_newtown,2027-01-02,13:00,Guilsfield,Newtown,2027-01-02T12:00:00Z,2.9,3.5,2.05,1,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1230_brighton_vs_manchester-united,2027-01-02,13:30,Brighton,Man Utd,2027-01-02T12:30:00Z,1.88,4.1,4.1,20,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270102T1230_dundee-fc_vs_dundee-utd,2027-01-02,13:30,Dundee,Dundee United,2027-01-02T12:30:00Z,3.0,3.7,2.3,16,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270102T1255_al-dhafra_vs_ajman,2027-01-02,13:55,Al Dhafra,Ajman,2027-01-02T12:55:00Z,3.6,3.9,1.84,8,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270102T1255_united-fc_vs_al-ain,2027-01-02,13:55,United FC,Al Ain,2027-01-02T12:55:00Z,7.5,5.67,1.3,8,2026-12-31T12:01:50Z
-ALG_1_ligue-1,ALG_20270102T1300_biskra_vs_olympique-akbou,2027-01-02,14:00,Biskra,Olympique Akbou,2027-01-02T13:00:00Z,2.75,2.5,3.5,4,2026-12-31T12:01:50Z
-ALG_1_ligue-1,ALG_20270102T1300_rouisset_vs_oran,2027-01-02,14:00,Rouisset,Oran,2027-01-02T13:00:00Z,2.63,2.6,3.4,4,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1300_wealdstone_vs_aldershot,2027-01-02,14:00,Wealdstone,Aldershot Town,2027-01-02T13:00:00Z,1.7,4.0,4.5,17,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,2027-01-02,14:00,Rayo Vallecano,Atlético de Madrid,2027-01-02T13:00:00Z,5.0,4.0,1.7,20,2026-12-31T12:01:50Z
-TAN_1_ligi-kuu-bara,TAN_20270102T1300_namungo_vs_singida-black-stars,2027-01-02,14:00,Namungo,Singida Black Stars,2027-01-02T13:00:00Z,3.1,2.9,2.38,2,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270102T1330_novara_vs_juventus,2027-01-02,14:30,Novara,Juventus U23,2027-01-02T13:30:00Z,2.43,3.1,3.1,8,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270102T1400_fiorentina_vs_lazio,2027-01-02,15:00,Fiorentina,Lazio,2027-01-02T14:00:00Z,3.6,3.95,2.0,20,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270102T1400_torino_vs_venezia,2027-01-02,15:00,Torino,Venezia,2027-01-02T14:00:00Z,2.3,3.35,3.35,20,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_bala_vs_porthmadog,2027-01-02,15:00,Bala,Porthmadog,2027-01-02T14:00:00Z,1.4,4.5,5.5,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_bangor-1876_vs_denbigh,2027-01-02,15:00,Bangor 1876,Denbigh,2027-01-02T14:00:00Z,1.6,4.33,3.8,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_caersws-fc_vs_penrhyncoch,2027-01-02,15:00,Caersws FC,Penrhyncoch,2027-01-02T14:00:00Z,1.02,8.5,46.0,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_gresford_vs_llanuwchllyn,2027-01-02,15:00,Gresford,Llanuwchllyn,2027-01-02T14:00:00Z,3.1,4.0,1.83,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_holyhead_vs_rhyl,2027-01-02,15:00,Holyhead,Rhyl,2027-01-02T14:00:00Z,1.89,3.75,3.1,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_mold-alexandra_vs_brickfield-rangers,2027-01-02,15:00,Mold Alexandra,Brickfield,2027-01-02T14:00:00Z,1.95,3.8,2.9,1,2026-12-31T12:01:50Z
-WAL_2_cymru-north,WAL_20270102T1400_ruthin-town_vs_buckley,2027-01-02,15:00,Ruthin,Buckley,2027-01-02T14:00:00Z,2.71,3.8,2.05,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,2027-01-02,15:00,Baglan Dragons,Llantwit Major,2027-01-02T14:00:00Z,1.69,3.8,3.75,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,2027-01-02,15:00,Cardiff Draconians,Caerphilly,2027-01-02T14:00:00Z,1.9,4.0,2.9,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_pontardawe_vs_llanelli,2027-01-02,15:00,Pontardawe,Llanelli,2027-01-02T14:00:00Z,1.36,4.75,5.67,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_pontypridd-united_vs_treowen,2027-01-02,15:00,Pontypridd,Treowen,2027-01-02T14:00:00Z,1.64,4.2,3.67,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_pure-swansea_vs_afan-lido,2027-01-02,15:00,Pure Swansea,Afan Lido,2027-01-02T14:00:00Z,1.32,5.33,5.75,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,2027-01-02,15:00,Trethomas Bluebirds,Newport City,2027-01-02T14:00:00Z,2.13,4.0,2.5,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,2027-01-02T14:00:00Z,3.0,3.8,1.91,1,2026-12-31T12:01:50Z
-WAL_3_cymru-south,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,2027-01-02,15:30,Aberystwyth,Carmarthen Town,2027-01-02T14:30:00Z,1.32,5.33,5.75,1,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270102T1500_apoel_vs_anorthosis,2027-01-02,16:00,APOEL,Anorthosis,2027-01-02T15:00:00Z,1.4,4.5,7.0,7,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1500_arsenal_vs_ipswich,2027-01-02,16:00,Arsenal,Ipswich,2027-01-02T15:00:00Z,1.18,8.5,18.0,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1500_brentford_vs_crystal-palace,2027-01-02,16:00,Brentford,Crystal Palace,2027-01-02T15:00:00Z,1.65,4.35,5.6,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1500_liverpool_vs_coventry,2027-01-02,16:00,Liverpool,Coventry,2027-01-02T15:00:00Z,1.25,7.0,12.5,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1500_nottingham_vs_fulham,2027-01-02,16:00,Nott'm Forest,Fulham,2027-01-02T15:00:00Z,1.93,3.6,4.5,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1500_sunderland_vs_hull-city,2027-01-02,16:00,Sunderland,Hull,2027-01-02T15:00:00Z,2.0,3.4,4.2,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270102T1500_cambridge-utd_vs_mansfield,2027-01-02,16:00,Cambridge United,Mansfield Town,2027-01-02T15:00:00Z,2.25,3.5,3.25,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270102T1500_plymouth_vs_luton,2027-01-02,16:00,Plymouth Argyle,Luton Town,2027-01-02T15:00:00Z,3.7,4.0,2.0,20,2026-12-31T12:01:50Z
-ENG_3_league-one,ENG_20270102T1500_stockport-county_vs_burton,2027-01-02,16:00,Stockport County,Burton Albion,2027-01-02T15:00:00Z,1.28,6.5,14.0,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270102T1500_gillingham_vs_exeter,2027-01-02,16:00,Gillingham,Exeter City,2027-01-02T15:00:00Z,2.25,3.4,3.2,20,2026-12-31T12:01:50Z
-ENG_4_league-two,ENG_20270102T1500_northampton_vs_bristol-rovers,2027-01-02,16:00,Northampton Town,Bristol Rovers,2027-01-02T15:00:00Z,2.7,3.3,2.7,20,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_afc-fylde_vs_boreham-wood,2027-01-02,16:00,AFC Fylde,Boreham Wood,2027-01-02T15:00:00Z,4.2,4.5,1.67,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_altrincham_vs_yeovil,2027-01-02,16:00,Altrincham,Yeovil Town,2027-01-02T15:00:00Z,2.1,3.75,3.1,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_boston-united_vs_eastleigh,2027-01-02,16:00,Boston United,Eastleigh,2027-01-02T15:00:00Z,2.15,3.9,3.1,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_carlisle_vs_solihull-moors,2027-01-02,16:00,Carlisle United,Solihull Moors,2027-01-02T15:00:00Z,1.44,4.75,6.0,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_forest-green_vs_barrow,2027-01-02,16:00,Forest Green Rovers,Barrow,2027-01-02T15:00:00Z,2.1,3.7,3.2,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_halifax_vs_southend,2027-01-02,16:00,FC Halifax Town,Southend United,2027-01-02T15:00:00Z,2.5,4.0,2.45,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_hornchurch_vs_hartlepool,2027-01-02,16:00,AFC Hornchurch,Hartlepool United,2027-01-02T15:00:00Z,2.63,3.4,2.5,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_sutton_vs_harrogate,2027-01-02,16:00,Sutton United,Harrogate Town,2027-01-02T15:00:00Z,3.4,3.5,2.1,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_tamworth_vs_gateshead,2027-01-02,16:00,Tamworth,Gateshead,2027-01-02T15:00:00Z,1.7,4.33,4.75,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_woking_vs_scunthorpe,2027-01-02,16:00,Woking,Scunthorpe United,2027-01-02T15:00:00Z,1.95,3.9,3.4,19,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270102T1500_worthing-fc_vs_kidderminster,2027-01-02,16:00,Worthing,Kidderminster Harriers,2027-01-02T15:00:00Z,1.9,3.8,3.7,19,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_bedford_vs_brackley,2027-01-02,16:00,Bedford,Brackley Town,2027-01-02T15:00:00Z,2.5,3.4,2.62,8,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_buxton_vs_darlington-fc,2027-01-02,16:00,Buxton,Darlington,2027-01-02T15:00:00Z,1.85,3.8,3.6,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_hednesford_vs_macclesfield,2027-01-02,16:00,Hednesford,Macclesfield,2027-01-02T15:00:00Z,2.05,3.4,3.3,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_merthyr-town_vs_harborough,2027-01-02,16:00,Merthyr Town,Harborough,2027-01-02T15:00:00Z,2.15,3.75,2.8,8,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_morecambe_vs_hebburn-town,2027-01-02,16:00,Morecambe,Hebburn Town,2027-01-02T15:00:00Z,1.57,4.2,5.0,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_oxford-city_vs_king-s-lynn,2027-01-02,16:00,Oxford City,King’s Lynn,2027-01-02T15:00:00Z,1.95,3.6,3.4,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_scarborough-athletic_vs_chester,2027-01-02,16:00,Scarborough,Chester,2027-01-02T15:00:00Z,3.5,3.4,2.0,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_south-shields_vs_radcliffe,2027-01-02,16:00,South Shields,Radcliffe,2027-01-02T15:00:00Z,1.3,5.5,7.5,8,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_southport_vs_chorley,2027-01-02,16:00,Southport,Chorley,2027-01-02T15:00:00Z,3.4,3.4,2.0,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_spalding-united_vs_hereford,2027-01-02,16:00,Spalding United,Hereford,2027-01-02T15:00:00Z,2.7,3.3,2.4,8,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_spennymoor_vs_worksop,2027-01-02,16:00,Spennymoor,Worksop,2027-01-02T15:00:00Z,3.5,3.75,1.85,12,2026-12-31T12:01:50Z
-ENG_6_national-league-north,ENG_20270102T1500_telford_vs_marine,2027-01-02,16:00,AFC Telford,Marine,2027-01-02T15:00:00Z,1.95,3.6,3.4,12,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_afc-totton_vs_truro,2027-01-02,16:00,AFC Totton,Truro,2027-01-02T15:00:00Z,5.0,3.9,1.6,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_billericay_vs_folkestone,2027-01-02,16:00,Billericay,Folkestone,2027-01-02T15:00:00Z,1.78,3.9,3.9,10,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_braintree_vs_ebbsfleet,2027-01-02,16:00,Braintree,Ebbsfleet,2027-01-02T15:00:00Z,6.0,4.5,1.43,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_chesham_vs_dorking-wanderers,2027-01-02,16:00,Chesham,Dorking,2027-01-02T15:00:00Z,2.88,3.8,2.1,10,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_dagenham-red_vs_chelmsford,2027-01-02,16:00,Dag & Red,Chelmsford,2027-01-02T15:00:00Z,2.25,3.5,3.0,10,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_dover-ath_vs_maidstone,2027-01-02,16:00,Dover,Maidstone,2027-01-02T15:00:00Z,3.6,3.75,1.84,10,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_farnham_vs_walton-hersham,2027-01-02,16:00,Farnham,Walton & Hersham,2027-01-02T15:00:00Z,1.45,4.5,5.5,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_hampton-richmond_vs_tonbridge,2027-01-02,16:00,Hampton & Richmond,Tonbridge,2027-01-02T15:00:00Z,3.0,3.5,2.1,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,2027-01-02,16:00,Horsham FC,Hemel Hempstead,2027-01-02T15:00:00Z,1.7,3.7,4.25,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_maidenhead_vs_salisbury,2027-01-02,16:00,Maidenhead,Salisbury,2027-01-02T15:00:00Z,3.1,3.6,2.1,10,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_torquay_vs_farnborough,2027-01-02,16:00,Torquay,Farnborough,2027-01-02T15:00:00Z,1.43,4.6,5.5,6,2026-12-31T12:01:50Z
-ENG_6_national-league-south,ENG_20270102T1500_weston-super-mare_vs_slough-town,2027-01-02,16:00,Weston-super-Mare,Slough,2027-01-02T15:00:00Z,1.75,3.8,4.0,6,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_aveley_vs_stanway-rovers,2027-01-02,16:00,Aveley,Stanway,2027-01-02T15:00:00Z,1.35,4.75,7.0,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_burgess-hill_vs_whitehawk,2027-01-02,16:00,Burgess Hill,Whitehawk,2027-01-02T15:00:00Z,1.38,4.5,6.5,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_carshalton_vs_three-bridges,2027-01-02,16:00,Carshalton,Three Bridges,2027-01-02T15:00:00Z,1.98,3.75,3.0,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_chatham_vs_dartford,2027-01-02,16:00,Chatham,Dartford,2027-01-02T15:00:00Z,2.9,3.75,2.05,4,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,2027-01-02,16:00,Dulwich Hamlet,Leatherhead,2027-01-02T15:00:00Z,2.71,3.75,2.15,4,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_eastbourne-borough_vs_lewes,2027-01-02,16:00,Eastbourne Boro,Lewes,2027-01-02T15:00:00Z,1.65,4.0,4.0,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_enfield-town_vs_wingate-finchley,2027-01-02,16:00,Enfield Town,Wingate & Finchley,2027-01-02T15:00:00Z,1.57,4.35,5.0,4,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_maldon-tiptree_vs_brentwood,2027-01-02,16:00,Maldon & Tiptree,Brentwood,2027-01-02T15:00:00Z,2.71,3.67,2.15,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_st-albans_vs_cheshunt,2027-01-02,16:00,St. Albans,Cheshunt,2027-01-02T15:00:00Z,1.44,4.5,5.75,4,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_welling_vs_cray-wanderers,2027-01-02,16:00,Welling,Cray Wanderers,2027-01-02T15:00:00Z,2.0,3.6,3.1,3,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270102T1500_whyteleafe_vs_ramsgate,2027-01-02,16:00,Whyteleafe,Ramsgate,2027-01-02T15:00:00Z,2.8,3.75,2.1,4,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_alvechurch_vs_rushall,2027-01-02,16:00,Alvechurch,Rushall,2027-01-02T15:00:00Z,2.1,3.5,2.88,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_banbury_vs_anstey-nomads,2027-01-02,16:00,Banbury,Anstey Nomads,2027-01-02T15:00:00Z,4.0,3.6,1.73,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_bromsgrove_vs_worcester,2027-01-02,16:00,Bromsgrove,Worcester,2027-01-02T15:00:00Z,1.57,4.0,4.6,4,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_halesowen_vs_redditch,2027-01-02,16:00,Halesowen,Redditch,2027-01-02T15:00:00Z,1.84,3.6,3.5,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_hitchin_vs_stortford,2027-01-02,16:00,Hitchin,Bishop's Stortford,2027-01-02T15:00:00Z,2.05,3.4,3.1,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_leamington_vs_stourbridge,2027-01-02,16:00,Leamington,Stourbridge,2027-01-02T15:00:00Z,2.35,3.6,2.6,4,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_leighton-town_vs_real-bedford,2027-01-02,16:00,Leighton Town,Real Bedford,2027-01-02T15:00:00Z,4.35,4.25,1.58,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_leiston_vs_bury-town,2027-01-02,16:00,Leiston,Bury Town,2027-01-02T15:00:00Z,2.4,3.6,2.5,4,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_peterborough-sports_vs_needham-market,2027-01-02,16:00,Peterborough Sports,Needham Market,2027-01-02T15:00:00Z,2.7,3.5,2.2,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_stamford_vs_kettering,2027-01-02,16:00,Stamford,Kettering,2027-01-02T15:00:00Z,5.75,4.5,1.43,3,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-central,ENG_20270102T1500_stratford_vs_racing-club-warwick,2027-01-02,16:00,Stratford,Racing Club Warwick,2027-01-02T15:00:00Z,1.85,3.6,3.5,4,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_bath-city_vs_frome-town,2027-01-02,16:00,Bath,Frome,2027-01-02T15:00:00Z,1.67,3.9,4.25,7,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_bracknell-town_vs_basingstoke,2027-01-02,16:00,Bracknell,Basingstoke,2027-01-02T15:00:00Z,2.2,3.6,2.7,7,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_chertsey-town_vs_hanworth-villa,2027-01-02,16:00,Chertsey,Hanworth,2027-01-02T15:00:00Z,2.8,3.75,2.1,8,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_chippenham-town_vs_malvern-town,2027-01-02,16:00,Chippenham,Malvern Town,2027-01-02T15:00:00Z,1.95,3.67,3.1,7,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_evesham_vs_gloucester-city,2027-01-02,16:00,Evesham,Gloucester,2027-01-02T15:00:00Z,3.2,3.75,1.93,8,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_gosport-borough_vs_sholing,2027-01-02,16:00,Gosport,Sholing,2027-01-02T15:00:00Z,2.3,3.6,2.6,8,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_hanwell-town_vs_berkhamsted-town,2027-01-02,16:00,Hanwell Town,Berkhamsted,2027-01-02T15:00:00Z,2.5,3.4,2.5,8,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_havant-waterlooville_vs_chichester-city,2027-01-02,16:00,Havant & W,Chichester,2027-01-02T15:00:00Z,2.6,3.7,2.3,8,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_poole-town_vs_plymouth-parkway,2027-01-02,16:00,Poole,Plymouth Parkway,2027-01-02T15:00:00Z,2.15,3.5,2.88,7,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_taunton-town_vs_yate,2027-01-02,16:00,Taunton,Yate Town,2027-01-02T15:00:00Z,1.42,4.5,6.0,7,2026-12-31T12:01:50Z
-ENG_7_southern-league-premier-south,ENG_20270102T1500_wimborne_vs_uxbridge,2027-01-02,16:00,Wimborne,Uxbridge,2027-01-02T15:00:00Z,2.4,3.4,2.6,7,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270102T1500_falkirk_vs_hibernian,2027-01-02,16:00,Falkirk,Hibernian,2027-01-02T15:00:00Z,3.2,3.5,2.25,20,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270102T1500_hearts_vs_kilmarnock,2027-01-02,16:00,Heart of Midlothian,Kilmarnock,2027-01-02T15:00:00Z,1.36,5.75,8.0,20,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270102T1500_motherwell_vs_st-johnstone,2027-01-02,16:00,Motherwell,St. Johnstone,2027-01-02T15:00:00Z,2.0,3.6,3.7,20,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270102T1500_inverness_vs_dunfermline,2027-01-02,16:00,Inverness Caledonian Thistle,Dunfermline Athletic,2027-01-02T15:00:00Z,3.1,3.3,2.3,18,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270102T1500_morton_vs_livingston,2027-01-02,16:00,Greenock Morton,Livingston,2027-01-02T15:00:00Z,6.0,4.0,1.57,20,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270102T1500_queen-s-park_vs_ayr,2027-01-02,16:00,Queen's Park,Ayr United,2027-01-02T15:00:00Z,4.5,3.75,1.75,20,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270102T1500_raith_vs_arbroath,2027-01-02,16:00,Raith Rovers,Arbroath,2027-01-02T15:00:00Z,1.62,3.75,5.5,20,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270102T1500_stenhousemuir_vs_partick,2027-01-02,16:00,Stenhousemuir,Partick Thistle,2027-01-02T15:00:00Z,6.5,4.4,1.48,20,2026-12-31T12:01:50Z
-SCO_3_league-one,SCO_20270102T1500_airdrieonians_vs_east-kilbride,2027-01-02,16:00,Airdrieonians,East Kilbride,2027-01-02T15:00:00Z,2.7,3.6,2.4,17,2026-12-31T12:01:50Z
-SCO_3_league-one,SCO_20270102T1500_east-fife_vs_hamilton,2027-01-02,16:00,East Fife,Hamilton,2027-01-02T15:00:00Z,4.5,3.6,1.8,17,2026-12-31T12:01:50Z
-SCO_3_league-one,SCO_20270102T1500_montrose_vs_cove-rangers,2027-01-02,16:00,Montrose,Cove Rangers,2027-01-02T15:00:00Z,2.55,3.6,2.55,17,2026-12-31T12:01:50Z
-SCO_3_league-one,SCO_20270102T1500_peterhead_vs_ross-county,2027-01-02,16:00,Peterhead,Ross County,2027-01-02T15:00:00Z,8.0,5.5,1.3,17,2026-12-31T12:01:50Z
-SCO_3_league-one,SCO_20270102T1500_queen-of-the-south_vs_alloa,2027-01-02,16:00,Queen of South,Alloa,2027-01-02T15:00:00Z,2.63,3.8,2.38,17,2026-12-31T12:01:50Z
-SCO_4_league-two,SCO_20270102T1500_annan_vs_spartans,2027-01-02,16:00,Annan,Spartans,2027-01-02T15:00:00Z,2.75,3.5,2.4,17,2026-12-31T12:01:50Z
-SCO_4_league-two,SCO_20270102T1500_clyde_vs_stranraer,2027-01-02,16:00,Clyde,Stranraer,2027-01-02T15:00:00Z,2.1,3.6,3.2,17,2026-12-31T12:01:50Z
-SCO_4_league-two,SCO_20270102T1500_edinburgh-city_vs_elgin-city,2027-01-02,16:00,Edinburgh City,Elgin City,2027-01-02T15:00:00Z,2.88,3.6,2.25,17,2026-12-31T12:01:50Z
-SCO_4_league-two,SCO_20270102T1500_forfar-athletic_vs_kelty-hearts,2027-01-02,16:00,Forfar Athletic,Kelty Hearts,2027-01-02T15:00:00Z,2.8,3.5,2.4,17,2026-12-31T12:01:50Z
-SCO_4_league-two,SCO_20270102T1500_stirling_vs_dumbarton,2027-01-02,16:00,Stirling,Dumbarton,2027-01-02T15:00:00Z,2.4,3.6,2.7,17,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270102T1515_levante_vs_valencia,2027-01-02,16:15,Levante UD,Valencia CF,2027-01-02T15:15:00Z,2.65,3.4,2.75,20,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270102T1600_pafos_vs_aek-larnaca,2027-01-02,17:00,Pafos,AEK Larnaca,2027-01-02T16:00:00Z,2.65,3.2,2.6,7,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270102T1600_brest_vs_marseille,2027-01-02,17:00,Stade Brestois 29,Olympique de Marseille,2027-01-02T16:00:00Z,2.68,3.7,2.58,20,2026-12-31T12:01:50Z
-MAR_1_botola-pro,MAR_20270102T1600_hassania-agadir_vs_amal-tiznit,2027-01-02,17:00,Hassania Agadir,Amal Tiznit,2027-01-02T16:00:00Z,1.78,3.3,4.5,12,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270102T1600_al-wasl_vs_al-nasr,2027-01-02,17:00,Al Wasl,Al Nasr,2027-01-02T16:00:00Z,1.55,4.35,5.1,5,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270102T1700_nea-salamis_vs_ael-limassol,2027-01-02,18:00,Nea Salamis,AEL Limassol,2027-01-02T17:00:00Z,2.9,3.3,2.3,7,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270102T1700_as-roma_vs_frosinone,2027-01-02,18:00,Roma,Frosinone,2027-01-02T17:00:00Z,1.48,5.5,6.0,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270102T1730_bournemouth_vs_aston-villa,2027-01-02,18:30,Bournemouth,Aston Villa,2027-01-02T17:30:00Z,2.3,3.75,3.0,20,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270102T1730_real-sociedad_vs_osasuna,2027-01-02,18:30,Real Sociedad,CA Osasuna,2027-01-02T17:30:00Z,1.67,4.33,5.0,20,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_clermont_vs_pau,2027-01-02,19:00,Clermont Foot 63,Pau FC,2027-01-02T18:00:00Z,3.25,3.4,2.2,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_dijon_vs_nantes,2027-01-02,19:00,Dijon FCO,FC Nantes,2027-01-02T18:00:00Z,2.85,3.5,2.5,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_dunkerque_vs_boulogne,2027-01-02,19:00,USL Dunkerque,US Boulogne CO,2027-01-02T18:00:00Z,2.5,3.4,2.9,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_grenoble_vs_sochaux,2027-01-02,19:00,Grenoble Foot 38,FC Sochaux-Montbéliard,2027-01-02T18:00:00Z,2.5,3.1,3.0,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_montpellier_vs_guingamp,2027-01-02,19:00,Montpellier Hérault SC,En Avant Guingamp,2027-01-02T18:00:00Z,1.98,3.6,3.75,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270102T1800_rodez_vs_red-star,2027-01-02,19:00,Rodez Aveyron Football,Red Star FC,2027-01-02T18:00:00Z,2.63,3.5,2.63,19,2026-12-31T12:01:50Z
-MAR_1_botola-pro,MAR_20270102T1800_renaissance-zemamra_vs_moghreb-tetouan,2027-01-02,19:00,Renaissance Zemamra,Moghreb Tetouan,2027-01-02T18:00:00Z,1.73,3.25,5.3,12,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270102T1945_monza_vs_ac-milan,2027-01-02,20:45,Monza,Milan,2027-01-02T19:45:00Z,5.0,3.9,1.75,20,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270102T2000_espanyol_vs_barcelona,2027-01-02,21:00,RCD Espanyol de Barcelona,FC Barcelona,2027-01-02T20:00:00Z,15.0,9.0,1.2,20,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270102T2000_lorient_vs_auxerre,2027-01-02,21:00,FC Lorient,AJ Auxerre,2027-01-02T20:00:00Z,1.72,3.8,5.5,20,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270102T2000_monaco_vs_nice,2027-01-02,21:00,AS Monaco,OGC Nice,2027-01-02T20:00:00Z,1.95,3.8,3.9,20,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270102T2000_toulouse_vs_angers,2027-01-02,21:00,Toulouse FC,Angers SCO,2027-01-02T20:00:00Z,1.5,4.6,7.1,20,2026-12-31T12:01:50Z
-MAR_1_botola-pro,MAR_20270102T2000_ir-tanger_vs_cod-meknes,2027-01-02,21:00,IR Tanger,COD Meknes,2027-01-02T20:00:00Z,2.62,2.8,3.0,12,2026-12-31T12:01:50Z
-HKG_1_premier-league,HKG_20270103T0830_hong-kong-fc_vs_southern-district,2027-01-03,09:30,Hong Kong FC,Southern District,2027-01-03T08:30:00Z,3.6,3.9,1.88,8,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270103T1130_inter_vs_sassuolo,2027-01-03,12:30,Internazionale,Sassuolo,2027-01-03T11:30:00Z,1.25,7.5,11.5,20,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1130_lumezzane_vs_ospitaletto,2027-01-03,12:30,Lumezzane,Ospitaletto,2027-01-03T11:30:00Z,2.9,3.25,2.38,7,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270103T1200_rangers_vs_celtic,2027-01-03,13:00,Rangers,Celtic,2027-01-03T12:00:00Z,1.8,4.2,4.2,20,2026-12-31T12:01:50Z
-THA_1_thai-league-1,THA_20270103T1200_pathum-united_vs_ratchaburi,2027-01-03,13:00,Pathum United,Ratchaburi,2027-01-03T12:00:00Z,2.86,3.14,2.4,6,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270103T1255_bani-yas_vs_al-sharjah,2027-01-03,13:55,Bani Yas,Al Sharjah,2027-01-03T12:55:00Z,3.9,3.7,1.83,8,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270103T1255_khorfakkan_vs_ittihad-kalba,2027-01-03,13:55,Khorfakkan,Ittihad Kalba,2027-01-03T12:55:00Z,2.84,3.4,2.25,8,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,2027-01-03,14:00,Omonia Aradippou,Karmiotissa,2027-01-03T13:00:00Z,1.85,3.5,3.9,6,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270103T1300_villarreal_vs_sevilla,2027-01-03,14:00,Villarreal CF,Sevilla FC,2027-01-03T13:00:00Z,1.95,3.9,3.75,20,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1330_albinoleffe_vs_giana-erminio,2027-01-03,14:30,AlbinoLeffe,Giana Erminio,2027-01-03T13:30:00Z,2.0,3.25,3.8,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1330_arzignano_vs_lecco,2027-01-03,14:30,Arzignano,Lecco,2027-01-03T13:30:00Z,2.63,3.1,2.75,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1330_dolomiti-bellunesi_vs_folgore-caratese,2027-01-03,14:30,Dolomiti Bellunesi,Folgore Caratese,2027-01-03T13:30:00Z,2.63,3.0,2.75,7,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270103T1400_chelsea_vs_newcastle-utd,2027-01-03,15:00,Chelsea,Newcastle,2027-01-03T14:00:00Z,1.8,4.1,4.3,20,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270103T1400_le-mans_vs_lyon,2027-01-03,15:00,Le Mans FC,Olympique Lyonnais,2027-01-03T14:00:00Z,4.1,3.6,2.0,20,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270103T1400_como_vs_lecce,2027-01-03,15:00,Como,Lecce,2027-01-03T14:00:00Z,1.28,6.5,11.0,20,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270103T1400_udinese_vs_atalanta,2027-01-03,15:00,Udinese,Atalanta,2027-01-03T14:00:00Z,3.55,3.7,2.1,20,2026-12-31T12:01:50Z
-SCO_1_premiership,SCO_20270103T1430_st-mirren_vs_aberdeen,2027-01-03,15:30,St. Mirren,Aberdeen,2027-01-03T14:30:00Z,2.45,3.5,2.8,20,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,2027-01-03,16:00,Omonia 29th May,Ol. Nicosia,2027-01-03T15:00:00Z,3.8,3.6,1.8,6,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270103T1515_real-madrid_vs_getafe,2027-01-03,16:15,Real Madrid,Getafe CF,2027-01-03T15:15:00Z,1.1,13.5,29.0,20,2026-12-31T12:01:50Z
-POR_2_liga-portugal-2,POR_20270103T1530_fc-porto_vs_torreense,2027-01-03,16:30,FC Porto B,Torreense,2027-01-03T15:30:00Z,3.6,3.75,1.95,15,2026-12-31T12:01:50Z
-POR_CUP_taca-de-portugal,POR_20270103T1530_sc-farense_vs_academica,2027-01-03,16:30,SC Farense,Academica,2027-01-03T15:30:00Z,2.3,4.0,2.4,1,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270103T1600_al-wahda_vs_al-jazira,2027-01-03,17:00,Al Wahda,Al Jazira,2027-01-03T16:00:00Z,3.75,3.75,1.83,5,2026-12-31T12:01:50Z
-UAE_1_uae-league,UAE_20270103T1600_hatta_vs_shabab-al-ahli-dubai,2027-01-03,17:00,Hatta,Shabab Al Ahli Dubai,2027-01-03T16:00:00Z,6.4,4.75,1.4,5,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270103T1615_lille_vs_strasbourg,2027-01-03,17:15,LOSC Lille,RC Strasbourg Alsace,2027-01-03T16:15:00Z,1.95,3.6,4.2,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270103T1630_manchester-city_vs_tottenham,2027-01-03,17:30,Man City,Spurs,2027-01-03T16:30:00Z,1.7,4.3,4.75,20,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1630_carpi_vs_union-brescia,2027-01-03,17:30,Carpi,Brescia,2027-01-03T16:30:00Z,5.25,3.9,1.57,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1630_desenzano-calvina_vs_pro-vercelli,2027-01-03,17:30,Desenzano,Pro Vercelli,2027-01-03T16:30:00Z,2.2,3.1,3.1,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1630_pergolettese_vs_cittadella,2027-01-03,17:30,Pergolettese,Cittadella,2027-01-03T16:30:00Z,4.5,3.3,1.8,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1630_renate_vs_alcione-milano,2027-01-03,17:30,Renate,Alcione Milano,2027-01-03T16:30:00Z,1.91,3.3,3.9,7,2026-12-31T12:01:50Z
-ITA_3_serie-c-group-a,ITA_20270103T1630_treviso_vs_trento,2027-01-03,17:30,Treviso,Trento,2027-01-03T16:30:00Z,2.9,3.1,2.4,7,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270103T1700_apollon-limassol_vs_omonia,2027-01-03,18:00,Apollon,Omonia,2027-01-03T17:00:00Z,3.45,3.4,2.0,6,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270103T1700_parma_vs_napoli,2027-01-03,18:00,Parma,Napoli,2027-01-03T17:00:00Z,8.25,5.0,1.41,20,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270103T1730_malaga_vs_elche,2027-01-03,18:30,Málaga CF,Elche CF,2027-01-03T17:30:00Z,2.58,3.6,2.75,20,2026-12-31T12:01:50Z
-POR_CUP_taca-de-portugal,POR_20270103T1800_gil-vicente_vs_braga,2027-01-03,19:00,Gil Vicente,Braga,2027-01-03T18:00:00Z,3.1,3.5,2.18,3,2026-12-31T12:01:50Z
-FRA_1_ligue-1,FRA_20270103T1945_lens_vs_psg,2027-01-03,20:45,RC Lens,Paris Saint-Germain,2027-01-03T19:45:00Z,5.25,4.6,1.62,20,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270103T1945_bologna_vs_juventus,2027-01-03,20:45,Bologna,Juventus,2027-01-03T19:45:00Z,4.1,3.4,2.0,20,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,2027-01-03,21:00,Celta,RC Deportivo,2027-01-03T20:00:00Z,1.95,3.55,4.2,20,2026-12-31T12:01:50Z
-CRC_1_primera-division,CRC_20270103T2200_saprissa_vs_cartagines,2027-01-03,23:00,Saprissa,Cartagines,2027-01-03T22:00:00Z,1.62,3.6,5.33,3,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,2027-01-04,16:00,Pyramids,Arab Contractors,2027-01-04T15:00:00Z,1.5,4.0,6.75,8,2026-12-31T12:01:50Z
-TAN_1_ligi-kuu-bara,TAN_20270104T1500_simba_vs_mbeya-city,2027-01-04,16:00,Simba,Mbeya City,2027-01-04T15:00:00Z,1.14,7.5,23.0,10,2026-12-31T12:01:50Z
-CYP_1_first-division,CYP_20270104T1700_aris-limassol_vs_krasava,2027-01-04,18:00,Aris,Krasava,2027-01-04T17:00:00Z,1.23,6.0,11.0,6,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270104T1800_smouha_vs_modern-sport,2027-01-04,19:00,Smouha,Modern Sport,2027-01-04T18:00:00Z,3.1,2.6,3.0,7,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270104T1800_zamalek_vs_wadi-degla,2027-01-04,19:00,Zamalek,Wadi Degla,2027-01-04T18:00:00Z,1.95,3.1,4.25,8,2026-12-31T12:01:50Z
-POR_2_liga-portugal-2,POR_20270104T1800_vizela_vs_leixoes,2027-01-04,19:00,Vizela,Leixoes,2027-01-04T18:00:00Z,2.94,3.2,2.38,14,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270104T1945_annecy_vs_st-etienne,2027-01-04,20:45,FC Annecy,AS Saint-Étienne,2027-01-04T19:45:00Z,4.75,4.0,1.7,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270104T1945_metz_vs_nancy,2027-01-04,20:45,FC Metz,AS Nancy Lorraine,2027-01-04T19:45:00Z,3.15,3.4,2.25,19,2026-12-31T12:01:50Z
-FRA_2_ligue-2,FRA_20270104T1945_reims_vs_laval,2027-01-04,20:45,Stade de Reims,Stade Lavallois MFC,2027-01-04T19:45:00Z,1.75,4.0,4.35,19,2026-12-31T12:01:50Z
-WAL_1_cymru-premier,WAL_20270104T1945_caernarfon_vs_airbus-uk-broughton-fc,2027-01-04,20:45,Caernarfon,Airbus,2027-01-04T19:45:00Z,1.62,4.33,5.5,19,2026-12-31T12:01:50Z
-ESP_1_la-liga,ESP_20270104T2000_betis_vs_alaves,2027-01-04,21:00,Real Betis,Deportivo Alavés,2027-01-04T20:00:00Z,1.71,4.2,5.0,20,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270105T1500_el-gouna_vs_al-ahly,2027-01-05,16:00,El Gouna,Al Ahly,2027-01-05T15:00:00Z,10.0,5.0,1.33,7,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270105T1730_genoa_vs_monza,2027-01-05,18:30,Genoa,Monza,2027-01-05T17:30:00Z,2.35,3.4,3.2,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270105T1730_venezia_vs_as-roma,2027-01-05,18:30,Venezia,Roma,2027-01-05T17:30:00Z,6.0,4.6,1.54,17,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,2027-01-05,19:00,Ghazl El Mahallah,ZED,2027-01-05T18:00:00Z,4.33,2.7,2.25,7,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270105T1800_petrojet_vs_enppi,2027-01-05,19:00,Petrojet,Enppi,2027-01-05T18:00:00Z,2.9,3.1,2.5,7,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270105T1930_arsenal_vs_brentford,2027-01-05,20:30,Arsenal,Brentford,2027-01-05T19:30:00Z,1.58,4.5,6.0,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270105T1930_brighton_vs_bournemouth,2027-01-05,20:30,Brighton,Bournemouth,2027-01-05T19:30:00Z,1.73,4.2,5.0,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270105T1930_everton_vs_aston-villa,2027-01-05,20:30,Everton,Aston Villa,2027-01-05T19:30:00Z,2.88,3.5,2.5,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270105T1930_nottingham_vs_hull-city,2027-01-05,20:30,Nott'm Forest,Hull,2027-01-05T19:30:00Z,1.62,4.1,6.25,17,2026-12-31T12:01:50Z
-ENG_5_national-league,ENG_20270105T1945_scunthorpe_vs_forest-green,2027-01-05,20:45,Scunthorpe United,Forest Green Rovers,2027-01-05T19:45:00Z,2.63,3.75,2.5,12,2026-12-31T12:01:50Z
-ENG_7_isthmian-league-premier,ENG_20270105T1945_leatherhead_vs_lewes,2027-01-05,20:45,Leatherhead,Lewes,2027-01-05T19:45:00Z,2.05,3.8,3.0,14,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270105T1945_ac-milan_vs_fiorentina,2027-01-05,20:45,Milan,Fiorentina,2027-01-05T19:45:00Z,1.8,3.9,4.55,17,2026-12-31T12:01:50Z
-SCO_2_championship,SCO_20270105T1945_morton_vs_ayr,2027-01-05,20:45,Greenock Morton,Ayr United,2027-01-05T19:45:00Z,3.2,3.3,2.3,20,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270105T2015_sunderland_vs_liverpool,2027-01-05,21:15,Sunderland,Liverpool,2027-01-05T20:15:00Z,4.9,4.1,1.7,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270106T1130_juventus_vs_torino,2027-01-06,12:30,Juventus,Torino,2027-01-06T11:30:00Z,1.5,4.33,6.5,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270106T1400_frosinone_vs_bologna,2027-01-06,15:00,Frosinone,Bologna,2027-01-06T14:00:00Z,2.38,3.75,2.75,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270106T1400_lecce_vs_parma,2027-01-06,15:00,Lecce,Parma,2027-01-06T14:00:00Z,2.05,3.5,3.8,17,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270106T1500_abu-qir-semad_vs_al-qanah,2027-01-06,16:00,Abu Qir Semad,Al Qanah,2027-01-06T15:00:00Z,2.55,2.7,3.2,6,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270106T1500_asyut-petroleum_vs_el-gaish,2027-01-06,16:00,Asyut Petroleum,El Gaish,2027-01-06T15:00:00Z,4.25,2.88,2.05,6,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270106T1700_atalanta_vs_como,2027-01-06,18:00,Atalanta,Como,2027-01-06T17:00:00Z,3.2,3.85,2.13,17,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270106T1800_al-masry_vs_ceramica-cleopatra,2027-01-06,19:00,Al Masry,Ceramica Cleopatra,2027-01-06T18:00:00Z,2.25,3.0,3.5,6,2026-12-31T12:01:50Z
-EGY_1_premier-league,EGY_20270106T1800_national-bank-egypt_vs_al-ittihad-alexandria,2027-01-06,19:00,National Bank Egypt,Al Ittihad,2027-01-06T18:00:00Z,1.91,3.1,4.35,3,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270106T1930_crystal-palace_vs_chelsea,2027-01-06,20:30,Crystal Palace,Chelsea,2027-01-06T19:30:00Z,4.2,3.9,1.84,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270106T1930_fulham_vs_tottenham,2027-01-06,20:30,Fulham,Spurs,2027-01-06T19:30:00Z,3.4,3.65,2.1,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270106T1930_ipswich_vs_coventry,2027-01-06,20:30,Ipswich,Coventry,2027-01-06T19:30:00Z,2.18,3.65,3.3,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270106T1945_lazio_vs_inter,2027-01-06,20:45,Lazio,Internazionale,2027-01-06T19:45:00Z,2.7,3.75,2.4,17,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270106T2015_leeds_vs_manchester-city,2027-01-06,21:15,Leeds,Man City,2027-01-06T20:15:00Z,3.3,3.75,2.15,17,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270107T1730_sassuolo_vs_udinese,2027-01-07,18:30,Sassuolo,Udinese,2027-01-07T17:30:00Z,2.3,3.4,3.1,12,2026-12-31T12:01:50Z
-ITA_1_serie-a,ITA_20270107T1945_napoli_vs_cagliari,2027-01-07,20:45,Napoli,Cagliari,2027-01-07T19:45:00Z,1.41,5.0,8.0,12,2026-12-31T12:01:50Z
-ENG_1_premier-league,ENG_20270107T2000_manchester-united_vs_newcastle-utd,2027-01-07,21:00,Man Utd,Newcastle,2027-01-07T20:00:00Z,2.15,3.8,3.2,11,2026-12-31T12:01:50Z
+HKG_1_premier-league,HKG_20270101T0700_north-district_vs_eastern-aa,2027-01-01,08:00,North District,Eastern AA,2027-01-01T07:00:00Z,1.8,4.2,3.75,19,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1230_millwall_vs_wolves,2027-01-01,13:30,Millwall,Wolverhampton Wanderers,2027-01-01T12:30:00Z,3.6,3.7,2.1,20,2027-01-01T06:10:48Z
+TAN_1_ligi-kuu-bara,TAN_20270101T1300_coastal-union_vs_mbeya-city,2027-01-01,14:00,Coastal Union,Mbeya City,2027-01-01T13:00:00Z,2.3,2.85,3.35,11,2027-01-01T06:10:48Z
+IRQ_1_stars-league,IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,2027-01-01,14:30,Ghaz Al Shamal,Diyala,2027-01-01T13:30:00Z,2.15,2.88,4.33,12,2027-01-01T06:10:48Z
+WAL_1_cymru-premier,WAL_20270101T1430_briton-ferry_vs_haverfordwest,2027-01-01,15:30,Briton Ferry,Haverfordwest,2027-01-01T14:30:00Z,2.5,3.25,2.8,19,2027-01-01T06:10:48Z
+WAL_1_cymru-premier,WAL_20270101T1430_flint-town_vs_llandudno-fc,2027-01-01,15:30,Flint,Llandudno,2027-01-01T14:30:00Z,2.0,3.6,3.6,19,2027-01-01T06:10:48Z
+WAL_1_cymru-premier,WAL_20270101T1430_penybont_vs_cambrian-united,2027-01-01,15:30,Penybont,Cambrian United,2027-01-01T14:30:00Z,1.25,6.0,11.0,19,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_birmingham_vs_portsmouth,2027-01-01,16:00,Birmingham City,Portsmouth,2027-01-01T15:00:00Z,1.78,3.8,5.0,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_bristol-city_vs_west-ham,2027-01-01,16:00,Bristol City,West Ham United,2027-01-01T15:00:00Z,5.3,4.1,1.75,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_derby_vs_blackburn,2027-01-01,16:00,Derby County,Blackburn Rovers,2027-01-01T15:00:00Z,2.38,3.5,3.0,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_middlesbrough_vs_preston,2027-01-01,16:00,Middlesbrough,Preston North End,2027-01-01T15:00:00Z,1.31,5.9,9.5,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_norwich_vs_lincoln-city,2027-01-01,16:00,Norwich City,Lincoln City,2027-01-01T15:00:00Z,1.67,4.3,5.0,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_southampton_vs_cardiff,2027-01-01,16:00,Southampton,Cardiff City,2027-01-01T15:00:00Z,2.0,4.2,3.55,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_swansea_vs_charlton,2027-01-01,16:00,Swansea City,Charlton Athletic,2027-01-01T15:00:00Z,1.56,4.35,6.0,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_watford_vs_qpr,2027-01-01,16:00,Watford,Queens Park Rangers,2027-01-01T15:00:00Z,2.94,3.65,2.4,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_west-brom_vs_stoke-city,2027-01-01,16:00,West Bromwich Albion,Stoke City,2027-01-01T15:00:00Z,2.25,3.4,3.4,20,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1500_wrexham_vs_bolton,2027-01-01,16:00,Wrexham,Bolton Wanderers,2027-01-01T15:00:00Z,1.95,3.6,4.0,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_afc-wimbledon_vs_peterborough,2027-01-01,16:00,AFC Wimbledon,Peterborough United,2027-01-01T15:00:00Z,3.0,3.75,2.3,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_barnsley_vs_notts-county,2027-01-01,16:00,Barnsley,Notts County,2027-01-01T15:00:00Z,2.7,3.65,2.6,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_blackpool_vs_doncaster,2027-01-01,16:00,Blackpool,Doncaster Rovers,2027-01-01T15:00:00Z,3.0,3.7,2.3,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_bromley_vs_stevenage,2027-01-01,16:00,Bromley,Stevenage,2027-01-01T15:00:00Z,3.25,3.4,2.33,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_leyton-orient_vs_oxford-utd,2027-01-01,16:00,Leyton Orient,Oxford United,2027-01-01T15:00:00Z,2.7,3.65,2.63,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_reading_vs_milton-keynes-dons,2027-01-01,16:00,Reading,MK Dons,2027-01-01T15:00:00Z,1.88,3.9,4.2,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_sheffield-wed_vs_huddersfield,2027-01-01,16:00,Sheffield Wednesday,Huddersfield Town,2027-01-01T15:00:00Z,3.3,3.75,2.15,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_wigan_vs_bradford-city,2027-01-01,16:00,Wigan Athletic,Bradford City,2027-01-01T15:00:00Z,3.4,3.3,2.3,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270101T1500_wycombe_vs_leicester,2027-01-01,16:00,Wycombe Wanderers,Leicester City,2027-01-01T15:00:00Z,3.0,3.85,2.3,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_accrington_vs_shrewsbury,2027-01-01,16:00,Accrington Stanley,Shrewsbury Town,2027-01-01T15:00:00Z,2.1,3.5,3.6,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_colchester_vs_rotherham,2027-01-01,16:00,Colchester United,Rotherham United,2027-01-01T15:00:00Z,2.45,3.3,3.0,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_crewe_vs_oldham,2027-01-01,16:00,Crewe Alexandra,Oldham Athletic,2027-01-01T15:00:00Z,2.4,3.5,3.0,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_grimsby_vs_tranmere,2027-01-01,16:00,Grimsby Town,Tranmere Rovers,2027-01-01T15:00:00Z,1.75,4.2,4.45,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_newport_vs_barnet,2027-01-01,16:00,Newport County,Barnet,2027-01-01T15:00:00Z,2.84,3.6,2.5,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_port-vale_vs_fleetwood-town,2027-01-01,16:00,Port Vale,Fleetwood Town,2027-01-01T15:00:00Z,2.1,3.5,3.7,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_rochdale_vs_chesterfield,2027-01-01,16:00,Rochdale,Chesterfield,2027-01-01T15:00:00Z,5.0,4.5,1.62,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_swindon_vs_crawley-town,2027-01-01,16:00,Swindon Town,Crawley Town,2027-01-01T15:00:00Z,2.0,3.7,3.75,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_walsall_vs_cheltenham,2027-01-01,16:00,Walsall,Cheltenham Town,2027-01-01T15:00:00Z,1.55,4.75,5.5,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270101T1500_york-city_vs_salford,2027-01-01,16:00,York City,Salford City,2027-01-01T15:00:00Z,2.2,4.0,3.1,20,2027-01-01T06:10:48Z
+WAL_1_cymru-premier,WAL_20270101T1715_colwyn-bay_vs_caernarfon,2027-01-01,18:15,Colwyn Bay,Caernarfon,2027-01-01T17:15:00Z,2.5,3.5,2.63,19,2027-01-01T06:10:48Z
+ENG_2_championship,ENG_20270101T1730_burnley_vs_sheffield-utd,2027-01-01,18:30,Burnley,Sheffield United,2027-01-01T17:30:00Z,3.3,3.5,2.25,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270101T2000_leeds_vs_everton,2027-01-01,21:00,Leeds,Everton,2027-01-01T20:00:00Z,1.88,3.5,4.75,20,2027-01-01T06:10:48Z
+HKG_1_premier-league,HKG_20270102T0700_eastern-district_vs_lee-man-warriors,2027-01-02,08:00,Eastern District,Lee Man Warriors,2027-01-02T07:00:00Z,4.2,3.9,1.85,11,2027-01-01T06:10:48Z
+HKG_1_premier-league,HKG_20270102T1000_kowloon-city_vs_shatin,2027-01-02,11:00,Kowloon City,Shatin,2027-01-02T10:00:00Z,2.3,4.0,2.88,11,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270102T1130_cagliari_vs_genoa,2027-01-02,12:30,Cagliari,Genoa,2027-01-02T11:30:00Z,2.72,3.05,2.9,20,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1200_guilsfield_vs_newtown,2027-01-02,13:00,Guilsfield,Newtown,2027-01-02T12:00:00Z,3.0,3.5,2.05,2,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1230_brighton_vs_manchester-united,2027-01-02,13:30,Brighton,Man Utd,2027-01-02T12:30:00Z,1.84,4.1,4.2,20,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270102T1230_dundee-fc_vs_dundee-utd,2027-01-02,13:30,Dundee,Dundee United,2027-01-02T12:30:00Z,3.0,3.6,2.25,16,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270102T1255_al-dhafra_vs_ajman,2027-01-02,13:55,Al Dhafra,Ajman,2027-01-02T12:55:00Z,3.8,4.0,1.83,12,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270102T1255_united-fc_vs_al-ain,2027-01-02,13:55,United FC,Al Ain,2027-01-02T12:55:00Z,8.0,6.0,1.3,12,2027-01-01T06:10:48Z
+ALG_1_ligue-1,ALG_20270102T1300_biskra_vs_olympique-akbou,2027-01-02,14:00,Biskra,Olympique Akbou,2027-01-02T13:00:00Z,2.9,2.62,3.0,9,2027-01-01T06:10:48Z
+ALG_1_ligue-1,ALG_20270102T1300_rouisset_vs_oran,2027-01-02,14:00,Rouisset,Oran,2027-01-02T13:00:00Z,2.5,2.7,3.25,9,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1300_wealdstone_vs_aldershot,2027-01-02,14:00,Wealdstone,Aldershot Town,2027-01-02T13:00:00Z,1.7,4.0,4.5,20,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,2027-01-02,14:00,Rayo Vallecano,Atlético de Madrid,2027-01-02T13:00:00Z,5.0,4.0,1.7,20,2027-01-01T06:10:48Z
+TAN_1_ligi-kuu-bara,TAN_20270102T1300_namungo_vs_singida-black-stars,2027-01-02,14:00,Namungo,Singida Black Stars,2027-01-02T13:00:00Z,3.1,2.9,2.38,2,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270102T1330_novara_vs_juventus,2027-01-02,14:30,Novara,Juventus U23,2027-01-02T13:30:00Z,2.45,3.2,3.1,15,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270102T1400_fiorentina_vs_lazio,2027-01-02,15:00,Fiorentina,Lazio,2027-01-02T14:00:00Z,3.7,3.95,1.95,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270102T1400_torino_vs_venezia,2027-01-02,15:00,Torino,Venezia,2027-01-02T14:00:00Z,2.3,3.35,3.35,20,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_bala_vs_porthmadog,2027-01-02,15:00,Bala,Porthmadog,2027-01-02T14:00:00Z,1.38,4.75,6.0,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_bangor-1876_vs_denbigh,2027-01-02,15:00,Bangor 1876,Denbigh,2027-01-02T14:00:00Z,1.62,4.33,4.0,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_caersws-fc_vs_penrhyncoch,2027-01-02,15:00,Caersws FC,Penrhyncoch,2027-01-02T14:00:00Z,1.02,26.0,51.0,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_gresford_vs_llanuwchllyn,2027-01-02,15:00,Gresford,Llanuwchllyn,2027-01-02T14:00:00Z,3.3,3.8,1.86,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_holyhead_vs_rhyl,2027-01-02,15:00,Holyhead,Rhyl,2027-01-02T14:00:00Z,1.92,3.8,3.1,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_mold-alexandra_vs_brickfield-rangers,2027-01-02,15:00,Mold Alexandra,Brickfield,2027-01-02T14:00:00Z,1.96,3.8,3.0,2,2027-01-01T06:10:48Z
+WAL_2_cymru-north,WAL_20270102T1400_ruthin-town_vs_buckley,2027-01-02,15:00,Ruthin,Buckley,2027-01-02T14:00:00Z,2.71,3.8,2.1,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,2027-01-02,15:00,Baglan Dragons,Llantwit Major,2027-01-02T14:00:00Z,1.71,3.8,3.8,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,2027-01-02,15:00,Cardiff Draconians,Caerphilly,2027-01-02T14:00:00Z,1.91,3.8,3.0,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_pontardawe_vs_llanelli,2027-01-02,15:00,Pontardawe,Llanelli,2027-01-02T14:00:00Z,1.36,5.0,6.5,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_pontypridd-united_vs_treowen,2027-01-02,15:00,Pontypridd,Treowen,2027-01-02T14:00:00Z,1.65,4.2,3.8,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_pure-swansea_vs_afan-lido,2027-01-02,15:00,Pure Swansea,Afan Lido,2027-01-02T14:00:00Z,1.33,5.5,7.0,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,2027-01-02,15:00,Trethomas Bluebirds,Newport City,2027-01-02T14:00:00Z,2.2,3.8,2.55,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,2027-01-02T14:00:00Z,3.0,3.8,1.94,2,2027-01-01T06:10:48Z
+WAL_3_cymru-south,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,2027-01-02,15:30,Aberystwyth,Carmarthen Town,2027-01-02T14:30:00Z,1.35,5.5,7.0,2,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270102T1500_apoel_vs_anorthosis,2027-01-02,16:00,APOEL,Anorthosis,2027-01-02T15:00:00Z,1.4,4.6,7.0,12,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1500_arsenal_vs_ipswich,2027-01-02,16:00,Arsenal,Ipswich,2027-01-02T15:00:00Z,1.18,8.5,18.5,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1500_brentford_vs_crystal-palace,2027-01-02,16:00,Brentford,Crystal Palace,2027-01-02T15:00:00Z,1.62,4.35,5.6,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1500_liverpool_vs_coventry,2027-01-02,16:00,Liverpool,Coventry,2027-01-02T15:00:00Z,1.25,7.0,13.0,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1500_nottingham_vs_fulham,2027-01-02,16:00,Nott'm Forest,Fulham,2027-01-02T15:00:00Z,1.94,3.5,4.4,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1500_sunderland_vs_hull-city,2027-01-02,16:00,Sunderland,Hull,2027-01-02T15:00:00Z,2.0,3.4,4.2,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270102T1500_cambridge-utd_vs_mansfield,2027-01-02,16:00,Cambridge United,Mansfield Town,2027-01-02T15:00:00Z,2.25,3.5,3.25,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270102T1500_plymouth_vs_luton,2027-01-02,16:00,Plymouth Argyle,Luton Town,2027-01-02T15:00:00Z,3.7,4.0,1.95,20,2027-01-01T06:10:48Z
+ENG_3_league-one,ENG_20270102T1500_stockport-county_vs_burton,2027-01-02,16:00,Stockport County,Burton Albion,2027-01-02T15:00:00Z,1.28,6.5,11.0,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270102T1500_gillingham_vs_exeter,2027-01-02,16:00,Gillingham,Exeter City,2027-01-02T15:00:00Z,2.25,3.4,3.2,20,2027-01-01T06:10:48Z
+ENG_4_league-two,ENG_20270102T1500_northampton_vs_bristol-rovers,2027-01-02,16:00,Northampton Town,Bristol Rovers,2027-01-02T15:00:00Z,2.7,3.3,2.7,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_afc-fylde_vs_boreham-wood,2027-01-02,16:00,AFC Fylde,Boreham Wood,2027-01-02T15:00:00Z,4.2,4.5,1.67,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_altrincham_vs_yeovil,2027-01-02,16:00,Altrincham,Yeovil Town,2027-01-02T15:00:00Z,2.1,3.75,3.1,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_boston-united_vs_eastleigh,2027-01-02,16:00,Boston United,Eastleigh,2027-01-02T15:00:00Z,2.25,4.0,2.8,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_carlisle_vs_solihull-moors,2027-01-02,16:00,Carlisle United,Solihull Moors,2027-01-02T15:00:00Z,1.5,4.75,6.2,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_forest-green_vs_barrow,2027-01-02,16:00,Forest Green Rovers,Barrow,2027-01-02T15:00:00Z,2.1,3.7,3.2,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_halifax_vs_southend,2027-01-02,16:00,FC Halifax Town,Southend United,2027-01-02T15:00:00Z,2.55,4.0,2.45,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_hornchurch_vs_hartlepool,2027-01-02,16:00,AFC Hornchurch,Hartlepool United,2027-01-02T15:00:00Z,2.63,3.4,2.5,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_sutton_vs_harrogate,2027-01-02,16:00,Sutton United,Harrogate Town,2027-01-02T15:00:00Z,3.4,3.5,2.1,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_tamworth_vs_gateshead,2027-01-02,16:00,Tamworth,Gateshead,2027-01-02T15:00:00Z,1.7,4.33,4.75,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_woking_vs_scunthorpe,2027-01-02,16:00,Woking,Scunthorpe United,2027-01-02T15:00:00Z,1.95,3.9,3.45,20,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270102T1500_worthing-fc_vs_kidderminster,2027-01-02,16:00,Worthing,Kidderminster Harriers,2027-01-02T15:00:00Z,1.91,3.8,3.7,20,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_bedford_vs_brackley,2027-01-02,16:00,Bedford,Brackley Town,2027-01-02T15:00:00Z,2.5,3.4,2.62,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_buxton_vs_darlington-fc,2027-01-02,16:00,Buxton,Darlington,2027-01-02T15:00:00Z,1.85,3.8,3.6,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_hednesford_vs_macclesfield,2027-01-02,16:00,Hednesford,Macclesfield,2027-01-02T15:00:00Z,2.05,3.4,3.45,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_merthyr-town_vs_harborough,2027-01-02,16:00,Merthyr Town,Harborough,2027-01-02T15:00:00Z,2.1,3.75,2.9,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_morecambe_vs_hebburn-town,2027-01-02,16:00,Morecambe,Hebburn Town,2027-01-02T15:00:00Z,1.57,4.1,5.25,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_oxford-city_vs_king-s-lynn,2027-01-02,16:00,Oxford City,King’s Lynn,2027-01-02T15:00:00Z,1.95,3.6,3.6,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_scarborough-athletic_vs_chester,2027-01-02,16:00,Scarborough,Chester,2027-01-02T15:00:00Z,3.75,3.5,1.91,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_south-shields_vs_radcliffe,2027-01-02,16:00,South Shields,Radcliffe,2027-01-02T15:00:00Z,1.3,5.5,7.0,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_southport_vs_chorley,2027-01-02,16:00,Southport,Chorley,2027-01-02T15:00:00Z,3.1,3.4,2.15,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_spalding-united_vs_hereford,2027-01-02,16:00,Spalding United,Hereford,2027-01-02T15:00:00Z,2.7,3.3,2.45,10,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_spennymoor_vs_worksop,2027-01-02,16:00,Spennymoor,Worksop,2027-01-02T15:00:00Z,3.25,3.5,2.05,14,2027-01-01T06:10:48Z
+ENG_6_national-league-north,ENG_20270102T1500_telford_vs_marine,2027-01-02,16:00,AFC Telford,Marine,2027-01-02T15:00:00Z,1.95,3.6,3.35,14,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_afc-totton_vs_truro,2027-01-02,16:00,AFC Totton,Truro,2027-01-02T15:00:00Z,5.25,4.0,1.6,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_billericay_vs_folkestone,2027-01-02,16:00,Billericay,Folkestone,2027-01-02T15:00:00Z,1.78,4.0,4.1,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_braintree_vs_ebbsfleet,2027-01-02,16:00,Braintree,Ebbsfleet,2027-01-02T15:00:00Z,6.8,4.5,1.45,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_chesham_vs_dorking-wanderers,2027-01-02,16:00,Chesham,Dorking,2027-01-02T15:00:00Z,2.95,3.8,2.1,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_dagenham-red_vs_chelmsford,2027-01-02,16:00,Dag & Red,Chelmsford,2027-01-02T15:00:00Z,2.15,3.45,3.0,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_dover-ath_vs_maidstone,2027-01-02,16:00,Dover,Maidstone,2027-01-02T15:00:00Z,3.6,3.75,1.88,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_farnham_vs_walton-hersham,2027-01-02,16:00,Farnham,Walton & Hersham,2027-01-02T15:00:00Z,1.54,4.5,5.75,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_hampton-richmond_vs_tonbridge,2027-01-02,16:00,Hampton & Richmond,Tonbridge,2027-01-02T15:00:00Z,3.1,3.5,2.1,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,2027-01-02,16:00,Horsham FC,Hemel Hempstead,2027-01-02T15:00:00Z,1.7,3.75,4.5,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_maidenhead_vs_salisbury,2027-01-02,16:00,Maidenhead,Salisbury,2027-01-02T15:00:00Z,3.1,3.6,2.1,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_torquay_vs_farnborough,2027-01-02,16:00,Torquay,Farnborough,2027-01-02T15:00:00Z,1.44,4.75,6.2,11,2027-01-01T06:10:48Z
+ENG_6_national-league-south,ENG_20270102T1500_weston-super-mare_vs_slough-town,2027-01-02,16:00,Weston-super-Mare,Slough,2027-01-02T15:00:00Z,1.8,3.8,4.2,11,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_aveley_vs_stanway-rovers,2027-01-02,16:00,Aveley,Stanway,2027-01-02T15:00:00Z,1.33,5.0,7.0,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_burgess-hill_vs_whitehawk,2027-01-02,16:00,Burgess Hill,Whitehawk,2027-01-02T15:00:00Z,1.37,4.75,6.5,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_carshalton_vs_three-bridges,2027-01-02,16:00,Carshalton,Three Bridges,2027-01-02T15:00:00Z,2.0,3.8,3.0,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_chatham_vs_dartford,2027-01-02,16:00,Chatham,Dartford,2027-01-02T15:00:00Z,2.9,3.75,2.05,5,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,2027-01-02,16:00,Dulwich Hamlet,Leatherhead,2027-01-02T15:00:00Z,2.75,3.8,2.15,5,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_eastbourne-borough_vs_lewes,2027-01-02,16:00,Eastbourne Boro,Lewes,2027-01-02T15:00:00Z,1.63,4.0,4.0,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_enfield-town_vs_wingate-finchley,2027-01-02,16:00,Enfield Town,Wingate & Finchley,2027-01-02T15:00:00Z,1.57,4.35,5.0,5,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_maldon-tiptree_vs_brentwood,2027-01-02,16:00,Maldon & Tiptree,Brentwood,2027-01-02T15:00:00Z,2.7,3.8,2.15,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_st-albans_vs_cheshunt,2027-01-02,16:00,St. Albans,Cheshunt,2027-01-02T15:00:00Z,1.44,4.5,5.75,5,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_welling_vs_cray-wanderers,2027-01-02,16:00,Welling,Cray Wanderers,2027-01-02T15:00:00Z,2.0,3.75,3.1,4,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270102T1500_whyteleafe_vs_ramsgate,2027-01-02,16:00,Whyteleafe,Ramsgate,2027-01-02T15:00:00Z,2.8,3.8,2.1,5,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_alvechurch_vs_rushall,2027-01-02,16:00,Alvechurch,Rushall,2027-01-02T15:00:00Z,2.1,3.6,2.88,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_banbury_vs_anstey-nomads,2027-01-02,16:00,Banbury,Anstey Nomads,2027-01-02T15:00:00Z,4.0,3.6,1.73,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_bromsgrove_vs_worcester,2027-01-02,16:00,Bromsgrove,Worcester,2027-01-02T15:00:00Z,1.57,4.0,4.6,5,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_halesowen_vs_redditch,2027-01-02,16:00,Halesowen,Redditch,2027-01-02T15:00:00Z,1.84,3.75,3.5,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_hitchin_vs_stortford,2027-01-02,16:00,Hitchin,Bishop's Stortford,2027-01-02T15:00:00Z,2.05,3.5,3.1,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_leamington_vs_stourbridge,2027-01-02,16:00,Leamington,Stourbridge,2027-01-02T15:00:00Z,2.35,3.6,2.6,5,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_leighton-town_vs_real-bedford,2027-01-02,16:00,Leighton Town,Real Bedford,2027-01-02T15:00:00Z,4.35,4.25,1.58,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_leiston_vs_bury-town,2027-01-02,16:00,Leiston,Bury Town,2027-01-02T15:00:00Z,2.4,3.6,2.45,5,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_peterborough-sports_vs_needham-market,2027-01-02,16:00,Peterborough Sports,Needham Market,2027-01-02T15:00:00Z,2.7,3.6,2.2,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_stamford_vs_kettering,2027-01-02,16:00,Stamford,Kettering,2027-01-02T15:00:00Z,5.75,4.5,1.43,4,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-central,ENG_20270102T1500_stratford_vs_racing-club-warwick,2027-01-02,16:00,Stratford,Racing Club Warwick,2027-01-02T15:00:00Z,1.88,3.6,3.5,5,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_bath-city_vs_frome-town,2027-01-02,16:00,Bath,Frome,2027-01-02T15:00:00Z,1.67,3.9,4.25,8,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_bracknell-town_vs_basingstoke,2027-01-02,16:00,Bracknell,Basingstoke,2027-01-02T15:00:00Z,2.2,3.5,2.75,8,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_chertsey-town_vs_hanworth-villa,2027-01-02,16:00,Chertsey,Hanworth,2027-01-02T15:00:00Z,2.8,3.75,2.1,9,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_chippenham-town_vs_malvern-town,2027-01-02,16:00,Chippenham,Malvern Town,2027-01-02T15:00:00Z,2.0,3.75,3.1,8,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_evesham_vs_gloucester-city,2027-01-02,16:00,Evesham,Gloucester,2027-01-02T15:00:00Z,3.25,3.8,1.95,9,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_gosport-borough_vs_sholing,2027-01-02,16:00,Gosport,Sholing,2027-01-02T15:00:00Z,2.3,3.6,2.6,9,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_hanwell-town_vs_berkhamsted-town,2027-01-02,16:00,Hanwell Town,Berkhamsted,2027-01-02T15:00:00Z,2.5,3.4,2.55,9,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_havant-waterlooville_vs_chichester-city,2027-01-02,16:00,Havant & W,Chichester,2027-01-02T15:00:00Z,2.6,3.75,2.38,9,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_poole-town_vs_plymouth-parkway,2027-01-02,16:00,Poole,Plymouth Parkway,2027-01-02T15:00:00Z,2.15,3.5,2.88,8,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_taunton-town_vs_yate,2027-01-02,16:00,Taunton,Yate Town,2027-01-02T15:00:00Z,1.4,4.75,6.0,8,2027-01-01T06:10:48Z
+ENG_7_southern-league-premier-south,ENG_20270102T1500_wimborne_vs_uxbridge,2027-01-02,16:00,Wimborne,Uxbridge,2027-01-02T15:00:00Z,2.4,3.5,2.6,8,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270102T1500_falkirk_vs_hibernian,2027-01-02,16:00,Falkirk,Hibernian,2027-01-02T15:00:00Z,3.1,3.5,2.25,20,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270102T1500_hearts_vs_kilmarnock,2027-01-02,16:00,Heart of Midlothian,Kilmarnock,2027-01-02T15:00:00Z,1.36,5.6,8.0,20,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270102T1500_motherwell_vs_st-johnstone,2027-01-02,16:00,Motherwell,St. Johnstone,2027-01-02T15:00:00Z,2.05,3.6,3.6,20,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270102T1500_inverness_vs_dunfermline,2027-01-02,16:00,Inverness Caledonian Thistle,Dunfermline Athletic,2027-01-02T15:00:00Z,3.1,3.3,2.3,18,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270102T1500_morton_vs_livingston,2027-01-02,16:00,Greenock Morton,Livingston,2027-01-02T15:00:00Z,6.0,4.1,1.57,20,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270102T1500_queen-s-park_vs_ayr,2027-01-02,16:00,Queen's Park,Ayr United,2027-01-02T15:00:00Z,4.5,3.75,1.75,20,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270102T1500_raith_vs_arbroath,2027-01-02,16:00,Raith Rovers,Arbroath,2027-01-02T15:00:00Z,1.63,3.75,5.5,20,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270102T1500_stenhousemuir_vs_partick,2027-01-02,16:00,Stenhousemuir,Partick Thistle,2027-01-02T15:00:00Z,6.5,4.4,1.48,20,2027-01-01T06:10:48Z
+SCO_3_league-one,SCO_20270102T1500_airdrieonians_vs_east-kilbride,2027-01-02,16:00,Airdrieonians,East Kilbride,2027-01-02T15:00:00Z,2.7,3.75,2.38,19,2027-01-01T06:10:48Z
+SCO_3_league-one,SCO_20270102T1500_east-fife_vs_hamilton,2027-01-02,16:00,East Fife,Hamilton,2027-01-02T15:00:00Z,4.6,3.6,1.77,19,2027-01-01T06:10:48Z
+SCO_3_league-one,SCO_20270102T1500_montrose_vs_cove-rangers,2027-01-02,16:00,Montrose,Cove Rangers,2027-01-02T15:00:00Z,2.55,3.5,2.55,19,2027-01-01T06:10:48Z
+SCO_3_league-one,SCO_20270102T1500_peterhead_vs_ross-county,2027-01-02,16:00,Peterhead,Ross County,2027-01-02T15:00:00Z,8.5,5.5,1.33,19,2027-01-01T06:10:48Z
+SCO_3_league-one,SCO_20270102T1500_queen-of-the-south_vs_alloa,2027-01-02,16:00,Queen of South,Alloa,2027-01-02T15:00:00Z,2.63,3.75,2.38,19,2027-01-01T06:10:48Z
+SCO_4_league-two,SCO_20270102T1500_annan_vs_spartans,2027-01-02,16:00,Annan,Spartans,2027-01-02T15:00:00Z,3.1,3.5,2.2,19,2027-01-01T06:10:48Z
+SCO_4_league-two,SCO_20270102T1500_clyde_vs_stranraer,2027-01-02,16:00,Clyde,Stranraer,2027-01-02T15:00:00Z,2.1,3.65,3.2,19,2027-01-01T06:10:48Z
+SCO_4_league-two,SCO_20270102T1500_edinburgh-city_vs_elgin-city,2027-01-02,16:00,Edinburgh City,Elgin City,2027-01-02T15:00:00Z,2.88,3.7,2.2,19,2027-01-01T06:10:48Z
+SCO_4_league-two,SCO_20270102T1500_forfar-athletic_vs_kelty-hearts,2027-01-02,16:00,Forfar Athletic,Kelty Hearts,2027-01-02T15:00:00Z,2.8,3.5,2.4,19,2027-01-01T06:10:48Z
+SCO_4_league-two,SCO_20270102T1500_stirling_vs_dumbarton,2027-01-02,16:00,Stirling,Dumbarton,2027-01-02T15:00:00Z,2.4,3.6,2.7,19,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270102T1515_levante_vs_valencia,2027-01-02,16:15,Levante UD,Valencia CF,2027-01-02T15:15:00Z,2.63,3.4,2.76,20,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270102T1600_pafos_vs_aek-larnaca,2027-01-02,17:00,Pafos,AEK Larnaca,2027-01-02T16:00:00Z,2.65,3.2,2.6,12,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270102T1600_brest_vs_marseille,2027-01-02,17:00,Stade Brestois 29,Olympique de Marseille,2027-01-02T16:00:00Z,2.75,3.6,2.54,20,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270102T1600_hassania-agadir_vs_amal-tiznit,2027-01-02,17:00,Hassania Agadir,Amal Tiznit,2027-01-02T16:00:00Z,1.78,3.4,4.5,15,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270102T1600_al-wasl_vs_al-nasr,2027-01-02,17:00,Al Wasl,Al Nasr,2027-01-02T16:00:00Z,1.55,4.5,5.1,9,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270102T1700_nea-salamis_vs_ael-limassol,2027-01-02,18:00,Nea Salamis,AEL Limassol,2027-01-02T17:00:00Z,3.0,3.3,2.25,12,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270102T1700_as-roma_vs_frosinone,2027-01-02,18:00,Roma,Frosinone,2027-01-02T17:00:00Z,1.48,5.6,6.0,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270102T1730_bournemouth_vs_aston-villa,2027-01-02,18:30,Bournemouth,Aston Villa,2027-01-02T17:30:00Z,2.3,3.75,3.0,20,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270102T1730_real-sociedad_vs_osasuna,2027-01-02,18:30,Real Sociedad,CA Osasuna,2027-01-02T17:30:00Z,1.64,4.4,5.4,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_clermont_vs_pau,2027-01-02,19:00,Clermont Foot 63,Pau FC,2027-01-02T18:00:00Z,3.25,3.4,2.2,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_dijon_vs_nantes,2027-01-02,19:00,Dijon FCO,FC Nantes,2027-01-02T18:00:00Z,2.85,3.4,2.5,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_dunkerque_vs_boulogne,2027-01-02,19:00,USL Dunkerque,US Boulogne CO,2027-01-02T18:00:00Z,2.52,3.4,2.9,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_grenoble_vs_sochaux,2027-01-02,19:00,Grenoble Foot 38,FC Sochaux-Montbéliard,2027-01-02T18:00:00Z,2.5,3.1,3.0,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_montpellier_vs_guingamp,2027-01-02,19:00,Montpellier Hérault SC,En Avant Guingamp,2027-01-02T18:00:00Z,1.98,3.6,3.75,20,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270102T1800_rodez_vs_red-star,2027-01-02,19:00,Rodez Aveyron Football,Red Star FC,2027-01-02T18:00:00Z,2.75,3.5,2.63,20,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270102T1800_renaissance-zemamra_vs_moghreb-tetouan,2027-01-02,19:00,Renaissance Zemamra,Moghreb Tetouan,2027-01-02T18:00:00Z,1.7,3.3,5.75,15,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270102T1800_widad-temara_vs_difaa-el-jadidi,2027-01-02,19:00,Widad Temara,Difaa El Jadidi,2027-01-02T18:00:00Z,2.38,3.0,3.1,14,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270102T1945_monza_vs_ac-milan,2027-01-02,20:45,Monza,Milan,2027-01-02T19:45:00Z,4.75,3.9,1.83,20,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270102T2000_espanyol_vs_barcelona,2027-01-02,21:00,RCD Espanyol de Barcelona,FC Barcelona,2027-01-02T20:00:00Z,15.0,9.0,1.19,20,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270102T2000_lorient_vs_auxerre,2027-01-02,21:00,FC Lorient,AJ Auxerre,2027-01-02T20:00:00Z,1.73,3.75,5.5,20,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270102T2000_monaco_vs_nice,2027-01-02,21:00,AS Monaco,OGC Nice,2027-01-02T20:00:00Z,1.98,3.8,3.9,20,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270102T2000_toulouse_vs_angers,2027-01-02,21:00,Toulouse FC,Angers SCO,2027-01-02T20:00:00Z,1.5,4.6,7.2,20,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270102T2000_ir-tanger_vs_cod-meknes,2027-01-02,21:00,IR Tanger,COD Meknes,2027-01-02T20:00:00Z,2.62,2.8,3.0,15,2027-01-01T06:10:48Z
+HKG_1_premier-league,HKG_20270103T0830_hong-kong-fc_vs_southern-district,2027-01-03,09:30,Hong Kong FC,Southern District,2027-01-03T08:30:00Z,3.4,3.9,1.91,9,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1100_vitoria-guimaraes_vs_ad-marco-09,2027-01-03,12:00,Vitoria Guimaraes B,AD Marco 09,2027-01-03T11:00:00Z,2.25,3.25,3.1,2,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270103T1130_inter_vs_sassuolo,2027-01-03,12:30,Internazionale,Sassuolo,2027-01-03T11:30:00Z,1.25,7.6,11.5,20,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1130_lumezzane_vs_ospitaletto,2027-01-03,12:30,Lumezzane,Ospitaletto,2027-01-03T11:30:00Z,3.2,3.25,2.3,10,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270103T1200_rangers_vs_celtic,2027-01-03,13:00,Rangers,Celtic,2027-01-03T12:00:00Z,1.8,4.0,4.3,20,2027-01-01T06:10:48Z
+THA_1_thai-league-1,THA_20270103T1200_pathum-united_vs_ratchaburi,2027-01-03,13:00,Pathum United,Ratchaburi,2027-01-03T12:00:00Z,2.9,3.3,2.3,9,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270103T1255_bani-yas_vs_al-sharjah,2027-01-03,13:55,Bani Yas,Al Sharjah,2027-01-03T12:55:00Z,3.9,3.8,1.84,10,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270103T1255_khorfakkan_vs_ittihad-kalba,2027-01-03,13:55,Khorfakkan,Ittihad Kalba,2027-01-03T12:55:00Z,2.86,3.4,2.26,10,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,2027-01-03,14:00,Omonia Aradippou,Karmiotissa,2027-01-03T13:00:00Z,1.85,3.5,3.9,9,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270103T1300_villarreal_vs_sevilla,2027-01-03,14:00,Villarreal CF,Sevilla FC,2027-01-03T13:00:00Z,1.95,3.95,3.8,20,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1330_albinoleffe_vs_giana-erminio,2027-01-03,14:30,AlbinoLeffe,Giana Erminio,2027-01-03T13:30:00Z,2.0,3.3,3.8,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1330_arzignano_vs_lecco,2027-01-03,14:30,Arzignano,Lecco,2027-01-03T13:30:00Z,2.63,3.1,2.8,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1330_dolomiti-bellunesi_vs_folgore-caratese,2027-01-03,14:30,Dolomiti Bellunesi,Folgore Caratese,2027-01-03T13:30:00Z,2.63,3.1,2.8,10,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270103T1400_chelsea_vs_newcastle-utd,2027-01-03,15:00,Chelsea,Newcastle,2027-01-03T14:00:00Z,1.8,4.1,4.3,20,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270103T1400_le-mans_vs_lyon,2027-01-03,15:00,Le Mans FC,Olympique Lyonnais,2027-01-03T14:00:00Z,4.1,3.6,2.0,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270103T1400_como_vs_lecce,2027-01-03,15:00,Como,Lecce,2027-01-03T14:00:00Z,1.28,6.6,11.0,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270103T1400_udinese_vs_atalanta,2027-01-03,15:00,Udinese,Atalanta,2027-01-03T14:00:00Z,3.55,3.7,2.1,20,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1400_atletico-cp_vs_cf-os-belenenses,2027-01-03,15:00,Atletico CP,Os Belenenses,2027-01-03T14:00:00Z,2.6,3.25,2.55,2,2027-01-01T06:10:48Z
+SCO_1_premiership,SCO_20270103T1430_st-mirren_vs_aberdeen,2027-01-03,15:30,St. Mirren,Aberdeen,2027-01-03T14:30:00Z,2.45,3.5,2.8,20,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,2027-01-03,16:00,Omonia 29th May,Ol. Nicosia,2027-01-03T15:00:00Z,3.75,3.6,1.9,9,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1500_sc-vianense_vs_varzim,2027-01-03,16:00,SC Vianense,Varzim,2027-01-03T15:00:00Z,2.3,3.25,3.0,2,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1500_vitoria-sernache_vs_caldas-sc,2027-01-03,16:00,Vitoria Sernache,Caldas,2027-01-03T15:00:00Z,2.6,3.1,2.65,2,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270103T1515_real-madrid_vs_getafe,2027-01-03,16:15,Real Madrid,Getafe CF,2027-01-03T15:15:00Z,1.1,13.0,26.0,20,2027-01-01T06:10:48Z
+POR_2_liga-portugal-2,POR_20270103T1530_fc-porto_vs_torreense,2027-01-03,16:30,FC Porto B,Torreense,2027-01-03T15:30:00Z,3.5,3.75,2.05,17,2027-01-01T06:10:48Z
+POR_CUP_taca-de-portugal,POR_20270103T1530_sc-farense_vs_academica,2027-01-03,16:30,SC Farense,Academica,2027-01-03T15:30:00Z,2.3,4.0,2.4,1,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270103T1600_berkane_vs_wydad-athletic,2027-01-03,17:00,Berkane,Wydad AC,2027-01-03T16:00:00Z,1.95,3.2,4.25,11,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270103T1600_maghreb-fez_vs_union-touarga,2027-01-03,17:00,Maghreb Fez,Union Touarga,2027-01-03T16:00:00Z,1.62,3.4,6.5,11,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1600_santarem_vs_louletano,2027-01-03,17:00,Santarem,Louletano,2027-01-03T16:00:00Z,2.1,3.25,3.4,2,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270103T1600_al-wahda_vs_al-jazira,2027-01-03,17:00,Al Wahda,Al Jazira,2027-01-03T16:00:00Z,3.75,3.8,1.83,7,2027-01-01T06:10:48Z
+UAE_1_uae-league,UAE_20270103T1600_hatta_vs_shabab-al-ahli-dubai,2027-01-03,17:00,Hatta,Shabab Al Ahli Dubai,2027-01-03T16:00:00Z,6.4,5.0,1.4,7,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270103T1615_lille_vs_strasbourg,2027-01-03,17:15,LOSC Lille,RC Strasbourg Alsace,2027-01-03T16:15:00Z,1.95,3.6,4.2,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270103T1630_manchester-city_vs_tottenham,2027-01-03,17:30,Man City,Spurs,2027-01-03T16:30:00Z,1.7,4.33,4.75,20,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1630_carpi_vs_union-brescia,2027-01-03,17:30,Carpi,Brescia,2027-01-03T16:30:00Z,5.5,4.0,1.57,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1630_desenzano-calvina_vs_pro-vercelli,2027-01-03,17:30,Desenzano,Pro Vercelli,2027-01-03T16:30:00Z,2.25,3.2,3.25,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1630_pergolettese_vs_cittadella,2027-01-03,17:30,Pergolettese,Cittadella,2027-01-03T16:30:00Z,4.5,3.4,1.8,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1630_renate_vs_alcione-milano,2027-01-03,17:30,Renate,Alcione Milano,2027-01-03T16:30:00Z,1.91,3.4,4.0,10,2027-01-01T06:10:48Z
+ITA_3_serie-c-group-a,ITA_20270103T1630_treviso_vs_trento,2027-01-03,17:30,Treviso,Trento,2027-01-03T16:30:00Z,2.9,3.1,2.45,10,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270103T1700_apollon-limassol_vs_omonia,2027-01-03,18:00,Apollon,Omonia,2027-01-03T17:00:00Z,3.8,3.6,1.88,9,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270103T1700_parma_vs_napoli,2027-01-03,18:00,Parma,Napoli,2027-01-03T17:00:00Z,8.0,5.0,1.44,20,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270103T1730_malaga_vs_elche,2027-01-03,18:30,Málaga CF,Elche CF,2027-01-03T17:30:00Z,2.56,3.6,2.75,20,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270103T1800_raja-casablanca_vs_kawkab-marrakech,2027-01-03,19:00,Raja Casablanca,Kawkab Marrakech,2027-01-03T18:00:00Z,1.95,3.1,4.25,11,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T1800_leca_vs_trofense,2027-01-03,19:00,Leca,Trofense,2027-01-03T18:00:00Z,1.48,4.0,6.5,2,2027-01-01T06:10:48Z
+POR_CUP_taca-de-portugal,POR_20270103T1800_gil-vicente_vs_braga,2027-01-03,19:00,Gil Vicente,Braga,2027-01-03T18:00:00Z,3.15,3.5,2.2,12,2027-01-01T06:10:48Z
+FRA_1_ligue-1,FRA_20270103T1945_lens_vs_psg,2027-01-03,20:45,RC Lens,Paris Saint-Germain,2027-01-03T19:45:00Z,5.25,4.6,1.62,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270103T1945_bologna_vs_juventus,2027-01-03,20:45,Bologna,Juventus,2027-01-03T19:45:00Z,4.1,3.45,2.0,20,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,2027-01-03,21:00,Celta,RC Deportivo,2027-01-03T20:00:00Z,1.95,3.55,4.2,20,2027-01-01T06:10:48Z
+MAR_1_botola-pro,MAR_20270103T2000_fus-rabat_vs_far-rabat,2027-01-03,21:00,FUS Rabat,FAR Rabat,2027-01-03T20:00:00Z,3.25,2.9,2.35,11,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270103T2030_mafra_vs_oliveirense,2027-01-03,21:30,Mafra,Oliveirense,2027-01-03T20:30:00Z,1.93,3.4,3.75,2,2027-01-01T06:10:48Z
+CRC_1_primera-division,CRC_20270103T2200_saprissa_vs_cartagines,2027-01-03,23:00,Saprissa,Cartagines,2027-01-03T22:00:00Z,1.87,3.4,4.2,8,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,2027-01-04,16:00,Pyramids,Arab Contractors,2027-01-04T15:00:00Z,1.5,4.0,6.75,10,2027-01-01T06:10:48Z
+TAN_1_ligi-kuu-bara,TAN_20270104T1500_simba_vs_mbeya-city,2027-01-04,16:00,Simba,Mbeya City,2027-01-04T15:00:00Z,1.14,7.5,23.0,10,2027-01-01T06:10:48Z
+CYP_1_first-division,CYP_20270104T1700_aris-limassol_vs_krasava,2027-01-04,18:00,Aris,Krasava,2027-01-04T17:00:00Z,1.23,6.0,12.0,8,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270104T1800_smouha_vs_modern-sport,2027-01-04,19:00,Smouha,Modern Sport,2027-01-04T18:00:00Z,3.1,2.6,3.0,9,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270104T1800_zamalek_vs_wadi-degla,2027-01-04,19:00,Zamalek,Wadi Degla,2027-01-04T18:00:00Z,2.1,3.1,3.95,10,2027-01-01T06:10:48Z
+POR_2_liga-portugal-2,POR_20270104T1800_vizela_vs_leixoes,2027-01-04,19:00,Vizela,Leixoes,2027-01-04T18:00:00Z,2.92,3.2,2.38,16,2027-01-01T06:10:48Z
+POR_3_liga-3,POR_20270104T1900_ad-fafe_vs_paredes,2027-01-04,20:00,AD Fafe,Paredes,2027-01-04T19:00:00Z,3.4,3.4,2.0,2,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270104T1945_annecy_vs_st-etienne,2027-01-04,20:45,FC Annecy,AS Saint-Étienne,2027-01-04T19:45:00Z,4.75,4.0,1.7,19,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270104T1945_metz_vs_nancy,2027-01-04,20:45,FC Metz,AS Nancy Lorraine,2027-01-04T19:45:00Z,3.15,3.4,2.25,19,2027-01-01T06:10:48Z
+FRA_2_ligue-2,FRA_20270104T1945_reims_vs_laval,2027-01-04,20:45,Stade de Reims,Stade Lavallois MFC,2027-01-04T19:45:00Z,1.75,4.0,4.35,19,2027-01-01T06:10:48Z
+WAL_1_cymru-premier,WAL_20270104T1945_caernarfon_vs_airbus-uk-broughton-fc,2027-01-04,20:45,Caernarfon,Airbus,2027-01-04T19:45:00Z,1.6,4.33,5.5,19,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270104T2000_betis_vs_alaves,2027-01-04,21:00,Real Betis,Deportivo Alavés,2027-01-04T20:00:00Z,1.71,4.2,5.0,20,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270105T1500_el-gouna_vs_al-ahly,2027-01-05,16:00,El Gouna,Al Ahly,2027-01-05T15:00:00Z,11.0,5.0,1.33,8,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270105T1730_genoa_vs_monza,2027-01-05,18:30,Genoa,Monza,2027-01-05T17:30:00Z,2.35,3.4,3.15,17,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270105T1730_venezia_vs_as-roma,2027-01-05,18:30,Venezia,Roma,2027-01-05T17:30:00Z,6.0,4.75,1.53,17,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,2027-01-05,19:00,Ghazl El Mahallah,ZED,2027-01-05T18:00:00Z,4.33,2.7,2.25,8,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270105T1800_petrojet_vs_enppi,2027-01-05,19:00,Petrojet,Enppi,2027-01-05T18:00:00Z,2.9,3.1,2.5,8,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270105T1930_arsenal_vs_brentford,2027-01-05,20:30,Arsenal,Brentford,2027-01-05T19:30:00Z,1.57,4.5,5.6,18,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270105T1930_brighton_vs_bournemouth,2027-01-05,20:30,Brighton,Bournemouth,2027-01-05T19:30:00Z,1.74,4.2,5.0,18,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270105T1930_everton_vs_aston-villa,2027-01-05,20:30,Everton,Aston Villa,2027-01-05T19:30:00Z,2.8,3.55,2.5,18,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270105T1930_nottingham_vs_hull-city,2027-01-05,20:30,Nott'm Forest,Hull,2027-01-05T19:30:00Z,1.62,4.1,6.25,18,2027-01-01T06:10:48Z
+ENG_5_national-league,ENG_20270105T1945_scunthorpe_vs_forest-green,2027-01-05,20:45,Scunthorpe United,Forest Green Rovers,2027-01-05T19:45:00Z,2.63,3.75,2.5,12,2027-01-01T06:10:48Z
+ENG_7_isthmian-league-premier,ENG_20270105T1945_leatherhead_vs_lewes,2027-01-05,20:45,Leatherhead,Lewes,2027-01-05T19:45:00Z,2.05,3.8,3.0,14,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270105T1945_ac-milan_vs_fiorentina,2027-01-05,20:45,Milan,Fiorentina,2027-01-05T19:45:00Z,1.8,4.0,4.5,17,2027-01-01T06:10:48Z
+SCO_2_championship,SCO_20270105T1945_morton_vs_ayr,2027-01-05,20:45,Greenock Morton,Ayr United,2027-01-05T19:45:00Z,3.2,3.3,2.3,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270105T2015_sunderland_vs_liverpool,2027-01-05,21:15,Sunderland,Liverpool,2027-01-05T20:15:00Z,5.0,4.0,1.69,18,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270106T1130_juventus_vs_torino,2027-01-06,12:30,Juventus,Torino,2027-01-06T11:30:00Z,1.5,4.33,6.5,17,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270106T1400_frosinone_vs_bologna,2027-01-06,15:00,Frosinone,Bologna,2027-01-06T14:00:00Z,2.38,3.75,2.75,17,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270106T1400_lecce_vs_parma,2027-01-06,15:00,Lecce,Parma,2027-01-06T14:00:00Z,2.05,3.5,3.8,17,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270106T1500_abu-qir-semad_vs_al-qanah,2027-01-06,16:00,Abu Qir Semad,Al Qanah,2027-01-06T15:00:00Z,2.55,2.7,3.2,6,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270106T1500_asyut-petroleum_vs_el-gaish,2027-01-06,16:00,Asyut Petroleum,El Gaish,2027-01-06T15:00:00Z,4.25,2.88,2.05,6,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270106T1700_atalanta_vs_como,2027-01-06,18:00,Atalanta,Como,2027-01-06T17:00:00Z,3.2,3.85,2.13,17,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270106T1800_al-masry_vs_ceramica-cleopatra,2027-01-06,19:00,Al Masry,Ceramica Cleopatra,2027-01-06T18:00:00Z,2.25,3.0,3.5,6,2027-01-01T06:10:48Z
+EGY_1_premier-league,EGY_20270106T1800_national-bank-egypt_vs_al-ittihad-alexandria,2027-01-06,19:00,National Bank Egypt,Al Ittihad,2027-01-06T18:00:00Z,1.91,3.1,4.35,3,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270106T1930_crystal-palace_vs_chelsea,2027-01-06,20:30,Crystal Palace,Chelsea,2027-01-06T19:30:00Z,4.33,3.9,1.81,18,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270106T1930_fulham_vs_tottenham,2027-01-06,20:30,Fulham,Spurs,2027-01-06T19:30:00Z,3.45,3.6,2.12,20,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270106T1930_ipswich_vs_coventry,2027-01-06,20:30,Ipswich,Coventry,2027-01-06T19:30:00Z,2.18,3.6,3.3,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270106T1945_lazio_vs_inter,2027-01-06,20:45,Lazio,Internazionale,2027-01-06T19:45:00Z,2.75,3.75,2.45,17,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270106T2015_leeds_vs_manchester-city,2027-01-06,21:15,Leeds,Man City,2027-01-06T20:15:00Z,3.5,3.75,2.05,20,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270107T1730_sassuolo_vs_udinese,2027-01-07,18:30,Sassuolo,Udinese,2027-01-07T17:30:00Z,2.3,3.45,3.1,17,2027-01-01T06:10:48Z
+ITA_1_serie-a,ITA_20270107T1945_napoli_vs_cagliari,2027-01-07,20:45,Napoli,Cagliari,2027-01-07T19:45:00Z,1.4,5.0,8.0,17,2027-01-01T06:10:48Z
+ENG_1_premier-league,ENG_20270107T2000_manchester-united_vs_newcastle-utd,2027-01-07,21:00,Man Utd,Newcastle,2027-01-07T20:00:00Z,2.1,3.85,3.4,18,2027-01-01T06:10:48Z
+NED_1_eredivisie,NED_20270108T1900_twente_vs_sittard,2027-01-08,20:00,FC Twente,Fortuna Sittard,2027-01-08T19:00:00Z,1.2,7.5,14.0,10,2027-01-01T06:10:48Z
+NED_2_eerste-divisie,NED_20270108T1900_den-bosch_vs_de-graafschap,2027-01-08,20:00,FC Den Bosch,De Graafschap,2027-01-08T19:00:00Z,2.4,3.9,2.55,9,2027-01-01T06:10:48Z
+NED_2_eerste-divisie,NED_20270108T1900_eindhoven-fc_vs_jong-az-alkmaar,2027-01-08,20:00,FC Eindhoven,Jong AZ,2027-01-08T19:00:00Z,2.4,3.75,2.7,9,2027-01-01T06:10:48Z
+NED_2_eerste-divisie,NED_20270108T1900_fc-volendam_vs_helmond-sport,2027-01-08,20:00,FC Volendam,Helmond Sport,2027-01-08T19:00:00Z,1.57,4.6,5.0,9,2027-01-01T06:10:48Z
+NED_2_eerste-divisie,NED_20270108T1900_jong-psv_vs_almere-city,2027-01-08,20:00,Jong PSV,Almere City,2027-01-08T19:00:00Z,4.4,4.45,1.62,2,2027-01-01T06:10:48Z
+NED_2_eerste-divisie,NED_20270108T1900_roda_vs_venlo,2027-01-08,20:00,Roda JC Kerkrade,VVV-Venlo,2027-01-08T19:00:00Z,2.0,3.8,3.4,9,2027-01-01T06:10:48Z
+ENG_CUP_fa-cup,ENG_20270108T1930_leicester_vs_wigan,2027-01-08,20:30,Leicester City,Wigan Athletic,2027-01-08T19:30:00Z,1.57,4.5,5.5,13,2027-01-01T06:10:48Z
+ENG_CUP_fa-cup,ENG_20270108T1930_southampton_vs_millwall,2027-01-08,20:30,Southampton,Millwall,2027-01-08T19:30:00Z,1.83,4.0,4.1,13,2027-01-01T06:10:48Z
+ENG_CUP_fa-cup,ENG_20270108T1930_wolves_vs_everton,2027-01-08,20:30,Wolverhampton Wanderers,Everton,2027-01-08T19:30:00Z,3.0,3.5,2.3,13,2027-01-01T06:10:48Z
+GER_1_bundesliga,GER_20270108T1930_dortmund_vs_mainz,2027-01-08,20:30,Borussia Dortmund,1. FSV Mainz 05,2027-01-08T19:30:00Z,1.67,4.4,4.75,15,2027-01-01T06:10:48Z
+ENG_CUP_fa-cup,ENG_20270108T1945_bradford-city_vs_arsenal,2027-01-08,20:45,Bradford City,Arsenal,2027-01-08T19:45:00Z,19.0,8.0,1.18,13,2027-01-01T06:10:48Z
+ESP_1_la-liga,ESP_20270108T2000_elche_vs_getafe,2027-01-08,21:00,Elche CF,Getafe CF,2027-01-08T20:00:00Z,2.38,3.2,3.2,12,2027-01-01T06:10:48Z
